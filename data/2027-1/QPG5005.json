@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "27784",
+    "sigla": "QPG5005",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 3",
+    "profesores": [
+      "Saldias Cesar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "29923",
+    "sigla": "QPG5005",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 3",
+    "profesores": [
+      "Fuentealba Denis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

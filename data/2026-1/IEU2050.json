@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "27100",
+    "sigla": "IEU2050",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Planificación Urbana Participativa",
+    "profesores": [
+      "Stamm Caroline"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "E15"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "E15"
+      }
+    ]
+  },
+  {
+    "nrc": "30220",
+    "sigla": "IEU2050",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Planificación Urbana Participativa",
+    "profesores": [
+      "Gurdon Carole"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AE205"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AE205"
+      }
+    ]
+  }
+]

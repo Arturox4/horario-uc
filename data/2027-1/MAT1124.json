@@ -1,0 +1,53 @@
+[
+  {
+    "nrc": "27647",
+    "sigla": "MAT1124",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "De Nittis Giuseppe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

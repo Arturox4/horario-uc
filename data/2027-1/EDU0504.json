@@ -1,0 +1,1226 @@
+[
+  {
+    "nrc": "26669",
+    "sigla": "EDU0504",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Pardo Natacha"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26670",
+    "sigla": "EDU0504",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Pavez Natalia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26680",
+    "sigla": "EDU0504",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Stockel Paz"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28791",
+    "sigla": "EDU0504",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Salas Camila"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28792",
+    "sigla": "EDU0504",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Paéz Alicia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30434",
+    "sigla": "EDU0504",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Órdenes María"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33338",
+    "sigla": "EDU0504",
+    "seccion": "7",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Pavez Natalia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33340",
+    "sigla": "EDU0504",
+    "seccion": "8",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Pedagogía en Inglés Educación Básica",
+    "profesores": [
+      "Bustos Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TER",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

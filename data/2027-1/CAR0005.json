@@ -1,0 +1,353 @@
+[
+  {
+    "nrc": "25271",
+    "sigla": "CAR0005",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Garrido Elson"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "27271",
+    "sigla": "CAR0005",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Peralta Nicolás"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "25272",
+    "sigla": "CAR0005",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Galleguillos Catalina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28322",
+    "sigla": "CAR0005",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Contreras Catalina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "27267",
+    "sigla": "CAR0005",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Peralta Nicolás"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "25275",
+    "sigla": "CAR0005",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Navarro Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "25264",
+    "sigla": "CAR0005",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Rebolledo Daniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "27266",
+    "sigla": "CAR0005",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Vergara Carolina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34055",
+    "sigla": "CAR0005",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Rebolledo Daniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 19,
+    "vacantes_disp": 19,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35252",
+    "sigla": "CAR0005",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Cornejo Valeska"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35255",
+    "sigla": "CAR0005",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Di Meglio Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35257",
+    "sigla": "CAR0005",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Guerrero Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35258",
+    "sigla": "CAR0005",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Del Valle Sebastián"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

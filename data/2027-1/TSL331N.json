@@ -1,0 +1,80 @@
+[
+  {
+    "nrc": "34332",
+    "sigla": "TSL331N",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Diseño y Evaluación de Intervenciones Sociales",
+    "profesores": [
+      "Gonzalez Karla"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34333",
+    "sigla": "TSL331N",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Diseño y Evaluación de Intervenciones Sociales",
+    "profesores": [
+      "Grau Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 34,
+    "vacantes_disp": 34,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

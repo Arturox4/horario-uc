@@ -1,0 +1,80 @@
+[
+  {
+    "nrc": "33080",
+    "sigla": "GEO3211",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación en Geografía",
+    "profesores": [
+      "Rivera Diego"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 37,
+    "vacantes_disp": 37,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33082",
+    "sigla": "GEO3211",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación en Geografía",
+    "profesores": [
+      "Rivera Diego"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 37,
+    "vacantes_disp": 37,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

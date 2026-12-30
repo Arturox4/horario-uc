@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34611",
+    "sigla": "FIZ1429",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Finanzas Cuantitativas para Físicos",
+    "profesores": [
+      "Reyes Sebastian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

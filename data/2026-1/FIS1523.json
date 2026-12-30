@@ -1,0 +1,275 @@
+[
+  {
+    "nrc": "14479",
+    "sigla": "FIS1523",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Termodinámica",
+    "profesores": [
+      "Loewe Benjamin"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 92,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D204"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D204"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "D305"
+      }
+    ]
+  },
+  {
+    "nrc": "14463",
+    "sigla": "FIS1523",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Termodinámica",
+    "profesores": [
+      "De Nittis Giuseppe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 92,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D305"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D305"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "D203"
+      }
+    ]
+  },
+  {
+    "nrc": "14467",
+    "sigla": "FIS1523",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Termodinámica",
+    "profesores": [
+      "Varas Alejandro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 79,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A2"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A2"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "A2"
+      }
+    ]
+  },
+  {
+    "nrc": "14484",
+    "sigla": "FIS1523",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Termodinámica",
+    "profesores": [
+      "Favre Mario"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 104,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "B12"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "B12"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "B13"
+      }
+    ]
+  },
+  {
+    "nrc": "25165",
+    "sigla": "FIS1523",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Termodinámica",
+    "profesores": [
+      "Clark Jaime"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 92,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D101"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D101"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "D301"
+      }
+    ]
+  },
+  {
+    "nrc": "25167",
+    "sigla": "FIS1523",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Termodinámica",
+    "profesores": [
+      "Castillo Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 93,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "D302"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "D302"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "D302"
+      }
+    ]
+  },
+  {
+    "nrc": "31978",
+    "sigla": "FIS1523",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Termodinámica",
+    "profesores": [
+      "Domínguez Macarena"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 88,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "N2"
+      }
+    ]
+  }
+]

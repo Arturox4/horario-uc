@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "22653",
+    "sigla": "PSI3807",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo de Grado II",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": []
+  }
+]

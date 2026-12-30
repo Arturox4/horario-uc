@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "13099",
+    "sigla": "EAE300M",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magister en Economia",
+    "profesores": [
+      "Machado Caio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

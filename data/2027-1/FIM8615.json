@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "33565",
+    "sigla": "FIM8615",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado V",
+    "profesores": [
+      "Munoz Enrique"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34989",
+    "sigla": "FIM8615",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado V",
+    "profesores": [
+      "Faraggi Alberto"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34990",
+    "sigla": "FIM8615",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado V",
+    "profesores": [
+      "During Gustavo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

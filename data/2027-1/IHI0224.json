@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "22591",
+    "sigla": "IHI0224",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de América Contemporánea",
+    "profesores": [
+      "Whipple Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 53,
+    "vacantes_disp": 53,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "17336",
+    "sigla": "IHI0224",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de América Contemporánea",
+    "profesores": [
+      "Townsend Brandi"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

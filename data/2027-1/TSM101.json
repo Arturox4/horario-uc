@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "14032",
+    "sigla": "TSM101",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Propuestas Contemporaneas en Trabajo Social",
+    "profesores": [
+      "Madrigal Johanna",
+      "Morales Paulina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

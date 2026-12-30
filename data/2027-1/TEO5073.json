@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "29767",
+    "sigla": "TEO5073",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo de Tesis III",
+    "profesores": [
+      "Verdugo Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

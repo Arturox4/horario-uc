@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "21998",
+    "sigla": "GEO5130",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía en el Extranjero",
+    "profesores": [
+      "Del Rio Camilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28487",
+    "sigla": "CCL2434",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación de Operaciones",
+    "profesores": [
+      "Lemus José"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28494",
+    "sigla": "CCL2434",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación de Operaciones",
+    "profesores": [
+      "Lemus José"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "19002",
+    "sigla": "DER009C",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Derecho de Sociedades",
+    "profesores": [
+      "Anguita Fernanda",
+      "Novoa Gabriela"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 65,
+    "vacantes_disp": 65,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35362",
+    "sigla": "QIM1040",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Métodos Cuantitativos para el Análisis y Optimización Experimental en Química y Farmacia",
+    "profesores": [
+      "Cortés Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

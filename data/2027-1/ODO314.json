@@ -1,0 +1,53 @@
+[
+  {
+    "nrc": "30858",
+    "sigla": "ODO314",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Farmacología",
+    "profesores": [
+      "Benso Bruna"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

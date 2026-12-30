@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34250",
+    "sigla": "MUC911M",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tuba 11",
+    "profesores": [
+      "Parker Michael"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

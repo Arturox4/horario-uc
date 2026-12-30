@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "32039",
+    "sigla": "MUC885D",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal: Preparación para Concurso de Orquesta 3 Bronces",
+    "profesores": [
+      "Cáceres Eugenio"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  },
+  {
+    "nrc": "32980",
+    "sigla": "MUC885D",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal: Preparación para Concurso de Orquesta 3 Bronces",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "32981",
+    "sigla": "MUC885D",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal: Preparación para Concurso de Orquesta 3 Bronces",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

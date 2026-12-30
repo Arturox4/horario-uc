@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33021",
+    "sigla": "EAM2043",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "El Nuevo Rol de Ventas en las Organizaciones",
+    "profesores": [
+      "Guzmán Claudio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

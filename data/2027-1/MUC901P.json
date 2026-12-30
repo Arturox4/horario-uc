@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "28628",
+    "sigla": "MUC901P",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Percusión 1",
+    "profesores": [
+      "Lopez Joaquin"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "31817",
+    "sigla": "MUC901P",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Percusión 1",
+    "profesores": [
+      "Salazar Gerardo"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33991",
+    "sigla": "MUC901P",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Percusión 1",
+    "profesores": [
+      "Vilca Cesar"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

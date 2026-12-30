@@ -1,0 +1,63 @@
+[
+  {
+    "nrc": "28620",
+    "sigla": "MEN102A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Morfología Humana",
+    "profesores": [
+      "Inostroza Verónica",
+      "Besa Jovita",
+      "Cuzmar Valeria",
+      "Inzunza Oscar",
+      "Sanchez Natalia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 123,
+    "vacantes_disp": 123,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

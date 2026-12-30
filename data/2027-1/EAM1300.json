@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32963",
+    "sigla": "EAM1300",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Dirección Comercial",
+    "profesores": [
+      "Palacios Luis"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": []
+  }
+]

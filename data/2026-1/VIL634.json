@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28430",
+    "sigla": "VIL634",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Wallmapu, Su Historia y Su Presente",
+    "profesores": [
+      "Naguil Víctor"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 76,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

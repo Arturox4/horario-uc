@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "32762",
+    "sigla": "ANT506Q",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arqueología y Antropología de Evaluación Ambiental en el Marco de Proyectos de Inversión",
+    "profesores": [
+      "Riveros Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34260",
+    "sigla": "MUC901F",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Oboe 1",
+    "profesores": [
+      "Pinzon Jorge"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

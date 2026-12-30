@@ -1,0 +1,82 @@
+[
+  {
+    "nrc": "23233",
+    "sigla": "MUC905A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 5",
+    "profesores": [
+      "Silva Oriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23234",
+    "sigla": "MUC905A",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 5",
+    "profesores": [
+      "Dourthe Alberto"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34253",
+    "sigla": "MUC905A",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 5",
+    "profesores": [
+      "Tieu Tiffany"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "34254",
+    "sigla": "MUC905A",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 5",
+    "profesores": [
+      "Nunez Carlos"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

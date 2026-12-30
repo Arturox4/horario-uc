@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "24886",
+    "sigla": "AGR3023",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I (Proyecto de Tesis)",
+    "profesores": [
+      "Soto Daniel",
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

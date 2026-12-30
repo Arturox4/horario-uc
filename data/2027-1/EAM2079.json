@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33048",
+    "sigla": "EAM2079",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estructura de Diseños de Presentaciones Efectivas",
+    "profesores": [
+      "De la Calle Paula"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

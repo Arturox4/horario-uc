@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30931",
+    "sigla": "IIQ3253",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Evaluación y Diseño de Procesos y Bioprocesos (Proyecto de Título)",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

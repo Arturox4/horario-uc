@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33095",
+    "sigla": "GEO3313",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biogeografía",
+    "profesores": [
+      "Villavicencio Natalia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 69,
+    "vacantes_disp": 69,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

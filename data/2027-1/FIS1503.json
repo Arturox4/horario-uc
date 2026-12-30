@@ -1,0 +1,470 @@
+[
+  {
+    "nrc": "14946",
+    "sigla": "FIS1503",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Volkmann Ulrich"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "14942",
+    "sigla": "FIS1503",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Volkmann Ulrich"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "14944",
+    "sigla": "FIS1503",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Volkmann Ulrich"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "14947",
+    "sigla": "FIS1503",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "14931",
+    "sigla": "FIS1503",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "14934",
+    "sigla": "FIS1503",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "14933",
+    "sigla": "FIS1503",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Mejia Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "14940",
+    "sigla": "FIS1503",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Mejia Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "32992",
+    "sigla": "FIS1503",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Mejia Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "32993",
+    "sigla": "FIS1503",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Bhuyan Heman"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "32994",
+    "sigla": "FIS1503",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Bhuyan Heman"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "32995",
+    "sigla": "FIS1503",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física General",
+    "profesores": [
+      "Bhuyan Heman"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

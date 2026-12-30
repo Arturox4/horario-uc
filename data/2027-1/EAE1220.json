@@ -1,0 +1,227 @@
+[
+  {
+    "nrc": "24705",
+    "sigla": "EAE1220",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Económico: la Experiencia Chilena",
+    "profesores": [
+      "Diaz Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 71,
+    "vacantes_disp": 71,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24706",
+    "sigla": "EAE1220",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Económico: la Experiencia Chilena",
+    "profesores": [
+      "Diaz Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 71,
+    "vacantes_disp": 71,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24707",
+    "sigla": "EAE1220",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Económico: la Experiencia Chilena",
+    "profesores": [
+      "Aguirre Josefa"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 71,
+    "vacantes_disp": 71,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24708",
+    "sigla": "EAE1220",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Económico: la Experiencia Chilena",
+    "profesores": [
+      "Aguirre Josefa"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 71,
+    "vacantes_disp": 71,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24709",
+    "sigla": "EAE1220",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Económico: la Experiencia Chilena",
+    "profesores": [
+      "Martinez Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 71,
+    "vacantes_disp": 71,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "18874",
+    "sigla": "IMT3500",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Ingeniería Matemática",
+    "profesores": [
+      "Cataldo Alejandro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

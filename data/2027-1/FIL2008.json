@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34596",
+    "sigla": "FIL2008",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Uc Propone: Investigación Aplicada en Ciencias Sociales",
+    "profesores": [
+      "Marambio Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34762",
+    "sigla": "DNO164A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Antes de la Forma: Materia, Sistema y Estrategia",
+    "profesores": [
+      "Salas Francisco"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

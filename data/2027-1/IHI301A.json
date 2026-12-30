@@ -1,0 +1,266 @@
+[
+  {
+    "nrc": "17516",
+    "sigla": "IHI301A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Lopez Elvira"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19760",
+    "sigla": "IHI301A",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Enriquez Lucrecia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19761",
+    "sigla": "IHI301A",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Rojas Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19762",
+    "sigla": "IHI301A",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Undurraga Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19763",
+    "sigla": "IHI301A",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Nicholls Nancy"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19764",
+    "sigla": "IHI301A",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Correa Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19765",
+    "sigla": "IHI301A",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Ruderer Stephan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19766",
+    "sigla": "IHI301A",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario I Parte a",
+    "profesores": [
+      "Riquelme Alfredo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "nrc": "28643",
+    "sigla": "MET501A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Salud Pública",
+    "profesores": [
+      "Duarte Tamara",
+      "Por Fijar",
+      "Rodriguez Laura",
+      "Traub Carolina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

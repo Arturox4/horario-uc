@@ -1,0 +1,125 @@
+[
+  {
+    "nrc": "12935",
+    "sigla": "PSI2302",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Neurociencias",
+    "profesores": [
+      "Rodriguez Eugenio",
+      "Lopez Vladimir",
+      "Pena Marcela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 55,
+    "vacantes_disp": 55,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "12937",
+    "sigla": "PSI2302",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Neurociencias",
+    "profesores": [
+      "Pena Marcela",
+      "Lopez Vladimir",
+      "Rodriguez Eugenio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 55,
+    "vacantes_disp": 55,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "22672",
+    "sigla": "PSI2302",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Neurociencias",
+    "profesores": [
+      "Lopez Vladimir",
+      "Pena Marcela",
+      "Rodriguez Eugenio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 55,
+    "vacantes_disp": 55,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

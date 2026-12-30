@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "29634",
+    "sigla": "IEU3206",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Plan de Intervención Urbana",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 25,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": []
+  }
+]

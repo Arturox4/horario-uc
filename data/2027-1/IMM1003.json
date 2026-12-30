@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "11214",
+    "sigla": "IMM1003",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Minería",
+    "profesores": [
+      "Del Real Irene"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 110,
+    "vacantes_disp": 110,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

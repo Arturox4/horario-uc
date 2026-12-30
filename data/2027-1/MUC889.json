@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "27212",
+    "sigla": "MUC889",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Entrenamiento Vocal para Músicos",
+    "profesores": [
+      "Silva Doris"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 11,
+    "vacantes_disp": 11,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

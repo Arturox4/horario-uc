@@ -1,0 +1,402 @@
+[
+  {
+    "nrc": "34025",
+    "sigla": "MAT3094",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34026",
+    "sigla": "MAT3094",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34027",
+    "sigla": "MAT3094",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34028",
+    "sigla": "MAT3094",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34029",
+    "sigla": "MAT3094",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34030",
+    "sigla": "MAT3094",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34031",
+    "sigla": "MAT3094",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34032",
+    "sigla": "MAT3094",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34033",
+    "sigla": "MAT3094",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34034",
+    "sigla": "MAT3094",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34035",
+    "sigla": "MAT3094",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34036",
+    "sigla": "MAT3094",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34037",
+    "sigla": "MAT3094",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34038",
+    "sigla": "MAT3094",
+    "seccion": "14",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34039",
+    "sigla": "MAT3094",
+    "seccion": "15",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34040",
+    "sigla": "MAT3094",
+    "seccion": "16",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34041",
+    "sigla": "MAT3094",
+    "seccion": "17",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34042",
+    "sigla": "MAT3094",
+    "seccion": "18",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34043",
+    "sigla": "MAT3094",
+    "seccion": "19",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34044",
+    "sigla": "MAT3094",
+    "seccion": "20",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Trabajo Matemático",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "nrc": "28363",
+    "sigla": "BIO146E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Microbiología e Infectología Clínica",
+    "profesores": [
+      "Bueno Susan",
+      "Kalergis Alexis"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 143,
+    "vacantes_disp": 143,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

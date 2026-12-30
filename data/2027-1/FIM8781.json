@@ -1,0 +1,182 @@
+[
+  {
+    "nrc": "31483",
+    "sigla": "FIM8781",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Molina Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "31484",
+    "sigla": "FIM8781",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Diaz Donovan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31485",
+    "sigla": "FIM8781",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Valenzuela Julio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31486",
+    "sigla": "FIM8781",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Hevia Samuel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31488",
+    "sigla": "FIM8781",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Cottin Giovanna"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31684",
+    "sigla": "FIM8781",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31804",
+    "sigla": "FIM8781",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34997",
+    "sigla": "FIM8781",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34998",
+    "sigla": "FIM8781",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Magíster I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

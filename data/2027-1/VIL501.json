@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "16451",
+    "sigla": "VIL501",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Oralidad y Desarrollo Semiótico Infantil",
+    "profesores": [
+      "Garay Alicia"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 9,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "nrc": "33712",
+    "sigla": "IEE3311",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Electrónica de Potencia: Redes Inteligentes y Energías Renovables",
+    "profesores": [
+      "Rojas Felix"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

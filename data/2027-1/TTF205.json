@@ -1,0 +1,134 @@
+[
+  {
+    "nrc": "29952",
+    "sigla": "TTF205",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¿Quién Es Jesús de Nazareth?",
+    "profesores": [
+      "Condori Jaime"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29953",
+    "sigla": "TTF205",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¿Quién Es Jesús de Nazareth?",
+    "profesores": [
+      "Condori Jaime"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34398",
+    "sigla": "TTF205",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¿Quién Es Jesús de Nazareth?",
+    "profesores": [
+      "Martínez Marco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34399",
+    "sigla": "TTF205",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¿Quién Es Jesús de Nazareth?",
+    "profesores": [
+      "Martínez Marco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

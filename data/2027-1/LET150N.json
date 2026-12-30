@@ -1,0 +1,121 @@
+[
+  {
+    "nrc": "31638",
+    "sigla": "LET150N",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación en Lingüística I",
+    "profesores": [
+      "Vidal Margarita"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31641",
+    "sigla": "LET150N",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación en Lingüística I",
+    "profesores": [
+      "Quiroz Beatriz"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31643",
+    "sigla": "LET150N",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación en Lingüística I",
+    "profesores": [
+      "Toledo Gloria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35429",
+    "sigla": "LET150N",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación en Lingüística I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": []
+  }
+]

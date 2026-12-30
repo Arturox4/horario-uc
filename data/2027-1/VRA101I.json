@@ -1,0 +1,32 @@
+[
+  {
+    "nrc": "29064",
+    "sigla": "VRA101I",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Eximido Requisito de Ingles",
+    "profesores": [
+      "Vázquez María",
+      "Bustos Rocío",
+      "Hayet Bárbara",
+      "Vasconcellos Antonia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

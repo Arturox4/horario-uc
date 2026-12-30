@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "24190",
+    "sigla": "PSI4029",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Pasantía Doctoral en Psicología",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

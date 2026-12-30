@@ -1,0 +1,54 @@
+[
+  {
+    "nrc": "28027",
+    "sigla": "KIN202A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Ciclo Vital",
+    "profesores": [
+      "Basualto Patricia",
+      "Balbontin Fabiola",
+      "Calvo Maria",
+      "Campos Ricardo",
+      "Larenas Marion",
+      "Munoz Carolina",
+      "Munoz Karin",
+      "Parentini Nicole"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 120,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

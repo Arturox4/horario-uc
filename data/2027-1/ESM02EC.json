@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "28941",
+    "sigla": "ESM02EC",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Microeconomía",
+    "profesores": [
+      "Navarro Simón",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

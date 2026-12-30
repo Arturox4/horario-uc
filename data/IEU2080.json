@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "32700",
+    "sigla": "IEU2080",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Futuros Urbanos 2100: Planificación Integrada para Ciudades Sostenibles y Resilientes",
+    "profesores": [
+      "Vecchio Giovanni"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "CS405"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CS405"
+      }
+    ]
+  },
+  {
+    "nrc": "32701",
+    "sigla": "IEU2080",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Futuros Urbanos 2100: Planificación Integrada para Ciudades Sostenibles y Resilientes",
+    "profesores": [
+      "Pedraza Pedro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_EDUC"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AUD_EDUC"
+      }
+    ]
+  }
+]

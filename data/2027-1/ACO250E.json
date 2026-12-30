@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34811",
+    "sigla": "ACO250E",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Maquillaje Teatral",
+    "profesores": [
+      "Vasquez Lilian"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "nrc": "30924",
+    "sigla": "ICT3114",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Título Industrial Transporte (Proyecto de Título)",
+    "profesores": [
+      "Rizzi Luis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31148",
+    "sigla": "ICT3114",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Título Industrial Transporte (Proyecto de Título)",
+    "profesores": [
+      "Cherubini Angelo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31175",
+    "sigla": "ICT3114",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Título Industrial Transporte (Proyecto de Título)",
+    "profesores": [
+      "Ortega Patricia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

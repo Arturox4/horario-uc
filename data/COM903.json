@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "26750",
+    "sigla": "COM903",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desinformación, Noticias Falsas y Sociedad",
+    "profesores": [
+      "Orchard Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "D302"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "D302"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33269",
+    "sigla": "EAM2123",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestión de Proyectos en la Era de las Redes y la Ia",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 41,
+    "vacantes_disp": 41,
+    "bloques": []
+  }
+]

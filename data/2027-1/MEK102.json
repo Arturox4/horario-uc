@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "27110",
+    "sigla": "MEK102",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos Psicológicos para Kinesiología",
+    "profesores": [
+      "Bannen Germán",
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 134,
+    "vacantes_disp": 134,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

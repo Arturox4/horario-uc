@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34853",
+    "sigla": "PSI2509",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica en Psicología de la Salud",
+    "profesores": [
+      "Aracena Marcela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "PRA",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "PRA",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "nrc": "23239",
+    "sigla": "FIL7011",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Grupo de Investigación I",
+    "profesores": [
+      "Núñez Carlos",
+      "Gazmuri Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "23566",
+    "sigla": "FIL7011",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Grupo de Investigación I",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "34124",
+    "sigla": "FIL7011",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Grupo de Investigación I",
+    "profesores": [
+      "Silva Trinidad",
+      "Torres Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

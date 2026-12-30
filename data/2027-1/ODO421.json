@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "32180",
+    "sigla": "ODO421",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Imagenología Diagnóstica II",
+    "profesores": [
+      "Pinares Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

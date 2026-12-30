@@ -1,0 +1,370 @@
+[
+  {
+    "nrc": "26187",
+    "sigla": "LET0301",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Language I",
+    "profesores": [
+      "Saavedra Pablo",
+      "Arcaya Mauricio",
+      "David Viviana",
+      "Gatica Claudio",
+      "Márquez Verónica",
+      "Orellana Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 12,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26188",
+    "sigla": "LET0301",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Language I",
+    "profesores": [
+      "Sanchez Daniela",
+      "Gaete Rubén",
+      "Gonzalez Edward",
+      "Orellana Francisco",
+      "Saavedra Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 12,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26189",
+    "sigla": "LET0301",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Language I",
+    "profesores": [
+      "David Viviana",
+      "Armijo Claudia",
+      "Gaete Rubén",
+      "Gonzalez Edward",
+      "Guzmán Erika",
+      "Sanchez Daniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 12,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26190",
+    "sigla": "LET0301",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Language I",
+    "profesores": [
+      "Galdames Camila",
+      "Gaete Rubén",
+      "Gatica Claudio",
+      "Gonzalez Edward",
+      "Guzmán Erika"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 12,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26191",
+    "sigla": "LET0301",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Language I",
+    "profesores": [
+      "Gatica Claudio",
+      "Arcaya Mauricio",
+      "Armijo Claudia",
+      "David Viviana",
+      "Galdames Camila",
+      "Lobos Leyla"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 12,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

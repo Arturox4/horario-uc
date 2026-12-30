@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "33691",
+    "sigla": "BIO318E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Principios de Dinámica Poblacional: Teoría y Aplicaciones",
+    "profesores": [
+      "Lima Mauricio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

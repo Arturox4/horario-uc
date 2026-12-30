@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "22564",
+    "sigla": "IIQ3602",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biopolímeros",
+    "profesores": [
+      "Valenzuela Loreto"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

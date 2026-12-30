@@ -1,0 +1,266 @@
+[
+  {
+    "nrc": "34642",
+    "sigla": "COM143",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Bachmann Ingrid"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34463",
+    "sigla": "COM143",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Matus Pablo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34602",
+    "sigla": "COM143",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Kalawski Andres"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34656",
+    "sigla": "COM143",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Gonzalez Marcelo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34660",
+    "sigla": "COM143",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Olea Catalina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34664",
+    "sigla": "COM143",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Gonzalez Marcelo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34666",
+    "sigla": "COM143",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Escobar Benito"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34667",
+    "sigla": "COM143",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Narración",
+    "profesores": [
+      "Marquez Pablo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

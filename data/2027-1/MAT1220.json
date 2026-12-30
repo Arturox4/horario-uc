@@ -1,0 +1,137 @@
+[
+  {
+    "nrc": "17361",
+    "sigla": "MAT1220",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Figueroa Johanna"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 107,
+    "vacantes_disp": 107,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "21036",
+    "sigla": "MAT1220",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Barrios Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 195,
+    "vacantes_disp": 195,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24775",
+    "sigla": "MAT1220",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Chacón Oscar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

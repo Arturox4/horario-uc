@@ -1,0 +1,322 @@
+[
+  {
+    "nrc": "14505",
+    "sigla": "ICP700A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Accorsi Pedro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "15429",
+    "sigla": "ICP700A",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Alberti Carla"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "14544",
+    "sigla": "ICP700A",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Altman David"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "15435",
+    "sigla": "ICP700A",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Aydin Umut"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "14522",
+    "sigla": "ICP700A",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Casullo María"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  },
+  {
+    "nrc": "14541",
+    "sigla": "ICP700A",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Chuaqui Tomas"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  },
+  {
+    "nrc": "14520",
+    "sigla": "ICP700A",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Donoso Alfonso"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "15437",
+    "sigla": "ICP700A",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Gillooly Shauna"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  },
+  {
+    "nrc": "15439",
+    "sigla": "ICP700A",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Hernandez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  },
+  {
+    "nrc": "17223",
+    "sigla": "ICP700A",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Jenne Nicole"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "17238",
+    "sigla": "ICP700A",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Mardones Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  },
+  {
+    "nrc": "22016",
+    "sigla": "ICP700A",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Perez Carlos"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "33291",
+    "sigla": "ICP700A",
+    "seccion": "14",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Reyes-Housholder Catherine"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "33292",
+    "sigla": "ICP700A",
+    "seccion": "15",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Urdinez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "34512",
+    "sigla": "ICP700A",
+    "seccion": "16",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Suarez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "34513",
+    "sigla": "ICP700A",
+    "seccion": "17",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Grado I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "nrc": "32657",
+    "sigla": "TSL200P",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Familias, Comunidad y Educación",
+    "profesores": [
+      "Cortez-Monroy Fabiola"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 48,
+    "vacantes_disp": 48,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "32658",
+    "sigla": "TSL200P",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Familias, Comunidad y Educación",
+    "profesores": [
+      "Razeto Alicia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 48,
+    "vacantes_disp": 48,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33848",
+    "sigla": "TSL200P",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Familias, Comunidad y Educación",
+    "profesores": [
+      "Cortez-Monroy Fabiola"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

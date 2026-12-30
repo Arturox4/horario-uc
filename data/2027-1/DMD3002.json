@@ -1,0 +1,128 @@
+[
+  {
+    "nrc": "11276",
+    "sigla": "DMD3002",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Graduación II (Caso)",
+    "profesores": [
+      "Enteiche Nicolás",
+      "Alarcon Pablo",
+      "Ponce de Leon Sandra",
+      "Walker Patricio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 30,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "23013",
+    "sigla": "DMD3002",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Graduación II (Caso)",
+    "profesores": [
+      "Kubick Tomas",
+      "Espinosa Jorge",
+      "Fuica Sergio",
+      "Novoa Gabriela"
+    ],
+    "campus": "Casa Central",
+    "creditos": 30,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33607",
+    "sigla": "DMD3002",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Graduación II (Caso)",
+    "profesores": [
+      "Inostroza Maria",
+      "Carcamo Alejandro",
+      "Gomez Rosa",
+      "Saez Andres"
+    ],
+    "campus": "Casa Central",
+    "creditos": 30,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

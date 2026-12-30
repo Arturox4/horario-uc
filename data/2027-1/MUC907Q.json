@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32448",
+    "sigla": "MUC907Q",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Canto 7",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "32449",
+    "sigla": "MUC907Q",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Canto 7",
+    "profesores": [
+      "Sabate Patricio"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

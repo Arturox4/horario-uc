@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "27123",
+    "sigla": "MUC885A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal: Preparación para Concurso de Orquesta 3 Cuerdas Altas (Violín, Viola)",
+    "profesores": [
+      "Muñoz Miguel"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "31402",
+    "sigla": "MUC885A",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal: Preparación para Concurso de Orquesta 3 Cuerdas Altas (Violín, Viola)",
+    "profesores": [
+      "Muñoz Miguel"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "29523",
+    "sigla": "MUC885A",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal: Preparación para Concurso de Orquesta 3 Cuerdas Altas (Violín, Viola)",
+    "profesores": [
+      "Dourthe Alberto"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

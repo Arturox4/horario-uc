@@ -1,0 +1,103 @@
+[
+  {
+    "nrc": "30871",
+    "sigla": "BCH030",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Experiencias de Inmersión Académica y Profesional II",
+    "profesores": [
+      "Marshall Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30872",
+    "sigla": "BCH030",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Experiencias de Inmersión Académica y Profesional II",
+    "profesores": [
+      "Marshall Pablo",
+      "Videla Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30873",
+    "sigla": "BCH030",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Experiencias de Inmersión Académica y Profesional II",
+    "profesores": [
+      "Marshall Pablo",
+      "Bustos Angelica"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

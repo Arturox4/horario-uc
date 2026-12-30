@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32436",
+    "sigla": "MUC905C",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violonchelo 5",
+    "profesores": [
+      "Tagle Alejandro"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

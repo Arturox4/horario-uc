@@ -1,0 +1,38 @@
+[
+  {
+    "nrc": "13246",
+    "sigla": "QPG3103",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Química Orgánica Avanzada",
+    "profesores": [
+      "Perez Edwin",
+      "Lopez Jhon",
+      "Preite Marcelo",
+      "Sanchez Julio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 24,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

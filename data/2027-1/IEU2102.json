@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34365",
+    "sigla": "IEU2102",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ciudad, Urbanización y Urbanismo",
+    "profesores": [
+      "Ibarra Macarena"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

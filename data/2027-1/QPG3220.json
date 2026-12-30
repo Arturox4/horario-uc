@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "21606",
+    "sigla": "QPG3220",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Química de Organometálicos",
+    "profesores": [
+      "Rojas Rene",
+      "Cabrera Alan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31951",
+    "sigla": "DER107E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aguas en Chile: Uso, Gestión y Conflictos",
+    "profesores": [
+      "Rivera Daniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE208"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AE208"
+      }
+    ]
+  }
+]

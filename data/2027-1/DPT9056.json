@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "32967",
+    "sigla": "DPT9056",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Deporte Adaptado e Inclusión al Servicio de la Comunidad",
+    "profesores": [
+      "Carvajal Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34289",
+    "sigla": "DPT9056",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Deporte Adaptado e Inclusión al Servicio de la Comunidad",
+    "profesores": [
+      "Carvajal Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

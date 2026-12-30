@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28476",
+    "sigla": "FIZ2700",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fisica del Plasma",
+    "profesores": [
+      "Veloso Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 12,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "13280",
+    "sigla": "BIO2350",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria Profesional Dirigida",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28261",
+    "sigla": "IEU2051",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Género y Ciudad: Aproximaciones a Un Urbanismo Feminista",
+    "profesores": [
+      "Reyes Vania"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33855",
+    "sigla": "IEU2051",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Género y Ciudad: Aproximaciones a Un Urbanismo Feminista",
+    "profesores": [
+      "Riveros Norma"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "23387",
+    "sigla": "MUC925",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Pianístico 2",
+    "profesores": [
+      "Rosas Constanza"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

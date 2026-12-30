@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28485",
+    "sigla": "MUC905H",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fagot 5",
+    "profesores": [
+      "Miranda Monzerrat"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

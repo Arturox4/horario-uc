@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33043",
+    "sigla": "EAM2076",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Amazing Race",
+    "profesores": [
+      "Jordan Rodrigo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 2,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

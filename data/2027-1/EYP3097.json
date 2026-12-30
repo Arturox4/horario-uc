@@ -1,0 +1,662 @@
+[
+  {
+    "nrc": "29165",
+    "sigla": "EYP3097",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29166",
+    "sigla": "EYP3097",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29198",
+    "sigla": "EYP3097",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29199",
+    "sigla": "EYP3097",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29200",
+    "sigla": "EYP3097",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29201",
+    "sigla": "EYP3097",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29202",
+    "sigla": "EYP3097",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29203",
+    "sigla": "EYP3097",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29204",
+    "sigla": "EYP3097",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29205",
+    "sigla": "EYP3097",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34340",
+    "sigla": "EYP3097",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34343",
+    "sigla": "EYP3097",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34344",
+    "sigla": "EYP3097",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34345",
+    "sigla": "EYP3097",
+    "seccion": "14",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34346",
+    "sigla": "EYP3097",
+    "seccion": "15",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34347",
+    "sigla": "EYP3097",
+    "seccion": "16",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34348",
+    "sigla": "EYP3097",
+    "seccion": "17",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34349",
+    "sigla": "EYP3097",
+    "seccion": "18",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34350",
+    "sigla": "EYP3097",
+    "seccion": "19",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34351",
+    "sigla": "EYP3097",
+    "seccion": "20",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Márquez Maritza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

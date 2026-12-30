@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "26765",
+    "sigla": "LET202G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Misterioso Caso del Curso de Ficción Policial",
+    "profesores": [
+      "Gonzalez Marcelo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP601"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP601"
+      }
+    ]
+  }
+]

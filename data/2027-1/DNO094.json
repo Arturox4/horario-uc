@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33470",
+    "sigla": "DNO094",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Factores Humanos para el Diseño de Sistemas",
+    "profesores": [
+      "Diaz Rodrigo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 37,
+    "vacantes_disp": 37,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

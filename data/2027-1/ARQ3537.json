@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "26448",
+    "sigla": "ARQ3537",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Herramientas para la Regeneración Urbano-Habitacional de Territorios Vulnerables",
+    "profesores": [
+      "Tapia Nestor",
+      "Viada Laura"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

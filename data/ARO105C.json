@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "27051",
+    "sigla": "ARO105C",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arte y Patrimonio",
+    "profesores": [
+      "Miranda Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 86,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AP203"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AP203"
+      }
+    ]
+  }
+]

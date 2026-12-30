@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "33441",
+    "sigla": "EYP2436",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Estadístico Multivariado",
+    "profesores": [
+      "Acosta Jonathan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

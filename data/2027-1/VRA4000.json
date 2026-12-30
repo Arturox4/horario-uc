@@ -1,0 +1,202 @@
+[
+  {
+    "nrc": "25704",
+    "sigla": "VRA4000",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 700,
+    "vacantes_disp": 700,
+    "bloques": []
+  },
+  {
+    "nrc": "27206",
+    "sigla": "VRA4000",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 999,
+    "vacantes_disp": 999,
+    "bloques": []
+  },
+  {
+    "nrc": "27208",
+    "sigla": "VRA4000",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1001,
+    "vacantes_disp": 1001,
+    "bloques": []
+  },
+  {
+    "nrc": "27209",
+    "sigla": "VRA4000",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1000,
+    "vacantes_disp": 1000,
+    "bloques": []
+  },
+  {
+    "nrc": "27210",
+    "sigla": "VRA4000",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1000,
+    "vacantes_disp": 1000,
+    "bloques": []
+  },
+  {
+    "nrc": "27839",
+    "sigla": "VRA4000",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1000,
+    "vacantes_disp": 1000,
+    "bloques": []
+  },
+  {
+    "nrc": "27840",
+    "sigla": "VRA4000",
+    "seccion": "7",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 999,
+    "vacantes_disp": 999,
+    "bloques": []
+  },
+  {
+    "nrc": "27841",
+    "sigla": "VRA4000",
+    "seccion": "8",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 999,
+    "vacantes_disp": 999,
+    "bloques": []
+  },
+  {
+    "nrc": "27842",
+    "sigla": "VRA4000",
+    "seccion": "9",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 999,
+    "vacantes_disp": 999,
+    "bloques": []
+  },
+  {
+    "nrc": "27843",
+    "sigla": "VRA4000",
+    "seccion": "10",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad Académica en la Uc",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 900,
+    "vacantes_disp": 900,
+    "bloques": []
+  }
+]

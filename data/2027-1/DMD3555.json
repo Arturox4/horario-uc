@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34855",
+    "sigla": "DMD3555",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Internalización del Derecho Constitucional",
+    "profesores": [
+      "Salinas Hernan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31667",
+    "sigla": "EDU0727",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Género, Interseccionalidad y Educación",
+    "profesores": [
+      "Errazuriz Valentina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 24,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,431 @@
+[
+  {
+    "nrc": "26053",
+    "sigla": "DPT5000",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Montoya David"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "12245",
+    "sigla": "DPT5000",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Castro Paulo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "12232",
+    "sigla": "DPT5000",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Montoya David"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "12220",
+    "sigla": "DPT5000",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Castro Paulo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "12238",
+    "sigla": "DPT5000",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Luvizetto Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "19139",
+    "sigla": "DPT5000",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Montoya David"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24843",
+    "sigla": "DPT5000",
+    "seccion": "7",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Lopez Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24844",
+    "sigla": "DPT5000",
+    "seccion": "8",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Lopez Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26097",
+    "sigla": "DPT5000",
+    "seccion": "9",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Lopez Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31993",
+    "sigla": "DPT5000",
+    "seccion": "11",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Avalos Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31994",
+    "sigla": "DPT5000",
+    "seccion": "12",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acondicionamiento Fisico Con Pesas I",
+    "profesores": [
+      "Avalos Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

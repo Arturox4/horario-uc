@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "19323",
+    "sigla": "MMN1040",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Medicina Nuclear Iiia",
+    "profesores": [
+      "Quintana Juan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

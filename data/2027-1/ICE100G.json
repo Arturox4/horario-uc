@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31909",
+    "sigla": "ICE100G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Chile: País Sísmico",
+    "profesores": [
+      "Crempien Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

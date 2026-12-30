@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "23246",
+    "sigla": "DER901P",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ética Profesional (Derecho Penal)",
+    "profesores": [
+      "Riquelme Eduardo",
+      "Contreras Sebastian"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 53,
+    "vacantes_disp": 53,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

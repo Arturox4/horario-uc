@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "13932",
+    "sigla": "COM200",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ética de las Comunicaciones",
+    "profesores": [
+      "López Ignacio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "17189",
+    "sigla": "COM200",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ética de las Comunicaciones",
+    "profesores": [
+      "Yez Lyuba"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 53,
+    "vacantes_disp": 53,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

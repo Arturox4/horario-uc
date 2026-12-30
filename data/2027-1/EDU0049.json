@@ -1,0 +1,200 @@
+[
+  {
+    "nrc": "33217",
+    "sigla": "EDU0049",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Postítulo en Religión Católica para Básica y Media",
+    "profesores": [
+      "Cortes Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33224",
+    "sigla": "EDU0049",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Postítulo en Religión Católica para Básica y Media",
+    "profesores": [
+      "Jimenez Gabriel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33230",
+    "sigla": "EDU0049",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Postítulo en Religión Católica para Básica y Media",
+    "profesores": [
+      "Retamal Simón"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33231",
+    "sigla": "EDU0049",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Postítulo en Religión Católica para Básica y Media",
+    "profesores": [
+      "López Laura"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33232",
+    "sigla": "EDU0049",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Postítulo en Religión Católica para Básica y Media",
+    "profesores": [
+      "Fones Camila"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33233",
+    "sigla": "EDU0049",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Postítulo en Religión Católica para Básica y Media",
+    "profesores": [
+      "Theza Diego"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

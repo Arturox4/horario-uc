@@ -1,0 +1,101 @@
+[
+  {
+    "nrc": "20732",
+    "sigla": "TTF068",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Matrimonio Cristiano Hoy",
+    "profesores": [
+      "Verdugo Claudio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "MSANTANDER"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "MSANTANDER"
+      }
+    ]
+  },
+  {
+    "nrc": "27692",
+    "sigla": "TTF068",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Matrimonio Cristiano Hoy",
+    "profesores": [
+      "Martínez Marco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "N13-A"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "N13-A"
+      }
+    ]
+  },
+  {
+    "nrc": "31218",
+    "sigla": "TTF068",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Matrimonio Cristiano Hoy",
+    "profesores": [
+      "Martínez Marco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "N13-A"
+      },
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "N13-A"
+      }
+    ]
+  }
+]

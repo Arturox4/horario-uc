@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "25548",
+    "sigla": "SOL3091",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis Doctoral II",
+    "profesores": [
+      "Salinas Viviana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  }
+]

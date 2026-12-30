@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "13097",
+    "sigla": "EAE300B",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Titulo",
+    "profesores": [
+      "Vial Bernardita"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 18,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": []
+  }
+]

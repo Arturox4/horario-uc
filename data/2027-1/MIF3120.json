@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "30985",
+    "sigla": "MIF3120",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Actividad Final de Graduación II",
+    "profesores": [
+      "Buchuk David",
+      "Reyes Tomas"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 800,
+    "vacantes_disp": 800,
+    "bloques": []
+  }
+]

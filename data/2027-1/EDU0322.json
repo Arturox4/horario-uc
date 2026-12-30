@@ -1,0 +1,134 @@
+[
+  {
+    "nrc": "10781",
+    "sigla": "EDU0322",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Literatura para Niños",
+    "profesores": [
+      "Ow Maili"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "27253",
+    "sigla": "EDU0322",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Literatura para Niños",
+    "profesores": [
+      "Ow Maili"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31653",
+    "sigla": "EDU0322",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Literatura para Niños",
+    "profesores": [
+      "Arellano Trinidad"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31654",
+    "sigla": "EDU0322",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Literatura para Niños",
+    "profesores": [
+      "Gutierrez Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

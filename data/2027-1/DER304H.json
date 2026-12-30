@@ -1,0 +1,70 @@
+[
+  {
+    "nrc": "21891",
+    "sigla": "DER304H",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Clínica Jurídica I (Derecho Penal)",
+    "profesores": [
+      "Santibanez Maria",
+      "Castillo Jaime"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "21893",
+    "sigla": "DER304H",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Clínica Jurídica I (Derecho Penal)",
+    "profesores": [
+      "Santibanez Maria",
+      "Julio Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

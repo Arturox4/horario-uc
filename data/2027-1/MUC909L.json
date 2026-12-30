@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "31774",
+    "sigla": "MUC909L",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Corno 9",
+    "profesores": [
+      "Ibañez Jaime"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34229",
+    "sigla": "MUC909L",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Corno 9",
+    "profesores": [
+      "Cáceres Eugenio"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

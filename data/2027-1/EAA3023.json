@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "26055",
+    "sigla": "EAA3023",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Negociación y Resolución de Conflictos",
+    "profesores": [
+      "Kausel Edgar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  },
+  {
+    "nrc": "34199",
+    "sigla": "EAA3023",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Negociación y Resolución de Conflictos",
+    "profesores": [
+      "Kausel Edgar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 62,
+    "vacantes_disp": 62,
+    "bloques": []
+  }
+]

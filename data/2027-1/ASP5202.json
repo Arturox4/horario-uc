@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35026",
+    "sigla": "ASP5202",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Planetas Extrasolares",
+    "profesores": [
+      "Mulders Gijs"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 29,
+    "vacantes_disp": 29,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

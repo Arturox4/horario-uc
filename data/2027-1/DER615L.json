@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35007",
+    "sigla": "DER615L",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Derecho Internacional Aplicado: Casos y Criterios Relevantes",
+    "profesores": [
+      "Salinas Hernan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

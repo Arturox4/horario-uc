@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32923",
+    "sigla": "PSI2546",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica en Psicología Clínica",
+    "profesores": [
+      "Solis Ana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "35456",
+    "sigla": "ENA3522",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Especialidad de Enfermería en Cuidados Críticos del Adulto II",
+    "profesores": [
+      "Rojas Noelia",
+      "Leiva Silvana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  }
+]

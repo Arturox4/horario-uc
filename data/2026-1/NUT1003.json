@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "25225",
+    "sigla": "NUT1003",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Nutrición y Deporte",
+    "profesores": [
+      "Rios Mauricio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 76,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "CS204"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "CS204"
+      }
+    ]
+  }
+]

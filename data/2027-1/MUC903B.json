@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32428",
+    "sigla": "MUC903B",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Viola 3",
+    "profesores": [
+      "Rossi Georgina"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

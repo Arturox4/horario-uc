@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "31789",
+    "sigla": "MUC912Z",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Guitarra 12",
+    "profesores": [
+      "Orlandini Luis"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34356",
+    "sigla": "MUC912Z",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Guitarra 12",
+    "profesores": [
+      "Escobar José"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

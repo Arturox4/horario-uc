@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "29785",
+    "sigla": "MUC4013",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Interpretación de Nueva Música",
+    "profesores": [
+      "Fischer Adriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

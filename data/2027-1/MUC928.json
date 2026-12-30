@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "28001",
+    "sigla": "MUC928",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Ópera 5",
+    "profesores": [
+      "Sabate Patricio"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

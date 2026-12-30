@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32835",
+    "sigla": "BIO5253",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis en Neurociencias IV",
+    "profesores": [
+      "Campusano Jorge"
+    ],
+    "campus": "Casa Central",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34266",
+    "sigla": "BIO5253",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis en Neurociencias IV",
+    "profesores": [
+      "Perez Claudio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

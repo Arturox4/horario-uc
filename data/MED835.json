@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34415",
+    "sigla": "MED835",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Salud y Desigualdades Sociales",
+    "profesores": [
+      "Cabib Ignacio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 37,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

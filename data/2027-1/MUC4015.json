@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "33174",
+    "sigla": "MUC4015",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Solmisación",
+    "profesores": [
+      "Allende Gina"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

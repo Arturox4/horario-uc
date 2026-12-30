@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "26472",
+    "sigla": "ARQ3002",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arquitecturas en America Latina",
+    "profesores": [
+      "Sato Alberto",
+      "Bermudez Billy"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 47,
+    "vacantes_disp": 47,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

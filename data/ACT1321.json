@@ -1,0 +1,134 @@
+[
+  {
+    "nrc": "31322",
+    "sigla": "ACT1321",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Gutierrez Marcelo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "C510"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "C510"
+      }
+    ]
+  },
+  {
+    "nrc": "31323",
+    "sigla": "ACT1321",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Lasen Matías"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "B-104"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "B-104"
+      }
+    ]
+  },
+  {
+    "nrc": "31324",
+    "sigla": "ACT1321",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Gallo Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "C508"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "C508"
+      }
+    ]
+  },
+  {
+    "nrc": "32152",
+    "sigla": "ACT1321",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Olea Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AG1"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AG1"
+      }
+    ]
+  }
+]

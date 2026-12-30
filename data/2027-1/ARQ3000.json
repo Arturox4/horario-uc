@@ -1,0 +1,174 @@
+[
+  {
+    "nrc": "25074",
+    "sigla": "ARQ3000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Formulación de Proyectos de Investigación",
+    "profesores": [
+      "Perez Soledad"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31629",
+    "sigla": "ARQ3000",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Formulación de Proyectos de Investigación",
+    "profesores": [
+      "Carrasco Gonzalo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33628",
+    "sigla": "ARQ3000",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Formulación de Proyectos de Investigación",
+    "profesores": [
+      "Tironi Martin"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 13,
+    "vacantes_disp": 13,
+    "bloques": []
+  },
+  {
+    "nrc": "34460",
+    "sigla": "ARQ3000",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Formulación de Proyectos de Investigación",
+    "profesores": [
+      "Aguirre Paula"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34629",
+    "sigla": "ARQ3000",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Formulación de Proyectos de Investigación",
+    "profesores": [
+      "Perez Soledad"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": []
+  },
+  {
+    "nrc": "34817",
+    "sigla": "ARQ3000",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Formulación de Proyectos de Investigación",
+    "profesores": [
+      "Prieto Alejandro"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

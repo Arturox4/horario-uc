@@ -1,0 +1,101 @@
+[
+  {
+    "nrc": "30433",
+    "sigla": "FIL2006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Argumentación",
+    "profesores": [
+      "Castaneda Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 66,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R4"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R4"
+      }
+    ]
+  },
+  {
+    "nrc": "30434",
+    "sigla": "FIL2006",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Argumentación",
+    "profesores": [
+      "Castaneda Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 67,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "R4"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "R4"
+      }
+    ]
+  },
+  {
+    "nrc": "34244",
+    "sigla": "FIL2006",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Argumentación",
+    "profesores": [
+      "Castaneda Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 65,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "R3"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "R3"
+      }
+    ]
+  }
+]

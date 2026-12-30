@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "35468",
+    "sigla": "ENL3220",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Enfermería en Cuidados Críticos en el Recién Nacido de Alto Riesgo II",
+    "profesores": [
+      "Soto Paula",
+      "Martinez Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  }
+]

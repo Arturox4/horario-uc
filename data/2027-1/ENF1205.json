@@ -1,0 +1,82 @@
+[
+  {
+    "nrc": "26245",
+    "sigla": "ENF1205",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cuidados de Enfermería I",
+    "profesores": [
+      "Caba Paola",
+      "Osorio Tatiana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 42,
+    "vacantes_disp": 42,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26250",
+    "sigla": "ENF1205",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cuidados de Enfermería I",
+    "profesores": [
+      "González Marcela",
+      "Luengo Rosario"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

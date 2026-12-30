@@ -1,0 +1,134 @@
+[
+  {
+    "nrc": "29503",
+    "sigla": "ACT1321",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Gutierrez Marcelo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 61,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31158",
+    "sigla": "ACT1321",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Lasen Matías"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 61,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31159",
+    "sigla": "ACT1321",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Gallo Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 61,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34814",
+    "sigla": "ACT1321",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Diálogo Teatral para la Comunicación Escénica",
+    "profesores": [
+      "Muñoz Mariana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 61,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

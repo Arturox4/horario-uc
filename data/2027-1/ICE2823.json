@@ -1,0 +1,47 @@
+[
+  {
+    "nrc": "35174",
+    "sigla": "ICE2823",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Diseño de Estructuras de Acero (Capstone)",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

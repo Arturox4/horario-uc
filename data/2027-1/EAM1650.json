@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32966",
+    "sigla": "EAM1650",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Marketing para los Negocios",
+    "profesores": [
+      "Ibañez Jorge"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  },
+  {
+    "nrc": "35099",
+    "sigla": "EAM1650",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Marketing para los Negocios",
+    "profesores": [
+      "Palacios Luis"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

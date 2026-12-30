@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "15511",
+    "sigla": "VIP070",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Investigación y Enseñanza Basado en Evidencias I",
+    "profesores": [
+      "Marques Maria"
+    ],
+    "campus": "Villarrica",
+    "creditos": 5,
+    "vacantes_total": 28,
+    "vacantes_disp": 28,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

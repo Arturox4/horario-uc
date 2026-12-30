@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32869",
+    "sigla": "GOB2020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Segregación y Desigualdad en la Ciudad",
+    "profesores": [
+      "Asahi Kenzo",
+      "Razmilic Slaven"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 76,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "FT-102"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "FT-102"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "K203"
+      }
+    ]
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "nrc": "34320",
+    "sigla": "DPT6381",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fútbol Sala I",
+    "profesores": [
+      "Pozo Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26128",
+    "sigla": "DPT6381",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fútbol Sala I",
+    "profesores": [
+      "Pozo Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26129",
+    "sigla": "DPT6381",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fútbol Sala I",
+    "profesores": [
+      "Pozo Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26131",
+    "sigla": "DPT6381",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fútbol Sala I",
+    "profesores": [
+      "Guerra Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

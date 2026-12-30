@@ -1,0 +1,100 @@
+[
+  {
+    "nrc": "19889",
+    "sigla": "EYP1707",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción al Manejo y Exploración de Datos",
+    "profesores": [
+      "Olea Ricardo",
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31057",
+    "sigla": "EYP1707",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción al Manejo y Exploración de Datos",
+    "profesores": [
+      "Morales Bladimir",
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 55,
+    "vacantes_disp": 55,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

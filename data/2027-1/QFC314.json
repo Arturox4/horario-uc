@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33244",
+    "sigla": "QFC314",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Residencia Farmacia Clínica en Medicina Interna e Infectología",
+    "profesores": [
+      "Plaza Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

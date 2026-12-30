@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "31455",
+    "sigla": "SOL152S",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Comunicacion Estrategica",
+    "profesores": [
+      "Aravena Daniela",
+      "Leon Sylvia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 42,
+    "vacantes_disp": 42,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

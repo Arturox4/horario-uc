@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "17351",
+    "sigla": "IHI2323",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de Género en Chile",
+    "profesores": [
+      "Townsend Brandi"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 55,
+    "vacantes_disp": 55,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

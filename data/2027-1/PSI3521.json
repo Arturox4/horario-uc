@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "11440",
+    "sigla": "PSI3521",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Evaluación de Personas en Organizaciones",
+    "profesores": [
+      "Lizama Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 55,
+    "vacantes_disp": 55,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

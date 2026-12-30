@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "11310",
+    "sigla": "AQH0300",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arquitectura y la Tradición Moderna",
+    "profesores": [
+      "Torrent Horacio",
+      "Osorio Vicente"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 95,
+    "vacantes_disp": 95,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

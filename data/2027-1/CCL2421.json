@@ -1,0 +1,48 @@
+[
+  {
+    "nrc": "28697",
+    "sigla": "CCL2421",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Anatomía de la Construcción",
+    "profesores": [
+      "Rodriguez Gonzalo",
+      "Caamaño José"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "18975",
+    "sigla": "COM628",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cine Clásico",
+    "profesores": [
+      "Blanco Luis"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "nrc": "35154",
+    "sigla": "FAR4032",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Morales Cristian"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35155",
+    "sigla": "FAR4032",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Salazar Adriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35157",
+    "sigla": "FAR4032",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Cadiz Rodrigo"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35158",
+    "sigla": "FAR4032",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Sedano Ana"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35159",
+    "sigla": "FAR4032",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Grass Milena"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35160",
+    "sigla": "FAR4032",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Farias Miguel"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35161",
+    "sigla": "FAR4032",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Atencio David"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35162",
+    "sigla": "FAR4032",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Espinoza Danilo"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35163",
+    "sigla": "FAR4032",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Espinoza Danilo"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35164",
+    "sigla": "FAR4032",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Party Daniel"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35165",
+    "sigla": "FAR4032",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Grass Milena"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35166",
+    "sigla": "FAR4032",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis I",
+    "profesores": [
+      "Fernandez Diego"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "nrc": "22621",
+    "sigla": "SOL126S",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Metodologia de la Investigacion Social",
+    "profesores": [
+      "Ossandon Joaquin"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 90,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34628",
+    "sigla": "SOL126S",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Metodologia de la Investigacion Social",
+    "profesores": [
+      "Reyes Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

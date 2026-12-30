@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "31220",
+    "sigla": "TTF073",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fin de los Tiempos. Mitos y Realidad",
+    "profesores": [
+      "Rojas Franco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "FT-102"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "FT-102"
+      }
+    ]
+  },
+  {
+    "nrc": "33860",
+    "sigla": "TTF073",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fin de los Tiempos. Mitos y Realidad",
+    "profesores": [
+      "Cracogna Sergio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "N8"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "N8"
+      }
+    ]
+  }
+]

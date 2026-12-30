@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32927",
+    "sigla": "IHI0528",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arte, Cultura y Política en la Edad de Oro del Siglo Xx, 1945-1973",
+    "profesores": [
+      "Albornoz César"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AP001"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AP001"
+      }
+    ]
+  }
+]

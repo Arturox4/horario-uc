@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31097",
+    "sigla": "MPL1010",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Anatomía Patológica y Laboratorio Clínico Iia",
+    "profesores": [
+      "Valbuena Jose"
+    ],
+    "campus": "Casa Central",
+    "creditos": 70,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

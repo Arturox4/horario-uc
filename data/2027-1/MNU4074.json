@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "35349",
+    "sigla": "MNU4074",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Bases Fisiopatologicas de la Prescripción Dietética",
+    "profesores": [
+      "Parada Alejandra"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

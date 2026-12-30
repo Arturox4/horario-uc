@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "15521",
+    "sigla": "COM490",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional",
+    "profesores": [
+      "Bravo Paulina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

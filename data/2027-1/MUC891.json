@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31517",
+    "sigla": "MUC891",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Culturas Musicales del Mundo",
+    "profesores": [
+      "Diaz Leonardo"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 21,
+    "vacantes_disp": 21,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "nrc": "29789",
+    "sigla": "MUC4009",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interpretación Musical 3",
+    "profesores": [
+      "Ramos Felipe"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "31443",
+    "sigla": "MUC4009",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interpretación Musical 3",
+    "profesores": [
+      "Osten Martin"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34946",
+    "sigla": "MUC4009",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interpretación Musical 3",
+    "profesores": [
+      "Lavado Guillermo"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34947",
+    "sigla": "MUC4009",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interpretación Musical 3",
+    "profesores": [
+      "Pereira Claudia"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34949",
+    "sigla": "MUC4009",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interpretación Musical 3",
+    "profesores": [
+      "Rossi Georgina"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34950",
+    "sigla": "MUC4009",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interpretación Musical 3",
+    "profesores": [
+      "Pinzon Jorge"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34951",
+    "sigla": "MUC4009",
+    "seccion": "7",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interpretación Musical 3",
+    "profesores": [
+      "Chung Liza"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

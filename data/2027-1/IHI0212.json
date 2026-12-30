@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "15347",
+    "sigla": "IHI0212",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de Chile Colonial",
+    "profesores": [
+      "Valenzuela Jaime"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 42,
+    "vacantes_disp": 42,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

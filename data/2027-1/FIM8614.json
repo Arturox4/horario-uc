@@ -1,0 +1,202 @@
+[
+  {
+    "nrc": "31418",
+    "sigla": "FIM8614",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Mejia Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33560",
+    "sigla": "FIM8614",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Bañados Maximo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33561",
+    "sigla": "FIM8614",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Caprile Paola"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33562",
+    "sigla": "FIM8614",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Cottin Giovanna"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33563",
+    "sigla": "FIM8614",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Goyeneche Dardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33564",
+    "sigla": "FIM8614",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Maze Jeronimo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34985",
+    "sigla": "FIM8614",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Faraggi Alberto"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34986",
+    "sigla": "FIM8614",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Stockmeyer Edgardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34987",
+    "sigla": "FIM8614",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Munoz Enrique"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34988",
+    "sigla": "FIM8614",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Garay Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12950",
+    "sigla": "EAA200P",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Practica Profesional",
+    "profesores": [
+      "Caceres Nora"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 309,
+    "vacantes_disp": 309,
+    "bloques": []
+  }
+]

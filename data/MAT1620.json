@@ -1,0 +1,1042 @@
+[
+  {
+    "nrc": "14182",
+    "sigla": "MAT1620",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Barrios Francisco",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 110,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "AE202"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14178",
+    "sigla": "MAT1620",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Barrios Francisco",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 86,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B17"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14174",
+    "sigla": "MAT1620",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Zegarra Luis",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 111,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B23"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14163",
+    "sigla": "MAT1620",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Zegarra Luis",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "E10"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14170",
+    "sigla": "MAT1620",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Velozo Anibal",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 115,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B23"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14166",
+    "sigla": "MAT1620",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Velozo Anibal",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B18"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "11704",
+    "sigla": "MAT1620",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Rivera Wolfgang",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 111,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "BC24"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "11684",
+    "sigla": "MAT1620",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Rivera Wolfgang",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 87,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B17"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14159",
+    "sigla": "MAT1620",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Chuaqui Martin",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 103,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B12"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14185",
+    "sigla": "MAT1620",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Chuaqui Martin",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 76,
+    "vacantes_disp": 11,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "D305"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14195",
+    "sigla": "MAT1620",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Rivera Yazmin",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 114,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "ALT"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "AE201"
+      }
+    ]
+  },
+  {
+    "nrc": "14191",
+    "sigla": "MAT1620",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Rivera Yazmin",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AUD_AP"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "ALT"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "AE003"
+      }
+    ]
+  },
+  {
+    "nrc": "20828",
+    "sigla": "MAT1620",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Chacón Oscar",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 83,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "M2"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "M2"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "M2"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "N7"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "20829",
+    "sigla": "MAT1620",
+    "seccion": "14",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Chacón Oscar",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 96,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "M2"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "M2"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "M2"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "CS204"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "20832",
+    "sigla": "MAT1620",
+    "seccion": "15",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Maturana Hugo",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 110,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "AE202"
+      }
+    ]
+  },
+  {
+    "nrc": "20833",
+    "sigla": "MAT1620",
+    "seccion": "16",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Maturana Hugo",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 87,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "AE105"
+      }
+    ]
+  },
+  {
+    "nrc": "24332",
+    "sigla": "MAT1620",
+    "seccion": "17",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "González Cristian",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 115,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "AE004"
+      }
+    ]
+  },
+  {
+    "nrc": "24333",
+    "sigla": "MAT1620",
+    "seccion": "18",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "González Cristian",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 93,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A7"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "AE203"
+      }
+    ]
+  },
+  {
+    "nrc": "35311",
+    "sigla": "MAT1620",
+    "seccion": "19",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Vásquez Esteban",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 44,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP501"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP501"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP501"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "E17"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "C301"
+      }
+    ]
+  },
+  {
+    "nrc": "35312",
+    "sigla": "MAT1620",
+    "seccion": "20",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Sánchez Camilo",
+      "Vidal Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 58,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AL3"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AL3"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AL3"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "C307"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "AP003"
+      }
+    ]
+  }
+]

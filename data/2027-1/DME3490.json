@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "22370",
+    "sigla": "DME3490",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Mercado de Capitales",
+    "profesores": [
+      "Gaspar Jose"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": []
+  }
+]

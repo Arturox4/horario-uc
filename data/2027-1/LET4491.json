@@ -1,0 +1,82 @@
+[
+  {
+    "nrc": "21054",
+    "sigla": "LET4491",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Oteiza Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "21055",
+    "sigla": "LET4491",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Toledo Gloria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "21056",
+    "sigla": "LET4491",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Vidal Margarita"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "32580",
+    "sigla": "LET4491",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Gonzalez Carlos"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

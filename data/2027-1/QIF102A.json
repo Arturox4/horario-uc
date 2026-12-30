@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "12089",
+    "sigla": "QIF102A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fármaco-Química II",
+    "profesores": [
+      "Espinosa Christian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

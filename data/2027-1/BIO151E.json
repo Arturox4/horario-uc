@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "15302",
+    "sigla": "BIO151E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de Microorganismos",
+    "profesores": [
+      "Carcamo Gerardo",
+      "Serrano Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 82,
+    "vacantes_disp": 82,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

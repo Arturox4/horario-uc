@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "29935",
+    "sigla": "MEK204C",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Farmacología para Kinesiología",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

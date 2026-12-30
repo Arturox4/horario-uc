@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26305",
+    "sigla": "AQT020T",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título II",
+    "profesores": [
+      "Martinez Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 30,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

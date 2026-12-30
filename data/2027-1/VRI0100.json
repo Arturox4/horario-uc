@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27616",
+    "sigla": "VRI0100",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Placement English Test",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 400,
+    "vacantes_disp": 400,
+    "bloques": []
+  }
+]

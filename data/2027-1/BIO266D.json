@@ -1,0 +1,53 @@
+[
+  {
+    "nrc": "13347",
+    "sigla": "BIO266D",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Laboratorio Bioquimica I: Biologia Celular",
+    "profesores": [
+      "Olguin Hugo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 54,
+    "vacantes_disp": 54,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "33433",
+    "sigla": "MED860",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Inserción Temprana en Investigación en Salud",
+    "profesores": [
+      "Bizama Carolina",
+      "Rovegno David"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 125,
+    "vacantes_disp": 125,
+    "bloques": []
+  }
+]

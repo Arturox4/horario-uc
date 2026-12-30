@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "31695",
+    "sigla": "ENA3521",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Especialidad de Enfermería en Cuidados Críticos del Adulto I",
+    "profesores": [
+      "Rojas Noelia",
+      "Leiva Silvana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": []
+  }
+]

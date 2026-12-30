@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28765",
+    "sigla": "FIL2006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Argumentación",
+    "profesores": [
+      "Castaneda Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 68,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R4"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R4"
+      }
+    ]
+  },
+  {
+    "nrc": "28766",
+    "sigla": "FIL2006",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Argumentación",
+    "profesores": [
+      "Castaneda Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "R4"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "R4"
+      }
+    ]
+  }
+]

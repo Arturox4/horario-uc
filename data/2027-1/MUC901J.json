@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "30205",
+    "sigla": "MUC901J",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trompeta 1",
+    "profesores": [
+      "Quintanilla Hermes"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35223",
+    "sigla": "MUC901J",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trompeta 1",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

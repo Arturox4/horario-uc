@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "34019",
+    "sigla": "CSS3001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Alimentos Tradicionales Chilenos y Beneficios para la Salud",
+    "profesores": [
+      "Echeverria Francisca",
+      "Fredes Carolina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

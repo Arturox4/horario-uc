@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35131",
+    "sigla": "EMA3012",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Ética de los Negocios",
+    "profesores": [
+      "Guajardo Constanza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 9,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

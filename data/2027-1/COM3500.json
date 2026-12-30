@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "13996",
+    "sigla": "COM3500",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía Política de las Comunicaciones",
+    "profesores": [
+      "Godoy Sergio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "15319",
+    "sigla": "COM3500",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía Política de las Comunicaciones",
+    "profesores": [
+      "Godoy Sergio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

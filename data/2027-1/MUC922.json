@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27278",
+    "sigla": "MUC922",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Nueva Música para Guitarra 1",
+    "profesores": [
+      "Castro Diego"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

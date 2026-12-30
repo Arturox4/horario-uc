@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32342",
+    "sigla": "TER003",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Religiones y Cosmovisiones Indígenas en América Latina",
+    "profesores": [
+      "Cardoso Edilmar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AP403"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AP403"
+      }
+    ]
+  }
+]

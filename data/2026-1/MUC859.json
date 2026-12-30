@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "18139",
+    "sigla": "MUC859",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Música, Ciencia y Tecnología",
+    "profesores": [
+      "Cadiz Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 81,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "D302"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "D302"
+      }
+    ]
+  }
+]

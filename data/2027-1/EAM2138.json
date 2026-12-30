@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33911",
+    "sigla": "EAM2138",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Family Office: Gestión Patrimonial y Estrategia de Inversiones",
+    "profesores": [
+      "Bianchi Roberto"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 38,
+    "vacantes_disp": 38,
+    "bloques": []
+  }
+]

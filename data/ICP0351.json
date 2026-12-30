@@ -1,0 +1,43 @@
+[
+  {
+    "nrc": "29788",
+    "sigla": "ICP0351",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Institucional y Socioeconómico de Asia",
+    "profesores": [
+      "Duran Roberto",
+      "Freites Andrea",
+      "Rehner Johannes"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 73,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "ED112"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "ED112"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "AG3"
+      }
+    ]
+  }
+]

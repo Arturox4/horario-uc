@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32946",
+    "sigla": "EAM1100",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Cuantitativo para la Toma de Decisiones",
+    "profesores": [
+      "Vicuna Maria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  },
+  {
+    "nrc": "32950",
+    "sigla": "EAM1100",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis Cuantitativo para la Toma de Decisiones",
+    "profesores": [
+      "Marshall Pablo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

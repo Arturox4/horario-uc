@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27324",
+    "sigla": "EAA396A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estudios de Administración de Empresas II",
+    "profesores": [
+      "Galvez Julio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 12,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": []
+  }
+]

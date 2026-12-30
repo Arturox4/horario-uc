@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "12454",
+    "sigla": "MER1000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Enfermedades Respiratorias Ia",
+    "profesores": [
+      "Bustamante Andrea"
+    ],
+    "campus": "Casa Central",
+    "creditos": 35,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "PRA",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "PRA",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

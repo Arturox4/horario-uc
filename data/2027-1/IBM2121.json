@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "13397",
+    "sigla": "IBM2121",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biomateriales",
+    "profesores": [
+      "Egaña Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

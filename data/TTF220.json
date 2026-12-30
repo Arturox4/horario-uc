@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "29594",
+    "sigla": "TTF220",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Teología del Cuerpo Humano",
+    "profesores": [
+      "Bustamante Cristina"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 46,
+    "vacantes_disp": 14,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "R206"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "R206"
+      }
+    ]
+  }
+]

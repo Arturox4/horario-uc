@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35370",
+    "sigla": "VRI00T3",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Presentaciones Académicas en Inglés",
+    "profesores": [
+      "Jullian Paula"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 16,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

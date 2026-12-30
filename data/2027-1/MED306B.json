@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "16946",
+    "sigla": "MED306B",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Microbiología Médica",
+    "profesores": [
+      "Le Corre Monique"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 126,
+    "vacantes_disp": 126,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

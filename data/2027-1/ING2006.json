@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35434",
+    "sigla": "ING2006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Examen de Competencias Fundamentales",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 700,
+    "vacantes_disp": 700,
+    "bloques": []
+  }
+]

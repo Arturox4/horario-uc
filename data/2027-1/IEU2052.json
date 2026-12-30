@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28256",
+    "sigla": "IEU2052",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Exploraciones Urbanas",
+    "profesores": [
+      "Garces Gabriela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33853",
+    "sigla": "IEU2052",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Exploraciones Urbanas",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

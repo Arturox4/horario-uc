@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33907",
+    "sigla": "EAM2134",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Taller de Creación de Agentes de Ia para la Optimización de Negocios",
+    "profesores": [
+      "Oksenberg Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 38,
+    "vacantes_disp": 38,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30798",
+    "sigla": "VRI0016",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Taller en Coursera",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": []
+  }
+]

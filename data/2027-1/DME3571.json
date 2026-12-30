@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27542",
+    "sigla": "DME3571",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Responsabilidad Extracontractual de la Empresa",
+    "profesores": [
+      "Barrientos Marcelo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 23,
+    "vacantes_disp": 23,
+    "bloques": []
+  }
+]

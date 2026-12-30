@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "11284",
+    "sigla": "DMD3003",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Seminario de Graduación III (Pasantía)",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 30,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

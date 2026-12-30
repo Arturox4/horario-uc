@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27568",
+    "sigla": "ADU4020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado III",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 50,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

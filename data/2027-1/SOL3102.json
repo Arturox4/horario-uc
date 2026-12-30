@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33999",
+    "sigla": "SOL3102",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Coloquio Doctoral Ll",
+    "profesores": [
+      "Salinas Viviana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "30357",
+    "sigla": "LET0335",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Phonetics and Phonology",
+    "profesores": [
+      "Vásquez Gema"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35263",
+    "sigla": "LET0335",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Phonetics and Phonology",
+    "profesores": [
+      "Reynolds Isadora"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

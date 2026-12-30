@@ -1,0 +1,126 @@
+[
+  {
+    "nrc": "30569",
+    "sigla": "ESM02AD",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Administración de Rrhh",
+    "profesores": [
+      "Raineri Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "30617",
+    "sigla": "ESM02AD",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Administración de Rrhh",
+    "profesores": [
+      "Bagnara Andrea",
+      "Raineri Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "30618",
+    "sigla": "ESM02AD",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Administración de Rrhh",
+    "profesores": [
+      "Persico Alejandro",
+      "Raineri Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "30619",
+    "sigla": "ESM02AD",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Administración de Rrhh",
+    "profesores": [
+      "Raineri Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "30620",
+    "sigla": "ESM02AD",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Administración de Rrhh",
+    "profesores": [
+      "Bagnara Andrea",
+      "Raineri Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "30621",
+    "sigla": "ESM02AD",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Administración de Rrhh",
+    "profesores": [
+      "Persico Alejandro",
+      "Raineri Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

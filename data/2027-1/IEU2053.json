@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "29643",
+    "sigla": "IEU2053",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Taller de Gestión y Estrategias Territoriales (A+S)",
+    "profesores": [
+      "Gurdon Carole"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 15,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

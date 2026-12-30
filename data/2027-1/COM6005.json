@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "31458",
+    "sigla": "COM6005",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Gestión Estratégica de la Comunicación y la Confianza",
+    "profesores": [
+      "Venturino Paul",
+      "Mardones Olga"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

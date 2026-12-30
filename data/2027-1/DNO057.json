@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33464",
+    "sigla": "DNO057",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción al Diseño de Packaging",
+    "profesores": [
+      "Lazcano Leonardo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

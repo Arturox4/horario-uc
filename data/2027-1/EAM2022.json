@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35102",
+    "sigla": "EAM2022",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Negocios Internacionales: China",
+    "profesores": [
+      "Ibañez Jorge"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 38,
+    "vacantes_disp": 38,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "25079",
+    "sigla": "FIL2000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Ética Aplicada a Inteligencia Artificial",
+    "profesores": [
+      "Arriagada Gabriela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

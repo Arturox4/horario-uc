@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "33869",
+    "sigla": "TSL3001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía de Trabajo Social en Chile",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

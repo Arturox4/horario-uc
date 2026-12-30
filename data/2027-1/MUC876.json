@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "12562",
+    "sigla": "MUC876",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fonética Italiana",
+    "profesores": [
+      "Silva Doris"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 13,
+    "vacantes_disp": 13,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

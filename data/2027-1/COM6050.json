@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "31459",
+    "sigla": "COM6050",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Herramientas de Evaluación y Cuantificación de Procesos Comunicacionales Internos",
+    "profesores": [
+      "Palomino Sylvana",
+      "Garay Constanza"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

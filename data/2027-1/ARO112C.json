@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "35462",
+    "sigla": "ARO112C",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cmd Memoria del Mundo y Conservación de Archivos",
+    "profesores": [
+      "Canessa Fanny"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 22,
+    "vacantes_disp": 22,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

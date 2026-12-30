@@ -1,0 +1,80 @@
+[
+  {
+    "nrc": "18035",
+    "sigla": "BIO245G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Microbiología Alimentaria y Ambiental",
+    "profesores": [
+      "Serrano Carolina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 77,
+    "vacantes_disp": 77,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26604",
+    "sigla": "BIO245G",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Microbiología Alimentaria y Ambiental",
+    "profesores": [
+      "Serrano Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

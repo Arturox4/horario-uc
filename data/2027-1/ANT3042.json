@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31997",
+    "sigla": "ANT3042",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía Internacional",
+    "profesores": [
+      "Espirito Diana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27605",
+    "sigla": "VRI0012",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Taller de Habilidades Transversales",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28764",
+    "sigla": "FIL2005",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "De Homero a Facebook: Filosofía de la Tecnología",
+    "profesores": [
+      "Ponzoni Federico"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 68,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R2"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R2"
+      }
+    ]
+  }
+]

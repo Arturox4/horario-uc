@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28263",
+    "sigla": "LET0113",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Literatura Española General",
+    "profesores": [
+      "Rodriguez Rocio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 34,
+    "vacantes_disp": 34,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28264",
+    "sigla": "LET0113",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Literatura Española General",
+    "profesores": [
+      "Pizarro Maite"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 34,
+    "vacantes_disp": 34,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

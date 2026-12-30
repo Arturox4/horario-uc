@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "31529",
+    "sigla": "LET002G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¡Derribemos las Barreras del Lenguaje!",
+    "profesores": [
+      "Olivar Ximena",
+      "Medina Basthian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "S3"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "S3"
+      }
+    ]
+  }
+]

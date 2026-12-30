@@ -1,0 +1,167 @@
+[
+  {
+    "nrc": "11820",
+    "sigla": "MUC719",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Armonía 1",
+    "profesores": [
+      "Gonzalez Cristian"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 13,
+    "vacantes_disp": 13,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "11826",
+    "sigla": "MUC719",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Armonía 1",
+    "profesores": [
+      "Gonzalez Cristian"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 13,
+    "vacantes_disp": 13,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "11834",
+    "sigla": "MUC719",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Armonía 1",
+    "profesores": [
+      "Duarte Cristian"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 13,
+    "vacantes_disp": 13,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "16685",
+    "sigla": "MUC719",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Armonía 1",
+    "profesores": [
+      "Duarte Cristian"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 13,
+    "vacantes_disp": 13,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33868",
+    "sigla": "MUC719",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Armonía 1",
+    "profesores": [
+      "Figueroa Eduardo"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

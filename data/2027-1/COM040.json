@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "19286",
+    "sigla": "COM040",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Industria Editorial para Escritores",
+    "profesores": [
+      "Puentes Adrian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 21,
+    "vacantes_disp": 21,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

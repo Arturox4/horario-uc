@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "15394",
+    "sigla": "ACT136",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Teoría y Práctica de la Dramaturgía II",
+    "profesores": [
+      "Barrales Luis"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 29,
+    "vacantes_disp": 29,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "15395",
+    "sigla": "ACT136",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Teoría y Práctica de la Dramaturgía II",
+    "profesores": [
+      "Duarte Maria"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 28,
+    "vacantes_disp": 28,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

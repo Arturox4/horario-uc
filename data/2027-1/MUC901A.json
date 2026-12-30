@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "28965",
+    "sigla": "MUC901A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 1",
+    "profesores": [
+      "Nunez Carlos"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  },
+  {
+    "nrc": "28966",
+    "sigla": "MUC901A",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 1",
+    "profesores": [
+      "Silva Oriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

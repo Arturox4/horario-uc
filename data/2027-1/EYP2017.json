@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "22899",
+    "sigla": "EYP2017",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Procesos Estocásticos",
+    "profesores": [
+      "Alegría Alfredo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

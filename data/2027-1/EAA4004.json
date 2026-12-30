@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35277",
+    "sigla": "EAA4004",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Control de Gestión para Instituciones de Salud",
+    "profesores": [
+      "Donoso Patricio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

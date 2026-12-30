@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31061",
+    "sigla": "VRA5000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Integridad en el Ámbito Académico y en la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 500,
+    "vacantes_disp": 500,
+    "bloques": []
+  }
+]

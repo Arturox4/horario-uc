@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28368",
+    "sigla": "LET0313",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Literary Theory I",
+    "profesores": [
+      "Parker Richard"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

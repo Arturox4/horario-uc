@@ -1,0 +1,102 @@
+[
+  {
+    "nrc": "31347",
+    "sigla": "ARQ2010",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tu Campus, Nuestro Entorno: el Paisaje Urbano de La Uc",
+    "profesores": [
+      "Shalaby Amira"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AP301"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AP301"
+      }
+    ]
+  },
+  {
+    "nrc": "32823",
+    "sigla": "ARQ2010",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tu Campus, Nuestro Entorno: el Paisaje Urbano de La Uc",
+    "profesores": [
+      "Ladrón de Guevara Felipe",
+      "Romero Camila"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AP202"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AP202"
+      }
+    ]
+  },
+  {
+    "nrc": "33786",
+    "sigla": "ARQ2010",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tu Campus, Nuestro Entorno: el Paisaje Urbano de La Uc",
+    "profesores": [
+      "Jara Lya"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD-51"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AUD-51"
+      }
+    ]
+  }
+]

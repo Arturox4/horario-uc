@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "28561",
+    "sigla": "MUC909A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 9",
+    "profesores": [
+      "Silva Oriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "28562",
+    "sigla": "MUC909A",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 9",
+    "profesores": [
+      "Tieu Tiffany"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

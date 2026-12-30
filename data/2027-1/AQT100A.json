@@ -1,0 +1,301 @@
+[
+  {
+    "nrc": "17963",
+    "sigla": "AQT100A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "Paredes Sebastian",
+      "Ogalde Manola"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "17964",
+    "sigla": "AQT100A",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "Valdivieso Santiago",
+      "Amigo Pabla"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "17966",
+    "sigla": "AQT100A",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "De la Cerda Emilio",
+      "Perez de Arce Rodrigo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "20203",
+    "sigla": "AQT100A",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "Alonso Pedro",
+      "Salas Francisco"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 9,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33271",
+    "sigla": "AQT100A",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "Sato Alberto",
+      "Villalón Tomás"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "25085",
+    "sigla": "AQT100A",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34871",
+    "sigla": "AQT100A",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "Del Rio Javier"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35501",
+    "sigla": "AQT100A",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título Marq",
+    "profesores": [
+      "Sato Alberto",
+      "Maturana Nicolás"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

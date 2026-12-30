@@ -1,0 +1,80 @@
+[
+  {
+    "nrc": "16202",
+    "sigla": "ARQ3351",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Investigación y Proyecto en Arquitectura del Paisaje",
+    "profesores": [
+      "Saravia Gloria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 15,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26441",
+    "sigla": "ARQ3351",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Investigación y Proyecto en Arquitectura del Paisaje",
+    "profesores": [
+      "Harris Andrew"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 15,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

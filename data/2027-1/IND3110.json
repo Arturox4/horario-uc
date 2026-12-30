@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "14659",
+    "sigla": "IND3110",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Fundamentos de Economía",
+    "profesores": [
+      "Sauma Enzo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "11354",
+    "sigla": "IND3110",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Fundamentos de Economía",
+    "profesores": [
+      "Galilea Patricia"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 36,
+    "vacantes_disp": 36,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

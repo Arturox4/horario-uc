@@ -1,0 +1,101 @@
+[
+  {
+    "nrc": "10269",
+    "sigla": "EST210A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de la Estética",
+    "profesores": [
+      "Bentancor Orlando"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 11,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD GASTON"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AUD GASTON"
+      }
+    ]
+  },
+  {
+    "nrc": "10261",
+    "sigla": "EST210A",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de la Estética",
+    "profesores": [
+      "Vega Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AUD-41"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AUD-41"
+      }
+    ]
+  },
+  {
+    "nrc": "10250",
+    "sigla": "EST210A",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de la Estética",
+    "profesores": [
+      "Vega Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP401"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AP401"
+      }
+    ]
+  }
+]

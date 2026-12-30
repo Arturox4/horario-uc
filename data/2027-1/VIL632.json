@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28414",
+    "sigla": "VIL632",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "La Experiencia de Ocio Como Proveedora de Salud y Bienestar",
+    "profesores": [
+      "Ried Roberto"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 67,
+    "vacantes_disp": 67,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

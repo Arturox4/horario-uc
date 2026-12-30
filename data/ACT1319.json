@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31321",
+    "sigla": "ACT1319",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cuerpo, Emoción y Arte",
+    "profesores": [
+      "Zuniga Paula"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "ALT"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "ALT"
+      }
+    ]
+  }
+]

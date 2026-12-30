@@ -1,0 +1,83 @@
+[
+  {
+    "nrc": "20798",
+    "sigla": "COM8012",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Saldaña Magdalena",
+      "Valenzuela Sebastian"
+    ],
+    "campus": "Casa Central",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "20800",
+    "sigla": "COM8012",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Bachmann Ingrid"
+    ],
+    "campus": "Casa Central",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "20801",
+    "sigla": "COM8012",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "De Simone Rosa"
+    ],
+    "campus": "Casa Central",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35018",
+    "sigla": "COM8012",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Condeza Ana"
+    ],
+    "campus": "Casa Central",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

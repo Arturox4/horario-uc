@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "29096",
+    "sigla": "MAN3100",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Procesamiento de Datos Masivos",
+    "profesores": [
+      "Reutter Juan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 800,
+    "vacantes_disp": 800,
+    "bloques": []
+  }
+]

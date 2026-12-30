@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "26754",
+    "sigla": "FIZ020L",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Laboratorio de Física II",
+    "profesores": [
+      "Morales Luis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 51,
+    "vacantes_disp": 51,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "35096",
+    "sigla": "IBM3122",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis I",
+    "profesores": [
+      "Undurraga Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "35304",
+    "sigla": "IBM3122",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis I",
+    "profesores": [
+      "Rodriguez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

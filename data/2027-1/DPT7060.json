@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26179",
+    "sigla": "DPT7060",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Selección de Atletismo Hombres",
+    "profesores": [
+      "San Jose Gerardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

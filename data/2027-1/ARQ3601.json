@@ -1,0 +1,43 @@
+[
+  {
+    "nrc": "16221",
+    "sigla": "ARQ3601",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Especialidades Mase",
+    "profesores": [
+      "Vasquez Lucas",
+      "Da Rocha Camila",
+      "Escobar Gonzalo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 15,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

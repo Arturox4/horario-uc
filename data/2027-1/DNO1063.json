@@ -1,0 +1,82 @@
+[
+  {
+    "nrc": "31232",
+    "sigla": "DNO1063",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pensamiento Computacional",
+    "profesores": [
+      "Vega Ricardo",
+      "Gutiérrez Nicolás"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 48,
+    "vacantes_disp": 48,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34503",
+    "sigla": "DNO1063",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pensamiento Computacional",
+    "profesores": [
+      "Vera Rodrigo",
+      "Rebolledo Francisco"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 48,
+    "vacantes_disp": 48,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

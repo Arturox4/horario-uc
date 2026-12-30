@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33003",
+    "sigla": "EAM2030",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestión Estratégica de Personas para la Efectividad Organizacional",
+    "profesores": [
+      "Valenzuela Sergio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

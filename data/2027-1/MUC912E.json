@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34232",
+    "sigla": "MUC912E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Flauta Traversa 12",
+    "profesores": [
+      "Lavado Guillermo"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

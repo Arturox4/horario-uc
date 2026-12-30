@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "17100",
+    "sigla": "ICH3350",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Metodología Aprendizaje Activo",
+    "nombre": "Microbiología Aplicada a la Ingeniería Ambiental",
+    "profesores": [
+      "Vargas Ignacio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 22,
+    "vacantes_disp": 22,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

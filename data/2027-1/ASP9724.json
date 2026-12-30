@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35020",
+    "sigla": "ASP9724",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Zoccali Manuela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

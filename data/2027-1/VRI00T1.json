@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35368",
+    "sigla": "VRI00T1",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Transferencia Tecnológica y Propiedad Intelectual",
+    "profesores": [
+      "Ossa Alvaro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

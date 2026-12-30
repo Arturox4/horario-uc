@@ -1,0 +1,101 @@
+[
+  {
+    "nrc": "15389",
+    "sigla": "ACT139",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pedagogía Teatral",
+    "profesores": [
+      "Abatte Paola"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "20749",
+    "sigla": "ACT139",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pedagogía Teatral",
+    "profesores": [
+      "Rivera Claudia"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34816",
+    "sigla": "ACT139",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pedagogía Teatral",
+    "profesores": [
+      "Villanueva Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "nrc": "18902",
+    "sigla": "PSI1103",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de la Psicología",
+    "profesores": [
+      "Paredes Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 95,
+    "vacantes_disp": 95,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "18903",
+    "sigla": "PSI1103",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de la Psicología",
+    "profesores": [
+      "Pérez-Cotapos María"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 94,
+    "vacantes_disp": 94,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "24683",
+    "sigla": "COM403",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Comunicación y Persuasión",
+    "profesores": [
+      "Montero Claudia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

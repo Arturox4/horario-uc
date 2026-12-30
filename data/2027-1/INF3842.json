@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "26784",
+    "sigla": "INF3842",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Visualización de Información y Analítica Visual",
+    "profesores": [
+      "Valdivieso Hernán"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

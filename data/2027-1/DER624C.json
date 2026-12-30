@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31964",
+    "sigla": "DER624C",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aspectos Teóricos y Prácticos de la Protección de la Innovación Desde Una Perspectiva Jurídica",
+    "profesores": [
+      "Porzio Cristobal"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

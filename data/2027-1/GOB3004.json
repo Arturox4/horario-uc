@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "21267",
+    "sigla": "GOB3004",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Política de las Políticas Públicas",
+    "profesores": [
+      "Diaz Diego"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

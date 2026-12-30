@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12898",
+    "sigla": "EAA100P",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Practica Basica",
+    "profesores": [
+      "Caceres Nora"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35355",
+    "sigla": "VRI0005",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Taller Escritura Académica en Inglés para Ccss, Humanidades y Artes (Avanzado)",
+    "profesores": [
+      "Pereira Gracielle"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

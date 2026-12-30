@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28265",
+    "sigla": "LET0123",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fonética y Fonología Españolas",
+    "profesores": [
+      "Muñoz Diana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 36,
+    "vacantes_disp": 36,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28271",
+    "sigla": "LET0123",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fonética y Fonología Españolas",
+    "profesores": [
+      "Toro Melissa"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 36,
+    "vacantes_disp": 36,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

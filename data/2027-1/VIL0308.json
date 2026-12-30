@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35200",
+    "sigla": "VIL0308",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Neurociencias para la Inclusión Educativa",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

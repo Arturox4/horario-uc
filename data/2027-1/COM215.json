@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "13984",
+    "sigla": "COM215",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis de la Actualidad Internacional",
+    "profesores": [
+      "Toro Juan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 41,
+    "vacantes_disp": 41,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "17291",
+    "sigla": "COM215",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Análisis de la Actualidad Internacional",
+    "profesores": [
+      "Álvarez Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 41,
+    "vacantes_disp": 41,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

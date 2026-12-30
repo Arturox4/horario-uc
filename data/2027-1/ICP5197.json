@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "31139",
+    "sigla": "ICP5197",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Partidos, Elecciones y Sistemas Electorales",
+    "profesores": [
+      "Sanchez Federica"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

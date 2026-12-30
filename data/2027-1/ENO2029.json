@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "35067",
+    "sigla": "ENO2029",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Acompañamiento en Crisis y Duelo: Herramientas para la Práctica Profesional y Comunitaria",
+    "profesores": [
+      "Varela Camila",
+      "Labra Macarena"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

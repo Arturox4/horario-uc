@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32516",
+    "sigla": "MUC911Q",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Canto 11",
+    "profesores": [
+      "Sabate Patricio"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

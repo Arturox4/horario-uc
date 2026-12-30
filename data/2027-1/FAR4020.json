@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30302",
+    "sigla": "FAR4020",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Grass Milena"
+    ],
+    "campus": "Oriente",
+    "creditos": 0,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": []
+  }
+]

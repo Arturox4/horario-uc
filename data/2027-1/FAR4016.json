@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33266",
+    "sigla": "FAR4016",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral IV",
+    "profesores": [
+      "Salazar Adriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "nrc": "32669",
+    "sigla": "ARO107I",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Arte,Paisajes y Geografías Culturales",
+    "profesores": [
+      "Rivas Jose"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 72,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "34861",
+    "sigla": "ARO107I",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Arte,Paisajes y Geografías Culturales",
+    "profesores": [
+      "Pulido Gerardo"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 72,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "34862",
+    "sigla": "ARO107I",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Arte,Paisajes y Geografías Culturales",
+    "profesores": [
+      "Müller Claudia"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 73,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "nrc": "27631",
+    "sigla": "VRI7010",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Exit English Course",
+    "profesores": [
+      "Encina Benjamin"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 16,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29060",
+    "sigla": "VRI7010",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Exit English Course",
+    "profesores": [
+      "Gibbons James"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 16,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29061",
+    "sigla": "VRI7010",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Exit English Course",
+    "profesores": [
+      "Encina Benjamin"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 16,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

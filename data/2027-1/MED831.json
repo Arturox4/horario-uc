@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "24169",
+    "sigla": "MED831",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Radiología de Emergencias",
+    "profesores": [
+      "Garrido Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,382 @@
+[
+  {
+    "nrc": "15463",
+    "sigla": "ICP1002",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Accorsi Pedro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15466",
+    "sigla": "ICP1002",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Alberti Carla"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15467",
+    "sigla": "ICP1002",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Altman David"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "14415",
+    "sigla": "ICP1002",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Aydin Umut"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "13776",
+    "sigla": "ICP1002",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Casullo María"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15470",
+    "sigla": "ICP1002",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Chuaqui Tomas"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "14418",
+    "sigla": "ICP1002",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Donoso Alfonso"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15471",
+    "sigla": "ICP1002",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Gillooly Shauna"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15472",
+    "sigla": "ICP1002",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Hernandez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15474",
+    "sigla": "ICP1002",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Jenne Nicole"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15475",
+    "sigla": "ICP1002",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "15476",
+    "sigla": "ICP1002",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Mardones Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "17226",
+    "sigla": "ICP1002",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Neirot Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "33301",
+    "sigla": "ICP1002",
+    "seccion": "14",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Perez Carlos"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34005",
+    "sigla": "ICP1002",
+    "seccion": "15",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Reyes-Housholder Catherine"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34530",
+    "sigla": "ICP1002",
+    "seccion": "16",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Rovira Cristobal"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34531",
+    "sigla": "ICP1002",
+    "seccion": "17",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Suarez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34532",
+    "sigla": "ICP1002",
+    "seccion": "18",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34533",
+    "sigla": "ICP1002",
+    "seccion": "19",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Curricular de Titulación",
+    "profesores": [
+      "Urdinez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

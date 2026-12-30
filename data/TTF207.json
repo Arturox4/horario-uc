@@ -1,0 +1,101 @@
+[
+  {
+    "nrc": "29539",
+    "sigla": "TTF207",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctrina Social de la Iglesia",
+    "profesores": [
+      "Miranda Diego"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD-41"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD-41"
+      }
+    ]
+  },
+  {
+    "nrc": "31228",
+    "sigla": "TTF207",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctrina Social de la Iglesia",
+    "profesores": [
+      "Miranda Diego"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "N18"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "N18"
+      }
+    ]
+  },
+  {
+    "nrc": "32284",
+    "sigla": "TTF207",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctrina Social de la Iglesia",
+    "profesores": [
+      "Hodge Cristian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "N12"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "N12"
+      }
+    ]
+  }
+]

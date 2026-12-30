@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "33035",
+    "sigla": "EAM2061",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Liderazgo y Toma de Decisiones",
+    "profesores": [
+      "Jordan Rodrigo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": []
+  },
+  {
+    "nrc": "33409",
+    "sigla": "EAM2061",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Liderazgo y Toma de Decisiones",
+    "profesores": [
+      "Jordan Rodrigo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "13368",
+    "sigla": "IAC3260",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Tecnologias de Informacion para Gestion de Proyectos",
+    "profesores": [
+      "Mourgues Claudio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 39,
+    "vacantes_disp": 39,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

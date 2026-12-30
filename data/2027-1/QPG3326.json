@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32153",
+    "sigla": "QPG3326",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Química Medicinal",
+    "profesores": [
+      "Pessoa Carlos"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": []
+  }
+]

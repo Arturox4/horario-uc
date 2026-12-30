@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "26994",
+    "sigla": "FIZ211L",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Laboratorio de Termodinámica y Teoría Cinética",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 73,
+    "vacantes_disp": 73,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

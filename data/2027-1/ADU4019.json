@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30729",
+    "sigla": "ADU4019",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado II",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

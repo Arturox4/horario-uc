@@ -1,0 +1,266 @@
+[
+  {
+    "nrc": "10974",
+    "sigla": "DER100H",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "10954",
+    "sigla": "DER100H",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "10959",
+    "sigla": "DER100H",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "10968",
+    "sigla": "DER100H",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "10964",
+    "sigla": "DER100H",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "10977",
+    "sigla": "DER100H",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "18934",
+    "sigla": "DER100H",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "24888",
+    "sigla": "DER100H",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Metodología de la Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "nrc": "32776",
+    "sigla": "DNO1091",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Amenabar Alejandra"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32777",
+    "sigla": "DNO1091",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Carles Julie"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32778",
+    "sigla": "DNO1091",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Carrasco Javier"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32779",
+    "sigla": "DNO1091",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Durán Alejandro"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32780",
+    "sigla": "DNO1091",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Figueroa Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32781",
+    "sigla": "DNO1091",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Hoces de la Guardia Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "34630",
+    "sigla": "DNO1091",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Julia María"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32783",
+    "sigla": "DNO1091",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Mollenhauer Katherine"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32784",
+    "sigla": "DNO1091",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Mora Marcela"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32785",
+    "sigla": "DNO1091",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Moraga Edgardo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32786",
+    "sigla": "DNO1091",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Rios Camila"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 7,
+    "vacantes_disp": 7,
+    "bloques": []
+  },
+  {
+    "nrc": "32787",
+    "sigla": "DNO1091",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Sandoval Gabriela"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32788",
+    "sigla": "DNO1091",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Vega Ricardo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32789",
+    "sigla": "DNO1091",
+    "seccion": "14",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Velez Jose"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32790",
+    "sigla": "DNO1091",
+    "seccion": "15",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Villela Andres"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "32791",
+    "sigla": "DNO1091",
+    "seccion": "16",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Vivanco Tomas"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "34059",
+    "sigla": "DNO1091",
+    "seccion": "17",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Zurob Carola"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "34060",
+    "sigla": "DNO1091",
+    "seccion": "18",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Ulibarri Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "34634",
+    "sigla": "DNO1091",
+    "seccion": "19",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Vera Rodrigo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "34635",
+    "sigla": "DNO1091",
+    "seccion": "20",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Contreras Maximiliano"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  },
+  {
+    "nrc": "34913",
+    "sigla": "DNO1091",
+    "seccion": "21",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Título",
+    "profesores": [
+      "Toro Florencia"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  }
+]

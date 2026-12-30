@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "12019",
+    "sigla": "MUC743",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Musicología",
+    "profesores": [
+      "Vera Alejandro"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 28,
+    "vacantes_disp": 28,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

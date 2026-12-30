@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "24859",
+    "sigla": "DBV4010",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Doctorado IV",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

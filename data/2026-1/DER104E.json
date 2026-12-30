@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31949",
+    "sigla": "DER104E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Debates Constitucionales",
+    "profesores": [
+      "Zapata Patricio"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 48,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "SALA-10"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "SALA-10"
+      }
+    ]
+  }
+]

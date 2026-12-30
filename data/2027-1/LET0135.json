@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "29762",
+    "sigla": "LET0135",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de la Lengua",
+    "profesores": [
+      "Martínez Lucía"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 29,
+    "vacantes_disp": 29,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "29763",
+    "sigla": "LET0135",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de la Lengua",
+    "profesores": [
+      "Toro Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 29,
+    "vacantes_disp": 29,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

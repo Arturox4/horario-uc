@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "15528",
+    "sigla": "EDU0455",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Didáctica de la Lectura",
+    "profesores": [
+      "Tatter Tatiana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 23,
+    "vacantes_disp": 23,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31110",
+    "sigla": "EDU0455",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Didáctica de la Lectura",
+    "profesores": [
+      "Jara Viviana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 23,
+    "vacantes_disp": 23,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

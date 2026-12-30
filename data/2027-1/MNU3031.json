@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33422",
+    "sigla": "MNU3031",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Comunicación Científica en Nutrición",
+    "profesores": [
+      "Berkowitz Loni"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

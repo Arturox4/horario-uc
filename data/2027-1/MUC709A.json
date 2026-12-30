@@ -1,0 +1,158 @@
+[
+  {
+    "nrc": "21395",
+    "sigla": "MUC709A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Lectura y Auditivo 1",
+    "profesores": [
+      "Allende Gina"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 24,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "21396",
+    "sigla": "MUC709A",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Lectura y Auditivo 1",
+    "profesores": [
+      "Sepulveda Cristian"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 24,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "21397",
+    "sigla": "MUC709A",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Lectura y Auditivo 1",
+    "profesores": [
+      "Sepulveda Cristian"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 24,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "21398",
+    "sigla": "MUC709A",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Lectura y Auditivo 1",
+    "profesores": [
+      "Santos Gregorio Ana"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 24,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

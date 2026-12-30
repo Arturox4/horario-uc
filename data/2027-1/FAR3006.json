@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "30099",
+    "sigla": "FAR3006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Izquierdo Jose"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35076",
+    "sigla": "FAR3006",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Fernandez Diego"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35077",
+    "sigla": "FAR3006",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Party Daniel"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

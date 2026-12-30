@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "24653",
+    "sigla": "ANT311Q",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arqueologías Políticas y las Formas del Poder",
+    "profesores": [
+      "Moya Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 65,
+    "vacantes_disp": 65,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

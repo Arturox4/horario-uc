@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33137",
+    "sigla": "MUC766A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Alfabeto Fonético Internacional (Ipa)",
+    "profesores": [
+      "Cortes Mauricio"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

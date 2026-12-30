@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "27175",
+    "sigla": "GOB3009",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Políticas Públicas II",
+    "profesores": [
+      "Cox Maria",
+      "Luna Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

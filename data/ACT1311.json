@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28981",
+    "sigla": "ACT1311",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Mitos Clásicos y Creación de Relatos en la Dramaturgia",
+    "profesores": [
+      "Barrales Luis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "C404"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C404"
+      }
+    ]
+  },
+  {
+    "nrc": "32252",
+    "sigla": "ACT1311",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Mitos Clásicos y Creación de Relatos en la Dramaturgia",
+    "profesores": [
+      "Romero Carla"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "RAULSILVAH"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "RAULSILVAH"
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "35041",
+    "sigla": "DMD3706",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tratados Internacionales y Sistema Penal",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

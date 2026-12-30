@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35005",
+    "sigla": "DER522C",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Responsabilidad Extracontractual en la Era de las Nuevas Tecnologías",
+    "profesores": [
+      "Ereche Arantxa"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

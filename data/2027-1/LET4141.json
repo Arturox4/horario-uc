@@ -1,0 +1,69 @@
+[
+  {
+    "nrc": "10794",
+    "sigla": "LET4141",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Crítica Literaria",
+    "profesores": [
+      "Bongers Wolfgang"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "10788",
+    "sigla": "LET4141",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Crítica Literaria",
+    "profesores": [
+      "Manzi Jorge",
+      "Santos Danilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

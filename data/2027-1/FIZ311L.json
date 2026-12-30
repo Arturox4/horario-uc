@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "26997",
+    "sigla": "FIZ311L",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Laboratorio de Física Moderna",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 66,
+    "vacantes_disp": 66,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

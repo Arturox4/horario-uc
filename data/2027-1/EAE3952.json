@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "23554",
+    "sigla": "EAE3952",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Grado: Macroeconomía",
+    "profesores": [
+      "Fuentes Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

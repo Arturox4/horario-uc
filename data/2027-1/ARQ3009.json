@@ -1,0 +1,88 @@
+[
+  {
+    "nrc": "31264",
+    "sigla": "ARQ3009",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación Dirigida en Proyectos de Arquitectura",
+    "profesores": [
+      "Miranda Melisa"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33860",
+    "sigla": "ARQ3009",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación Dirigida en Proyectos de Arquitectura",
+    "profesores": [
+      "Fell Stephanie"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33872",
+    "sigla": "ARQ3009",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación Dirigida en Proyectos de Arquitectura",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

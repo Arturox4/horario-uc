@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32508",
+    "sigla": "MUC911B",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Viola 11",
+    "profesores": [
+      "Rossi Georgina"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

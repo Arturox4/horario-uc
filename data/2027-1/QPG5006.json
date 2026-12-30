@@ -1,0 +1,122 @@
+[
+  {
+    "nrc": "27786",
+    "sigla": "QPG5006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 4",
+    "profesores": [
+      "Schott Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "27788",
+    "sigla": "QPG5006",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 4",
+    "profesores": [
+      "Salas Cristian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27952",
+    "sigla": "QPG5006",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 4",
+    "profesores": [
+      "Antilen Monica"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27953",
+    "sigla": "QPG5006",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 4",
+    "profesores": [
+      "Zacconi Flavia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "27954",
+    "sigla": "QPG5006",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 4",
+    "profesores": [
+      "Aranda Mario"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27955",
+    "sigla": "QPG5006",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 4",
+    "profesores": [
+      "Espinosa Christian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

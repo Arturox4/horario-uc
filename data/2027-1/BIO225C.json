@@ -1,0 +1,48 @@
+[
+  {
+    "nrc": "12803",
+    "sigla": "BIO225C",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fisiologia y Bioquimica Vegetal",
+    "profesores": [
+      "Gonzalez Marcia",
+      "Por Fijar"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 47,
+    "vacantes_disp": 47,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

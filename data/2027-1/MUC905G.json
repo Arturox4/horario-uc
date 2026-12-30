@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28483",
+    "sigla": "MUC905G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Clarinete 5",
+    "profesores": [
+      "Medina David"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

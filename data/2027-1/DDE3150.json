@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "19989",
+    "sigla": "DDE3150",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Autoría o Artículo Científico",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 8,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

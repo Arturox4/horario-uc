@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "13888",
+    "sigla": "COM103",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Test de Actualidad II a",
+    "profesores": [
+      "Hornig Francisca"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 95,
+    "vacantes_disp": 95,
+    "bloques": []
+  },
+  {
+    "nrc": "13890",
+    "sigla": "COM103",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Test de Actualidad II a",
+    "profesores": [
+      "Hornig Francisca"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 95,
+    "vacantes_disp": 95,
+    "bloques": []
+  }
+]

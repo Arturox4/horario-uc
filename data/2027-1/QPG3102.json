@@ -1,0 +1,24 @@
+[
+  {
+    "nrc": "13245",
+    "sigla": "QPG3102",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Química Inorgánica Avanzada",
+    "profesores": [
+      "Barrientos Lorena",
+      "Cabrera Alan",
+      "Schott Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 23,
+    "vacantes_disp": 23,
+    "bloques": []
+  }
+]

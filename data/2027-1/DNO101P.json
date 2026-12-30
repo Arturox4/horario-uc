@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32084",
+    "sigla": "DNO101P",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional de Oficina",
+    "profesores": [
+      "Silva Zinnia"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": []
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "nrc": "27767",
+    "sigla": "QPG5003",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 1",
+    "profesores": [
+      "Del Rio Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27768",
+    "sigla": "QPG5003",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 1",
+    "profesores": [
+      "Castillo Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33205",
+    "sigla": "QPG5003",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 1",
+    "profesores": [
+      "Alvarez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34914",
+    "sigla": "QPG5003",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 1",
+    "profesores": [
+      "Hachim Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34915",
+    "sigla": "QPG5003",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 1",
+    "profesores": [
+      "Aliaga Margarita"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

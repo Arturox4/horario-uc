@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "23114",
+    "sigla": "DME3520",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proteccion de la Libre Competencia",
+    "profesores": [
+      "Jungmann Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "22185",
+    "sigla": "BIO4233",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Bases Celulares y Moleculares de la Regulación Fisiológica",
+    "profesores": [
+      "Cornejo Victor",
+      "Bertocchi Cristina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

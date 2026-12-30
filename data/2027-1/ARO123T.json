@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35251",
+    "sigla": "ARO123T",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Paisaje en las Artes Visuales",
+    "profesores": [
+      "Telias Efrain"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

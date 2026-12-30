@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "30580",
+    "sigla": "ESM03FS",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física II",
+    "profesores": [
+      "Diaz Donovan",
+      "Garcia Griselda"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 46,
+    "vacantes_disp": 46,
+    "bloques": []
+  }
+]

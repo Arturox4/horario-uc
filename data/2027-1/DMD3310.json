@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "34824",
+    "sigla": "DMD3310",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Control de los Presupuestos Procesales: Aspectos Teóricos y Prácticos",
+    "profesores": [
+      "Machado Priscila",
+      "Vial Jorge"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

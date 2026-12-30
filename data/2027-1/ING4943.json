@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "11900",
+    "sigla": "ING4943",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Cursos orientados a la Investi",
+    "nombre": "Proyecto de Tesis III",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

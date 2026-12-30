@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28432",
+    "sigla": "GEO5129",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Autoría Artículo Científico o Patente",
+    "profesores": [
+      "Del Rio Camilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

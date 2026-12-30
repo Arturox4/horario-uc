@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "11333",
+    "sigla": "AQI0001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cmd Vive Salud: Construyendo Un Hábitat Saludable",
+    "profesores": [
+      "Tapia Nestor",
+      "Torres Marisa"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

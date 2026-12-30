@@ -1,0 +1,189 @@
+[
+  {
+    "nrc": "27385",
+    "sigla": "ESM01LE",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Bello Hugo",
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27386",
+    "sigla": "ESM01LE",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Vera Claudia",
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27387",
+    "sigla": "ESM01LE",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Leighton Marianne",
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "27388",
+    "sigla": "ESM01LE",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Muñoz Bernardita",
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27389",
+    "sigla": "ESM01LE",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27390",
+    "sigla": "ESM01LE",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Bello Hugo",
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27391",
+    "sigla": "ESM01LE",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Leighton Marianne",
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27392",
+    "sigla": "ESM01LE",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Muñoz Bernardita",
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 34,
+    "vacantes_disp": 34,
+    "bloques": []
+  },
+  {
+    "nrc": "34102",
+    "sigla": "ESM01LE",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Habilidades Comunicativas",
+    "profesores": [
+      "Carmona Clara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31744",
+    "sigla": "MUC903J",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trompeta 3",
+    "profesores": [
+      "Quintanilla Hermes"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

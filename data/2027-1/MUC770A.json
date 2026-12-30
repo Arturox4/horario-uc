@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "23329",
+    "sigla": "MUC770A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Educación de la Voz 3",
+    "profesores": [
+      "Silva Doris"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "nrc": "13990",
+    "sigla": "COM217",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Narración Radial de No Ficción",
+    "profesores": [
+      "Vergara Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "13988",
+    "sigla": "COM217",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Narración Radial de No Ficción",
+    "profesores": [
+      "Álvarez Constanza"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "27822",
+    "sigla": "COM217",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Narración Radial de No Ficción",
+    "profesores": [
+      "Montenegro Carlos"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

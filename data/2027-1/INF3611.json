@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "30432",
+    "sigla": "INF3611",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Gobernanza de Datos Aplicada",
+    "profesores": [
+      "Pumarino Andres",
+      "Cepeda Manuel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

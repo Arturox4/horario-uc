@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31330",
+    "sigla": "COM911",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Uc Propone: Investigación Aplicada en Ciencias Sociales",
+    "profesores": [
+      "Gomez Juan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 17,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "COM_309"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "COM_309"
+      }
+    ]
+  }
+]

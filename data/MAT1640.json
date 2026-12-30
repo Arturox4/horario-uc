@@ -1,0 +1,186 @@
+[
+  {
+    "nrc": "14250",
+    "sigla": "MAT1640",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ecuaciones Diferenciales",
+    "profesores": [
+      "Cabezas Manuel",
+      "Cortes Victor"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "B24"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14246",
+    "sigla": "MAT1640",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ecuaciones Diferenciales",
+    "profesores": [
+      "Cabezas Manuel",
+      "Cortes Victor"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 107,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B13"
+      }
+    ]
+  },
+  {
+    "nrc": "14242",
+    "sigla": "MAT1640",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ecuaciones Diferenciales",
+    "profesores": [
+      "Palacios Benjamin",
+      "Cortes Victor"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 96,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "BC24"
+      }
+    ]
+  },
+  {
+    "nrc": "26653",
+    "sigla": "MAT1640",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ecuaciones Diferenciales",
+    "profesores": [
+      "Palacios Benjamin",
+      "Cortes Victor"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 98,
+    "vacantes_disp": 21,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "C200"
+      }
+    ]
+  }
+]

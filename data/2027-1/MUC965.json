@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "29619",
+    "sigla": "MUC965",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "La Experiencia Musical:De la Física a la Cognición",
+    "profesores": [
+      "Silva Doris"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 90,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

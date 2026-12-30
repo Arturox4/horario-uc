@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "30202",
+    "sigla": "MUC901Z",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Guitarra 1",
+    "profesores": [
+      "Castro Luis"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "30203",
+    "sigla": "MUC901Z",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Guitarra 1",
+    "profesores": [
+      "Escobar José"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

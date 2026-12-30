@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "35215",
+    "sigla": "ADP202E",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestión de Personas en el Sector Público",
+    "profesores": [
+      "Navarro René"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 78,
+    "vacantes_disp": 78,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

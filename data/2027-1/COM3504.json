@@ -1,0 +1,47 @@
+[
+  {
+    "nrc": "14013",
+    "sigla": "COM3504",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Industria Audiovisual",
+    "profesores": [
+      "Santibáñez Marcela"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 22,
+    "vacantes_disp": 22,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27771",
+    "sigla": "IDT5200",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": []
+  }
+]

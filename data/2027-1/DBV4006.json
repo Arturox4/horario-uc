@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "20787",
+    "sigla": "DBV4006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

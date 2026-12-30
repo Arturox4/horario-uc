@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "30581",
+    "sigla": "ESM03PS",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Comportamiento Organizacional",
+    "profesores": [
+      "Persico Alejandro",
+      "Jimenez Gloria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

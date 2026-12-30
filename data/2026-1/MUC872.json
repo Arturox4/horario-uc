@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "20191",
+    "sigla": "MUC872",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "La Interpretación Musical: Proceso y Resultado",
+    "profesores": [
+      "Carvallo Antonio",
+      "Bardavid Florencia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 42,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AULA-MAGNA"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AULA-MAGNA"
+      }
+    ]
+  }
+]

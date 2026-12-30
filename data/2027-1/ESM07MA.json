@@ -1,0 +1,149 @@
+[
+  {
+    "nrc": "28909",
+    "sigla": "ESM07MA",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística I",
+    "profesores": [
+      "Olguin Mario",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28910",
+    "sigla": "ESM07MA",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística I",
+    "profesores": [
+      "Guevara Ingrid",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "28911",
+    "sigla": "ESM07MA",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística I",
+    "profesores": [
+      "González Hernán",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "28912",
+    "sigla": "ESM07MA",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística I",
+    "profesores": [
+      "Reinoso Vanesa",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28913",
+    "sigla": "ESM07MA",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística I",
+    "profesores": [
+      "González Hernán",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28914",
+    "sigla": "ESM07MA",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística I",
+    "profesores": [
+      "Reinoso Vanesa",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28915",
+    "sigla": "ESM07MA",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística I",
+    "profesores": [
+      "Díaz Andrés",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

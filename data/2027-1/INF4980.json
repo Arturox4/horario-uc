@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "31656",
+    "sigla": "INF4980",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Actividad de Graduación",
+    "profesores": [
+      "Sandoval Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 23,
+    "vacantes_disp": 23,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31662",
+    "sigla": "INF4980",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Actividad de Graduación",
+    "profesores": [
+      "Mendoza Marcelo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 23,
+    "vacantes_disp": 23,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

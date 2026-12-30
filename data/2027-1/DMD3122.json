@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "11368",
+    "sigla": "DMD3122",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Financiamiento de la Empresa",
+    "profesores": [
+      "Rubilar Alejandro",
+      "Dalgalarrando Felipe"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

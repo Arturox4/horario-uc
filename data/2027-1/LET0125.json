@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "28275",
+    "sigla": "LET0125",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Lingüística del Texto",
+    "profesores": [
+      "Vidal Margarita"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28276",
+    "sigla": "LET0125",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Lingüística del Texto",
+    "profesores": [
+      "Quiroz Beatriz"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,455 @@
+[
+  {
+    "nrc": "14843",
+    "sigla": "MAT1630",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Allahbakhshi Mahsa"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 96,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "C203"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14863",
+    "sigla": "MAT1630",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Allahbakhshi Mahsa",
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 82,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "A1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B25"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14848",
+    "sigla": "MAT1630",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Sadel Christian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 100,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "BC24"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14868",
+    "sigla": "MAT1630",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Sadel Christian",
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 87,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "M1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B18"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "14841",
+    "sigla": "MAT1630",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      ""
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 92,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "ALT"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "ALT"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "D204"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "20961",
+    "sigla": "MAT1630",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      ""
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 93,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "ALT"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "ALT"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B13"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "20962",
+    "sigla": "MAT1630",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Saez Mariel",
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 91,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "D202"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "20963",
+    "sigla": "MAT1630",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Saez Mariel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "B17"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "20964",
+    "sigla": "MAT1630",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Machuca Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 91,
+    "vacantes_disp": 33,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "B24"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "20960",
+    "sigla": "MAT1630",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo III",
+    "profesores": [
+      "Machuca Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 53,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": "ED111"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "LAB",
+        "sala": null
+      }
+    ]
+  }
+]

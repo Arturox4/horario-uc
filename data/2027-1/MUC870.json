@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34618",
+    "sigla": "MUC870",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Nueva Música para Flauta 2",
+    "profesores": [
+      "Fischer Adriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32973",
+    "sigla": "IEU3219",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Ia, Big Data y Estudios Urbanos: Evaluación Crítica para la Planificación Territorial",
+    "profesores": [
+      "Truffello Ricardo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

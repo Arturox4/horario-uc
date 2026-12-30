@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28548",
+    "sigla": "MUC907N",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Piano 7",
+    "profesores": [
+      "Hong Eun"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

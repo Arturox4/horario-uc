@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27093",
+    "sigla": "EDU0510",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Examen de Licenciatura en Educación para Pedagogía en Inglés",
+    "profesores": [
+      "Lobos Leyla"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

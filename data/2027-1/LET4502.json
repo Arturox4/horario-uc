@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "21061",
+    "sigla": "LET4502",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Defensa de Proyecto de Tesis Doctoral",
+    "profesores": [
+      "Miranda Paula"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

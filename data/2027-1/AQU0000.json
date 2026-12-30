@@ -1,0 +1,43 @@
+[
+  {
+    "nrc": "11608",
+    "sigla": "AQU0000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ciudad y Paisaje I: Introducción a la Forma Urbana y Territorial",
+    "profesores": [
+      "Bresciani Luis",
+      "Carrasco Joaquín",
+      "Molina Santiago"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 99,
+    "vacantes_disp": 99,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

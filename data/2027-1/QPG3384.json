@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27261",
+    "sigla": "QPG3384",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fotofísica y Fotoquímica Aplicada",
+    "profesores": [
+      "Fuentealba Denis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 36,
+    "vacantes_disp": 36,
+    "bloques": []
+  }
+]

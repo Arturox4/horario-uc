@@ -1,0 +1,102 @@
+[
+  {
+    "nrc": "28226",
+    "sigla": "ANT3008",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo de Campo II",
+    "profesores": [
+      "Tusing Cari"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "28253",
+    "sigla": "ANT3008",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo de Campo II",
+    "profesores": [
+      "Simonetti Cristian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "28255",
+    "sigla": "ANT3008",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo de Campo II",
+    "profesores": [
+      "De la Maza Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "28260",
+    "sigla": "ANT3008",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo de Campo II",
+    "profesores": [
+      "Ugarte Ana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "33086",
+    "sigla": "ANT3008",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo de Campo II",
+    "profesores": [
+      "Aedo Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

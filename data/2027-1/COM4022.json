@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35108",
+    "sigla": "COM4022",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Proyecto de Grado",
+    "profesores": [
+      "Gálvez Myrna"
+    ],
+    "campus": "Casa Central",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

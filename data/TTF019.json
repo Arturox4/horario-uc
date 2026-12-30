@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28576",
+    "sigla": "TTF019",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicologia y Religion Cristiana",
+    "profesores": [
+      "Cruz María"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 46,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R201"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R201"
+      }
+    ]
+  }
+]

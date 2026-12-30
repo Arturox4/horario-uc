@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30416",
+    "sigla": "EAA3019",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Cambio y Desarrollo Organizacional",
+    "profesores": [
+      "Raineri Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

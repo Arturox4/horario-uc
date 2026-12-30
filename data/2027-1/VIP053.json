@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "14597",
+    "sigla": "VIP053",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Didáctica del Movimiento y la Expresión Corporal",
+    "profesores": [
+      "Garrido Nicole"
+    ],
+    "campus": "Villarrica",
+    "creditos": 5,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

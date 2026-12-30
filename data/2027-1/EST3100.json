@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "10391",
+    "sigla": "EST3100",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Espistemología Estética Americana",
+    "profesores": [
+      "Espinosa Patricia"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 17,
+    "vacantes_disp": 17,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

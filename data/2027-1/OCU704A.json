@@ -1,0 +1,50 @@
+[
+  {
+    "nrc": "29699",
+    "sigla": "OCU704A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación Aplicada en Ciencia de la Ocupación",
+    "profesores": [
+      "Avello Daniela",
+      "Aceituno Cristopher",
+      "Aguilera Nancy",
+      "Arellano Beatriz",
+      "Astorga Bernardita",
+      "Cimino Paola",
+      "Contreras Camila",
+      "Cubillos Rodrigo",
+      "Duarte Tamara",
+      "Gomez Carolina",
+      "Lucero Nayadet-Noelia",
+      "Paredes Paula",
+      "Pinilla Carlos",
+      "Rodriguez Laura",
+      "Traub Carolina",
+      "Vega Valentina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "17828",
+    "sigla": "GEO5126",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Apoyo Docencia",
+    "profesores": [
+      "Del Rio Camilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

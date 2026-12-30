@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31336",
+    "sigla": "MBC3016",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Magisterio de la Iglesia y Ética de la Vida",
+    "profesores": [
+      "Borgono Cristian"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

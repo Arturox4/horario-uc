@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "18722",
+    "sigla": "MED109A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Psicología Médica",
+    "profesores": [
+      "Pinedo Jose"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 125,
+    "vacantes_disp": 125,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

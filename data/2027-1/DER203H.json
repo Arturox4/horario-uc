@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "25384",
+    "sigla": "DER203H",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Investigación (Derecho Procesal)",
+    "profesores": [
+      "Gonzalez Paulina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

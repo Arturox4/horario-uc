@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34529",
+    "sigla": "ICP0354",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Lo Personal Es Internacional: Derechos Humanos, Género y Política",
+    "profesores": [
+      "Freites Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 77,
+    "vacantes_disp": 77,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

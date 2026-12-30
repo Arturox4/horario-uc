@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33056",
+    "sigla": "EAM2095",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Prescripción para el Sistema de Salud Gestión",
+    "profesores": [
+      "Mañalich Jaime"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

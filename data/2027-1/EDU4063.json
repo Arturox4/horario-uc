@@ -1,0 +1,122 @@
+[
+  {
+    "nrc": "26921",
+    "sigla": "EDU4063",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Barahona María"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "26977",
+    "sigla": "EDU4063",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Villalobos Cristobal"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "26996",
+    "sigla": "EDU4063",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Errazuriz Valentina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "26974",
+    "sigla": "EDU4063",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Bernasconi Andres"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32681",
+    "sigla": "EDU4063",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Trevino Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32682",
+    "sigla": "EDU4063",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Muller Magdalena"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "32947",
+    "sigla": "IHI0538",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Archivos para el Siglo Xxi",
+    "profesores": [
+      "Vial Maria",
+      "Sandoval Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "R5"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "R5"
+      }
+    ]
+  }
+]

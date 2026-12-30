@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "26918",
+    "sigla": "EDU3840",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Actores en Educación Superior",
+    "profesores": [
+      "Bernasconi Andres",
+      "Fernandez Enrique"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

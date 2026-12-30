@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "26244",
+    "sigla": "ENF1133",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Metodología de la Investigación",
+    "profesores": [
+      "Alegria Leyla",
+      "Vega Paula"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 88,
+    "vacantes_disp": 88,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31554",
+    "sigla": "MUC963",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestión Cultural",
+    "profesores": [
+      "Sentis Catalina"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 22,
+    "vacantes_disp": 22,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

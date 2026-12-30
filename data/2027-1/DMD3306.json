@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "34826",
+    "sigla": "DMD3306",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Litigación Avanzada en el Proceso Penal",
+    "profesores": [
+      "Vial Paula",
+      "Por Fijar"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

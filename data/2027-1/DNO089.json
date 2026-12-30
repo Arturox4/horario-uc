@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28014",
+    "sigla": "DNO089",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Narrativas Inmersivas para el Aprendizaje y la Cooperación",
+    "profesores": [
+      "Avendaño Cristobal"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

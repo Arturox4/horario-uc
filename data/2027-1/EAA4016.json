@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35282",
+    "sigla": "EAA4016",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Liderazgo para la Gestión de Personas",
+    "profesores": [
+      "Cortés Juan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

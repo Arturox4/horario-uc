@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "11177",
+    "sigla": "IMI3400",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Planes de Negocios y Financiamientos para Emprendimiento",
+    "profesores": [
+      "Herman Julian",
+      "Forttes Nicole"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

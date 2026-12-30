@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34219",
+    "sigla": "MIF3260",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Gobierno Corporativo y Responsabilidad Social",
+    "profesores": [
+      "Paul Luis"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 1000,
+    "vacantes_disp": 1000,
+    "bloques": []
+  }
+]

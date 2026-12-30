@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "13735",
+    "sigla": "ICP0107",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Formación de Políticas Públicas",
+    "profesores": [
+      "Mlynarz Danae"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 62,
+    "vacantes_disp": 62,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "nrc": "29564",
+    "sigla": "TTF217",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¿Es Necesaria la Iglesia?",
+    "profesores": [
+      "Rebolledo Gonzalo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D402"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "D402"
+      }
+    ]
+  },
+  {
+    "nrc": "33880",
+    "sigla": "TTF217",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¿Es Necesaria la Iglesia?",
+    "profesores": [
+      "Rebolledo Gonzalo"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 46,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "R202"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "R202"
+      }
+    ]
+  },
+  {
+    "nrc": "33881",
+    "sigla": "TTF217",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Formacion Teologica",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "¿Es Necesaria la Iglesia?",
+    "profesores": [
+      "Muñoz Jonattan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "J3"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "J3"
+      }
+    ]
+  }
+]

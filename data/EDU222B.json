@@ -1,0 +1,201 @@
+[
+  {
+    "nrc": "30296",
+    "sigla": "EDU222B",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Volante Paulo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 62,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "C404"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C404"
+      }
+    ]
+  },
+  {
+    "nrc": "30297",
+    "sigla": "EDU222B",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Koppmann Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "FT-102"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "FT-102"
+      }
+    ]
+  },
+  {
+    "nrc": "30298",
+    "sigla": "EDU222B",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Penela Fernanda"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AP301"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AP301"
+      }
+    ]
+  },
+  {
+    "nrc": "30299",
+    "sigla": "EDU222B",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Peralta Nicolás"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 14,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "T3224"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "T3224"
+      }
+    ]
+  },
+  {
+    "nrc": "32017",
+    "sigla": "EDU222B",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Bustos Angelica"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "C401"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C401"
+      }
+    ]
+  },
+  {
+    "nrc": "33228",
+    "sigla": "EDU222B",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Koppmann Francisca",
+      "García Juan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AUD-41"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "AUD-41"
+      }
+    ]
+  }
+]

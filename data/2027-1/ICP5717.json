@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "35093",
+    "sigla": "ICP5717",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Corrupción y Anticorrupción",
+    "profesores": [
+      "Aydin Umut"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

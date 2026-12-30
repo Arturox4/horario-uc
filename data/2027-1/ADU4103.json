@@ -1,0 +1,202 @@
+[
+  {
+    "nrc": "20615",
+    "sigla": "ADU4103",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Vicuna Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23377",
+    "sigla": "ADU4103",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Palmarola Hugo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23378",
+    "sigla": "ADU4103",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Encinas Felipe"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23379",
+    "sigla": "ADU4103",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Alonso Pedro"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31854",
+    "sigla": "ADU4103",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Mondragon Hugo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "31874",
+    "sigla": "ADU4103",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Tironi Martin"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35331",
+    "sigla": "ADU4103",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Truffello Ricardo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35332",
+    "sigla": "ADU4103",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Hidalgo German"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35333",
+    "sigla": "ADU4103",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Méndez María"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "35334",
+    "sigla": "ADU4103",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Ruiz-Tagle Javier"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

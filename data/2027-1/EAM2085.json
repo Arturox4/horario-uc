@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33042",
+    "sigla": "EAM2085",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Emprender e Innovar para los Nuevos Tiempos",
+    "profesores": [
+      "Mustakis Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

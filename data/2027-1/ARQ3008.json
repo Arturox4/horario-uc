@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "27909",
+    "sigla": "ARQ3008",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigacion Dirigida en Arquitectura",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": []
+  },
+  {
+    "nrc": "30324",
+    "sigla": "ARQ3008",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigacion Dirigida en Arquitectura",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": []
+  }
+]

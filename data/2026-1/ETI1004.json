@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33186",
+    "sigla": "ETI1004",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Derechos Humanos, Ética y Sociedad: Una Perspectiva Sociológica",
+    "profesores": [
+      "Bernasconi Oriana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "C406"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C406"
+      }
+    ]
+  }
+]

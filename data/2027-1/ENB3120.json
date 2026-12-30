@@ -1,0 +1,25 @@
+[
+  {
+    "nrc": "31704",
+    "sigla": "ENB3120",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cuidados Especializados de Enfermería en Adultos Con Problemas Oncológicos I",
+    "profesores": [
+      "Flores Claudia",
+      "Araya Veronica",
+      "García Marcela",
+      "Quintana Estefany"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

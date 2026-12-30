@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "33175",
+    "sigla": "ARQ2007",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Soluciones Basadas en la Naturaleza para Ciudadanías Resilientes",
+    "profesores": [
+      "Carrasco Gonzalo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD-71"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AUD-71"
+      }
+    ]
+  },
+  {
+    "nrc": "33176",
+    "sigla": "ARQ2007",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Soluciones Basadas en la Naturaleza para Ciudadanías Resilientes",
+    "profesores": [
+      "Salvatierra Belen"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AUD-61"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AUD-61"
+      }
+    ]
+  }
+]

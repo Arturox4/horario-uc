@@ -1,0 +1,134 @@
+[
+  {
+    "nrc": "23670",
+    "sigla": "AST101",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Un Paseo por el Universo",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 85,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30138",
+    "sigla": "AST101",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Un Paseo por el Universo",
+    "profesores": [
+      "Vasquez Sergio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 85,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30142",
+    "sigla": "AST101",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Un Paseo por el Universo",
+    "profesores": [
+      "Barrientos Luis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 85,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "31757",
+    "sigla": "AST101",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Un Paseo por el Universo",
+    "profesores": [
+      "Contreras Rodrigo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 85,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

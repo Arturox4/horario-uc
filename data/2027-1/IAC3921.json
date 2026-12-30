@@ -1,0 +1,38 @@
+[
+  {
+    "nrc": "20298",
+    "sigla": "IAC3921",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Seminario de Graduación II",
+    "profesores": [
+      "Prieto Andrés",
+      "Alarcon Daniela",
+      "Vera Sergio",
+      "Vergara Luz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

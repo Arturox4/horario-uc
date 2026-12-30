@@ -1,0 +1,454 @@
+[
+  {
+    "nrc": "11349",
+    "sigla": "BIO141C",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Cancino Gonzalo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "B15"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "B15"
+      }
+    ]
+  },
+  {
+    "nrc": "13297",
+    "sigla": "BIO141C",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Cancino Gonzalo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 52,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "AE213"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "AE213"
+      }
+    ]
+  },
+  {
+    "nrc": "13298",
+    "sigla": "BIO141C",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Cancino Gonzalo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "A3"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "B22"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "B22"
+      }
+    ]
+  },
+  {
+    "nrc": "13299",
+    "sigla": "BIO141C",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Eisner Veronica"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 75,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "B12"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "B12"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "A6"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "A6"
+      }
+    ]
+  },
+  {
+    "nrc": "30077",
+    "sigla": "BIO141C",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Eisner Veronica"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "B12"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "B12"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "FT-102"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "FT-102"
+      }
+    ]
+  },
+  {
+    "nrc": "17189",
+    "sigla": "BIO141C",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Nogueras Alicia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 43,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "AP504"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "AP504"
+      }
+    ]
+  },
+  {
+    "nrc": "17190",
+    "sigla": "BIO141C",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Nogueras Alicia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 44,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "BC26"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "BC26"
+      }
+    ]
+  },
+  {
+    "nrc": "33085",
+    "sigla": "BIO141C",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Nogueras Alicia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 23,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": null
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "35062",
+    "sigla": "BIO141C",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Oliva Carlos",
+      "Sjoberg Marcela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 75,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "D301"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "D301"
+      }
+    ]
+  },
+  {
+    "nrc": "35225",
+    "sigla": "BIO141C",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología de la Célula",
+    "profesores": [
+      "Oliva Carlos",
+      "Sjoberg Marcela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 75,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "A5"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "B17"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "B17"
+      }
+    ]
+  }
+]

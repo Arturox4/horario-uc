@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31770",
+    "sigla": "MUC909G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Clarinete 9",
+    "profesores": [
+      "Medina David"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

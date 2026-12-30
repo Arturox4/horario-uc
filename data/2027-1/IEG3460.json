@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34100",
+    "sigla": "IEG3460",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Introducción a la Mecánica de Suelos No Saturados",
+    "profesores": [
+      "Gallardo Ricardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

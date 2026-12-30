@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34433",
+    "sigla": "DNO3326",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Especular Con Máquinas: Diseño, Ia y Futuros",
+    "profesores": [
+      "Chilet Marcos"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": [
+      {
+        "dia": "S",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "S",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

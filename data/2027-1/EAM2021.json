@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32999",
+    "sigla": "EAM2021",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Negociación",
+    "profesores": [
+      "Saieh Cristian"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  },
+  {
+    "nrc": "33025",
+    "sigla": "EAM2021",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Negociación",
+    "profesores": [
+      "Kausel Edgar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32430",
+    "sigla": "FIL2007",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Espiritualidad y Sentido de la Vida en la Sociedad de Consumo",
+    "profesores": [
+      "Garcia-Huidobro Vicente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 66,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP303"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP303"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31781",
+    "sigla": "MUC911H",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fagot 11",
+    "profesores": [
+      "Miranda Monzerrat"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

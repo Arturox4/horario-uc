@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34526",
+    "sigla": "IAC3310",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Modelación y Evaluación de Proyectos",
+    "profesores": [
+      "Gahona Patricio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 37,
+    "vacantes_disp": 37,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

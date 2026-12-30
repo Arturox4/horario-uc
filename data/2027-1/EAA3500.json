@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27963",
+    "sigla": "EAA3500",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Administración",
+    "profesores": [
+      "Caceres Nora"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 200,
+    "vacantes_disp": 200,
+    "bloques": []
+  }
+]

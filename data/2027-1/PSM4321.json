@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "33423",
+    "sigla": "PSM4321",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estudio Dirigido II",
+    "profesores": [
+      "Daher Marianne"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

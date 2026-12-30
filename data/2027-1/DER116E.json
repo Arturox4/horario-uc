@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "35015",
+    "sigla": "DER116E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Uc Propone: Investigación Aplicada en Ciencias y Tecnología",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

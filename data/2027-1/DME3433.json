@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28994",
+    "sigla": "DME3433",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Compliance Corporativo y Buenas Prácticas",
+    "profesores": [
+      "Jungmann Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

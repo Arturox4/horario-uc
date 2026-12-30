@@ -1,0 +1,24 @@
+[
+  {
+    "nrc": "35470",
+    "sigla": "ENC3120",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Gestión de Casos en Aps",
+    "profesores": [
+      "Valdés Camila",
+      "Jara Daniel",
+      "Martinez Dayann"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

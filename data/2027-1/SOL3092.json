@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "25547",
+    "sigla": "SOL3092",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Examen de Candidatura",
+    "profesores": [
+      "Salinas Viviana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": []
+  }
+]

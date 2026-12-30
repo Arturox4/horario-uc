@@ -1,0 +1,142 @@
+[
+  {
+    "nrc": "23386",
+    "sigla": "ADU4105",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Alonso Pedro"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23392",
+    "sigla": "ADU4105",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Vasquez Claudio"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23393",
+    "sigla": "ADU4105",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Mondragon Hugo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23394",
+    "sigla": "ADU4105",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Fuentes Luis"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23395",
+    "sigla": "ADU4105",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23396",
+    "sigla": "ADU4105",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "23398",
+    "sigla": "ADU4105",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

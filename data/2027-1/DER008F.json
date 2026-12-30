@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "21022",
+    "sigla": "DER008F",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Derecho Económico I",
+    "profesores": [
+      "Ossa Maria",
+      "Kreft Tomás"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 58,
+    "vacantes_disp": 58,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

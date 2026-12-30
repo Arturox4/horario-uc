@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34852",
+    "sigla": "PSI2537",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica en Psicología Educacional",
+    "profesores": [
+      "Grudechut Ivan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

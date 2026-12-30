@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "14390",
+    "sigla": "GEO5021",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos Geográficos del Sistema Natural",
+    "profesores": [
+      "Villaseñor Tania",
+      "Villavicencio Natalia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

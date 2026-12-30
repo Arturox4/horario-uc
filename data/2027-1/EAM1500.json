@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "33644",
+    "sigla": "EAM1500",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Graduación",
+    "profesores": [
+      "Vial Álvaro"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 20,
+    "vacantes_total": 200,
+    "vacantes_disp": 200,
+    "bloques": []
+  },
+  {
+    "nrc": "34204",
+    "sigla": "EAM1500",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Seminario de Graduación",
+    "profesores": [
+      "Vial Álvaro"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 20,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "16222",
+    "sigla": "ARQ3606",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Evaluación de Estrategias de Diseño Arquitectónico Energeticamente Eficientes",
+    "profesores": [
+      "Bustamante Waldo",
+      "Palma Diego"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

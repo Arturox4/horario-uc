@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "10095",
+    "sigla": "COM8001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Sistemas de Comunicación",
+    "profesores": [
+      "Godoy Sergio",
+      "Fernandez Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 9,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

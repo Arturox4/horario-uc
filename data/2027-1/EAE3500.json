@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "29999",
+    "sigla": "EAE3500",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional Economía",
+    "profesores": [
+      "Caceres Nora"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

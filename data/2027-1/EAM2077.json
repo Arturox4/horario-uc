@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33057",
+    "sigla": "EAM2077",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Storytelling para Negocios",
+    "profesores": [
+      "Labarca Miguel"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  }
+]

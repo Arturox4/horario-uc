@@ -1,0 +1,25 @@
+[
+  {
+    "nrc": "35460",
+    "sigla": "ENB3220",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Cuidados Especializados de Enfermería en Adultos Con Problemas Oncológicos II",
+    "profesores": [
+      "Flores Claudia",
+      "Araya Veronica",
+      "García Marcela",
+      "Quintana Estefany"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "35281",
+    "sigla": "MAS3015",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Calidad y Seguridad Asistencial",
+    "profesores": [
+      "Poblete Rodrigo",
+      "Zamorano Paula"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "31915",
+    "sigla": "BIO011",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Conviviendo Con los Virus",
+    "profesores": [
+      "Tesser Bruno"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "21824",
+    "sigla": "IHI4958",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Rojas Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "22836",
+    "sigla": "IHI4958",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Valenzuela Jaime"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "22837",
+    "sigla": "IHI4958",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Lopez Elvira"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

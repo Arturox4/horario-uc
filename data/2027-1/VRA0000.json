@@ -1,0 +1,25 @@
+[
+  {
+    "nrc": "34098",
+    "sigla": "VRA0000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ruta Novata Uc",
+    "profesores": [
+      "Munoz Javiera",
+      "Cabezas María",
+      "Morgado Carla",
+      "Rodríguez Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 9999,
+    "vacantes_disp": 9999,
+    "bloques": []
+  }
+]

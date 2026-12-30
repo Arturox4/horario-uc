@@ -1,0 +1,49 @@
+[
+  {
+    "nrc": "14612",
+    "sigla": "VRA001V",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Test Villarrica",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Villarrica",
+    "creditos": 0,
+    "vacantes_total": 162,
+    "vacantes_disp": 162,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30999",
+    "sigla": "VRA001V",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Test Villarrica",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Villarrica",
+    "creditos": 0,
+    "vacantes_total": 500,
+    "vacantes_disp": 500,
+    "bloques": []
+  }
+]

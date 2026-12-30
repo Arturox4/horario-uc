@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "17767",
+    "sigla": "ACT154",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Transformaciones del Cuerpo y la Palabra en Escena (2da Mitad Siglo Xx)",
+    "profesores": [
+      "Grumann Andres"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 47,
+    "vacantes_disp": 47,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

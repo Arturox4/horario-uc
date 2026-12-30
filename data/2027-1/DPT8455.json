@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26236",
+    "sigla": "DPT8455",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Selección Deportiva No Tradicional",
+    "profesores": [
+      "Gajardo Guillermo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 120,
+    "vacantes_disp": 120,
+    "bloques": []
+  }
+]

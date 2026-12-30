@@ -1,0 +1,182 @@
+[
+  {
+    "nrc": "24123",
+    "sigla": "IBM3123",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Rodriguez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "24124",
+    "sigla": "IBM3123",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Zacconi Flavia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "27746",
+    "sigla": "IBM3123",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Egaña Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32718",
+    "sigla": "IBM3123",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Prieto Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34479",
+    "sigla": "IBM3123",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Schuller Andreas"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34480",
+    "sigla": "IBM3123",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Wenzel Tobias"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34481",
+    "sigla": "IBM3123",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Aguayo Sebastian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "35306",
+    "sigla": "IBM3123",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Wozniak Aniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "35308",
+    "sigla": "IBM3123",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis II",
+    "profesores": [
+      "Ravasio Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

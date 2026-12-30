@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "21711",
+    "sigla": "AGL150",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Practica de Licenciatura",
+    "profesores": [
+      "Reveco Samantha"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": []
+  }
+]

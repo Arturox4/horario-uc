@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33727",
+    "sigla": "ACT1308",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Conciencia y Expresión del Cuerpo",
+    "profesores": [
+      "Cohen Elias"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 17,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "T102"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "T102"
+      }
+    ]
+  }
+]

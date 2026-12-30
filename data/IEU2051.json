@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "29306",
+    "sigla": "IEU2051",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Género y Ciudad: Aproximaciones a Un Urbanismo Feminista",
+    "profesores": [
+      "Matus Christian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 71,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "BC22"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "BC22"
+      }
+    ]
+  },
+  {
+    "nrc": "32698",
+    "sigla": "IEU2051",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Género y Ciudad: Aproximaciones a Un Urbanismo Feminista",
+    "profesores": [
+      "Riveros Norma"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AL2"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AL2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "21198",
+    "sigla": "DME3690",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategias de Negociacion y Mediacion",
+    "profesores": [
+      "Frias Nicolas"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

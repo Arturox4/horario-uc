@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31145",
+    "sigla": "VRI0017",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Incorporando el Enfoque de Género en la Investigación",
+    "profesores": [
+      "Matus Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

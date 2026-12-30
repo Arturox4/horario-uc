@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "25517",
+    "sigla": "DER105E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Protección de Datos Personales en la Sociedad de la Información",
+    "profesores": [
+      "Aránguiz Matías"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "P_AYLWIN_A"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "P_AYLWIN_A"
+      }
+    ]
+  }
+]

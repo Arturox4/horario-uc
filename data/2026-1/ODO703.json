@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "31500",
+    "sigla": "ODO703",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Uc Propone: Investigación Aplicada en Ciencias Sociales",
+    "profesores": [
+      "Cantarutti Cynthia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "SEM_1_P2"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "SEM_1_P2"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "SEM_1_P2"
+      }
+    ]
+  }
+]

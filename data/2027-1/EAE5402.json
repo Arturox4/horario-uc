@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33704",
+    "sigla": "EAE5402",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Examen Preliminar Módulo II",
+    "profesores": [
+      "Vicondoa Alejandro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

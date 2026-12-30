@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "22253",
+    "sigla": "IBM3113",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Seminar",
+    "profesores": [
+      "Ravasio Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

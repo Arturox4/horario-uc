@@ -1,0 +1,53 @@
+[
+  {
+    "nrc": "30589",
+    "sigla": "MEN207A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fisiopatología General",
+    "profesores": [
+      "Aguirre Noemi",
+      "Bustamante Andrea",
+      "Ciampi Ethel",
+      "Dominguez Jose",
+      "Gonzalez Rodrigo",
+      "Jalil Roberto",
+      "Wietstruck Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

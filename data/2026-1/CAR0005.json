@@ -1,0 +1,245 @@
+[
+  {
+    "nrc": "25271",
+    "sigla": "CAR0005",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Navarro Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CARA2"
+      }
+    ]
+  },
+  {
+    "nrc": "27271",
+    "sigla": "CAR0005",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Peralta Nicolás"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "CARA3"
+      }
+    ]
+  },
+  {
+    "nrc": "25272",
+    "sigla": "CAR0005",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Muñoz Catalina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "CARA2"
+      }
+    ]
+  },
+  {
+    "nrc": "28322",
+    "sigla": "CAR0005",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Muñoz Catalina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "CARA3"
+      }
+    ]
+  },
+  {
+    "nrc": "27267",
+    "sigla": "CAR0005",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Peralta Nicolás"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CARA3"
+      }
+    ]
+  },
+  {
+    "nrc": "25275",
+    "sigla": "CAR0005",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Guerrero Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "CARA3"
+      }
+    ]
+  },
+  {
+    "nrc": "25264",
+    "sigla": "CAR0005",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Guerrero Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "CARA2"
+      }
+    ]
+  },
+  {
+    "nrc": "27266",
+    "sigla": "CAR0005",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Rebolledo Daniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CARA3"
+      }
+    ]
+  },
+  {
+    "nrc": "34055",
+    "sigla": "CAR0005",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Aprendizaje Estratégico para la Experiencia Universitaria",
+    "profesores": [
+      "Rebolledo Daniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 24,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "CARA1"
+      }
+    ]
+  }
+]

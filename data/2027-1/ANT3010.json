@@ -1,0 +1,128 @@
+[
+  {
+    "nrc": "30487",
+    "sigla": "ANT3010",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral II",
+    "profesores": [
+      "Aedo Juan",
+      "Bernasconi Oriana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "30488",
+    "sigla": "ANT3010",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral II",
+    "profesores": [
+      "Espirito Diana",
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "30489",
+    "sigla": "ANT3010",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral II",
+    "profesores": [
+      "Murray Marjorie",
+      "Ugarte Ana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "30490",
+    "sigla": "ANT3010",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral II",
+    "profesores": [
+      "Di Giminiani Piergiorgio",
+      "Tusing Cari"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34221",
+    "sigla": "ANT3010",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral II",
+    "profesores": [
+      "Gonzalez Marcelo",
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34222",
+    "sigla": "ANT3010",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral II",
+    "profesores": [
+      "Gonzalez Marcelo",
+      "Luna Laura"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

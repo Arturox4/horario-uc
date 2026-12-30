@@ -1,0 +1,182 @@
+[
+  {
+    "nrc": "25487",
+    "sigla": "IBM3127",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Rodriguez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "25488",
+    "sigla": "IBM3127",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Zacconi Flavia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32721",
+    "sigla": "IBM3127",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Egaña Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "27757",
+    "sigla": "IBM3127",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Schuller Andreas"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34483",
+    "sigla": "IBM3127",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Prieto Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34484",
+    "sigla": "IBM3127",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Wenzel Tobias"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34485",
+    "sigla": "IBM3127",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Aguayo Sebastian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "35307",
+    "sigla": "IBM3127",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Ravasio Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "35310",
+    "sigla": "IBM3127",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Annual Thesis Monitoring Activity I",
+    "profesores": [
+      "Wozniak Aniela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "29093",
+    "sigla": "MAN3070",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Machine Learning",
+    "profesores": [
+      "Lobel Hans"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 1000,
+    "vacantes_disp": 1000,
+    "bloques": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "35469",
+    "sigla": "ENC3020",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Enfermería en Salud Familiar y Comunitaria",
+    "profesores": [
+      "Valdés Camila",
+      "Martinez Dayann"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35373",
+    "sigla": "VRI00T6",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Escritura del Artículo Académico en Inglés para Stem",
+    "profesores": [
+      "Pereira Gracielle"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 16,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

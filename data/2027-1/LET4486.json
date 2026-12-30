@@ -1,0 +1,202 @@
+[
+  {
+    "nrc": "17556",
+    "sigla": "LET4486",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Manzi Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "19541",
+    "sigla": "LET4486",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Areco Macarena"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "22135",
+    "sigla": "LET4486",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Carneiro Sarissa"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "22153",
+    "sigla": "LET4486",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Labrana Marcela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "23413",
+    "sigla": "LET4486",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Santos Danilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "32875",
+    "sigla": "LET4486",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Toro Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  },
+  {
+    "nrc": "34441",
+    "sigla": "LET4486",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Sepulveda Magda"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "34446",
+    "sigla": "LET4486",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Miranda Paula"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  },
+  {
+    "nrc": "34449",
+    "sigla": "LET4486",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "Gutierrez Pia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  },
+  {
+    "nrc": "34450",
+    "sigla": "LET4486",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral I",
+    "profesores": [
+      "De los Rios Valeria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

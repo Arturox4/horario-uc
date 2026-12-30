@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32588",
+    "sigla": "MAS3013",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Toma de Decisiones para la Implementación de la Estrategia en Organizaciones de Salud",
+    "profesores": [
+      "Hernandez Claudia"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

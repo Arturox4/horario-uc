@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "34857",
+    "sigla": "MSP3035",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Epidemiología de las Enfermedades Crónicas No Transmisibles",
+    "profesores": [
+      "Bambs Claudia",
+      "Margozzini Paula"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

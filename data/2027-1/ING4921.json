@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "11856",
+    "sigla": "ING4921",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Cursos orientados a la Investi",
+    "nombre": "Tesis de Postgrado",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 85,
+    "vacantes_disp": 85,
+    "bloques": []
+  }
+]

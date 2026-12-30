@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33135",
+    "sigla": "EMA3016",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Desafíos para la Integridad Académica en Tiempos de la Ia",
+    "profesores": [
+      "Moya Beatriz"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 9,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

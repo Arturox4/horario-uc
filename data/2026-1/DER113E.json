@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "30521",
+    "sigla": "DER113E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Amor, Amistad y Bien Común",
+    "profesores": [
+      "Bruna Leonardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A6"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A6"
+      }
+    ]
+  },
+  {
+    "nrc": "33980",
+    "sigla": "DER113E",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Amor, Amistad y Bien Común",
+    "profesores": [
+      "Bruna Leonardo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "MSANTANDER"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "MSANTANDER"
+      }
+    ]
+  }
+]

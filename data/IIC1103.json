@@ -1,0 +1,716 @@
+[
+  {
+    "nrc": "12250",
+    "sigla": "IIC1103",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Marquinez José"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 110,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "AE002"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "AE002"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE107"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE107"
+      }
+    ]
+  },
+  {
+    "nrc": "12285",
+    "sigla": "IIC1103",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Hidalgo Luciano"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 110,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "K202"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "K202"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "R6"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "R6"
+      }
+    ]
+  },
+  {
+    "nrc": "12303",
+    "sigla": "IIC1103",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "López Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "C201"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "C201"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "AE002"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "AE002"
+      }
+    ]
+  },
+  {
+    "nrc": "12273",
+    "sigla": "IIC1103",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Acosta Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 112,
+    "vacantes_disp": 21,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE105"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE105"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "BC24"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "BC24"
+      }
+    ]
+  },
+  {
+    "nrc": "12259",
+    "sigla": "IIC1103",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Rasse Kahil"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 26,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "C202"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "C202"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "C202"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "C202"
+      }
+    ]
+  },
+  {
+    "nrc": "12239",
+    "sigla": "IIC1103",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Leal David"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 22,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "K203"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "K203"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "AE004"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "AE004"
+      }
+    ]
+  },
+  {
+    "nrc": "12227",
+    "sigla": "IIC1103",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Del Solar Bianca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 123,
+    "vacantes_disp": 19,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "K202"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "K204"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "K204"
+      }
+    ]
+  },
+  {
+    "nrc": "32980",
+    "sigla": "IIC1103",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Marin Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 112,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "B23"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "B23"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "AE107"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "AE107"
+      }
+    ]
+  },
+  {
+    "nrc": "25950",
+    "sigla": "IIC1103",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Herskovic Valeria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 115,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE107"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE107"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "A5"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "A5"
+      }
+    ]
+  },
+  {
+    "nrc": "25954",
+    "sigla": "IIC1103",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Velásquez Ignacio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 118,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE002"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE002"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "C201"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "C201"
+      }
+    ]
+  },
+  {
+    "nrc": "28729",
+    "sigla": "IIC1103",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Ruz Cristian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE202"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE202"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "AE101"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "AE101"
+      }
+    ]
+  },
+  {
+    "nrc": "34716",
+    "sigla": "IIC1103",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Cota Andreina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 13,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "B12"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "B12"
+      }
+    ]
+  },
+  {
+    "nrc": "34717",
+    "sigla": "IIC1103",
+    "seccion": "13",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Munoz Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "C201"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "C201"
+      },
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "K204"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "K204"
+      }
+    ]
+  },
+  {
+    "nrc": "34719",
+    "sigla": "IIC1103",
+    "seccion": "14",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Burgos Sebastián"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 24,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE203"
+      },
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AE203"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "AE004"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "AE004"
+      }
+    ]
+  },
+  {
+    "nrc": "34721",
+    "sigla": "IIC1103",
+    "seccion": "15",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Urvina Ricardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "B12"
+      }
+    ]
+  },
+  {
+    "nrc": "34722",
+    "sigla": "IIC1103",
+    "seccion": "16",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Eterovic Yadran"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 17,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE004"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AE004"
+      },
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "LAB",
+        "sala": "AE101"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "LAB",
+        "sala": "AE101"
+      }
+    ]
+  }
+]

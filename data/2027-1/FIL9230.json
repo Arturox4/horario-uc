@@ -1,0 +1,135 @@
+[
+  {
+    "nrc": "24965",
+    "sigla": "FIL9230",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Orrego Santiago"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "24966",
+    "sigla": "FIL9230",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Potesta Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "24969",
+    "sigla": "FIL9230",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "De la Maza Luis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "24971",
+    "sigla": "FIL9230",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Mittelmann Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "34175",
+    "sigla": "FIL9230",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 90,
+    "vacantes_disp": 90,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "34177",
+    "sigla": "FIL9230",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Munoz Enrique"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

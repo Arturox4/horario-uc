@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34247",
+    "sigla": "MUC905K",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trombón 5",
+    "profesores": [
+      "Montalvan Hector"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

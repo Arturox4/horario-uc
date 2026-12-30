@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "21649",
+    "sigla": "QIM2030",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario Bibliográfico",
+    "profesores": [
+      "Delgado Virginia",
+      "Honores Jessica"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34434",
+    "sigla": "DNO3320",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategias de Comunicación Efectiva para Proyectos de Innovación",
+    "profesores": [
+      "Rebolledo Francisco"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

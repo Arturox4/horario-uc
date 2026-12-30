@@ -1,0 +1,242 @@
+[
+  {
+    "nrc": "32684",
+    "sigla": "IBM3112",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Ravasio Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "22485",
+    "sigla": "IBM3112",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Prieto Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "30945",
+    "sigla": "IBM3112",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Ramirez Cesar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "25765",
+    "sigla": "IBM3112",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Federici Fernan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "25766",
+    "sigla": "IBM3112",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Moreno Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32685",
+    "sigla": "IBM3112",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Rebolledo Rolando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32686",
+    "sigla": "IBM3112",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Rojas Eric"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32687",
+    "sigla": "IBM3112",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Aguayo Sebastian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32688",
+    "sigla": "IBM3112",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Peralta Oscar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34465",
+    "sigla": "IBM3112",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Botnar Rene"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34466",
+    "sigla": "IBM3112",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Irarrazaval Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34467",
+    "sigla": "IBM3112",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Interdisciplinary Research Unit II",
+    "profesores": [
+      "Wenzel Tobias"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

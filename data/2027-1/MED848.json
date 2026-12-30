@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28841",
+    "sigla": "MED848",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Investigadores Junior en Medicina de Urgencia",
+    "profesores": [
+      "Lara Barbara"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

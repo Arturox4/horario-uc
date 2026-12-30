@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "14620",
+    "sigla": "VRA2000",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Test Alte 2",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 5000,
+    "vacantes_disp": 5000,
+    "bloques": []
+  },
+  {
+    "nrc": "24009",
+    "sigla": "VRA2000",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Test Alte 2",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 6000,
+    "vacantes_disp": 6000,
+    "bloques": []
+  }
+]

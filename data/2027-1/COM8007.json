@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "22712",
+    "sigla": "COM8007",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Labarca Claudia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "22730",
+    "sigla": "COM8007",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Grassau Daniela"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "24136",
+    "sigla": "COM8007",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Godoy Sergio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

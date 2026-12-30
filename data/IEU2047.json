@@ -1,0 +1,101 @@
+[
+  {
+    "nrc": "26218",
+    "sigla": "IEU2047",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Local Sustentable: Conceptos, Prácticas y Políticas",
+    "profesores": [
+      "Vial Gonzalo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AP303"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AP303"
+      }
+    ]
+  },
+  {
+    "nrc": "30931",
+    "sigla": "IEU2047",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Local Sustentable: Conceptos, Prácticas y Políticas",
+    "profesores": [
+      "Rugiero Vanessa"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 46,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "R202"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "R202"
+      }
+    ]
+  },
+  {
+    "nrc": "32735",
+    "sigla": "IEU2047",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Local Sustentable: Conceptos, Prácticas y Políticas",
+    "profesores": [
+      "Romero Jose"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 70,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AE204"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AE204"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30054",
+    "sigla": "FAR3023",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestión en las Artes",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 16,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

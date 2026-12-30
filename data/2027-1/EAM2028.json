@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34013",
+    "sigla": "EAM2028",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sustentabilidad",
+    "profesores": [
+      "Urquiza Francisco"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 38,
+    "vacantes_disp": 38,
+    "bloques": []
+  }
+]

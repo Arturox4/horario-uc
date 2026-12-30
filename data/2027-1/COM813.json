@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "22882",
+    "sigla": "COM813",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Narración e Industria de Esports o Deportes Electrónicos",
+    "profesores": [
+      "Rebolledo Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,97 @@
+# Semestre 3 del Major en Ingenieria Electrica.
+#
+# Backtest con el mismo ciclo (primer semestre):
+#   python visualizar.py --config config_sem3.yaml --data-dir data/2026-1 --semestre 2026-1 --out horarios_sem3.html
+# Con 2026-2 (fuera de ciclo, mas cupos):
+#   python visualizar.py --config config_sem3.yaml --out horarios_sem3.html
+#
+# Topes: reglas de la Escuela de Ingenieria (solver.py, bloque_controlado).
+semestre: 2026-2
+
+ramos:
+  MAT1630: {nombre: Cálculo III, coordinado: true, puede_topar: []}   # la Escuela controla los LAB; con [LAB] se permitiria el tope
+  # Termodinamica: cualquiera de las 4 siglas.
+  TERMO: {nombre: Termodinámica, opciones: [FIS1523, IIQ1003, ICM1003, IIQ103H], coordinado: true, puede_topar: []}
+  FIS0152: {nombre: Lab. de Termodinámica, coordinado: true, puede_topar: []}     # Lab. de Termodinamica (obligatorio aparte)
+  MAT1640: {nombre: Ecuaciones Diferenciales, coordinado: true, puede_topar: []}   # la Escuela controla los LAB; con [LAB] se permitiria el tope
+  # "Optativo Biologico; si ya fue cursado, Optativo de Exploracion Major".
+  # IEE2103 e IEE2123 piden MAT1640 como correquisito (se toma este mismo semestre).
+  OPT_SEM3:
+    nombre: Exploratorio
+    lista: exploratorio     # la app ofrece la lista entera y parte con estas `opciones` marcadas
+    coordinado: false
+    puede_topar: []
+    # Marcados de partida: electrica, robotica, optimizacion
+    # y diseno e innovacion (IDI1015 Pensamiento Visual, exploratorio de ese major).
+    opciones: [IEE1100, IRB1010, ICS1113, IDI1015]
+  # FG: cualquier area menos Filosofica y Teologica (ya cursadas), sin deportes.
+  # Las siglas salen de <data-dir>/areas_fg.json (scraper.py --area-fg ...), asi
+  # cada semestre usa los FG que realmente se dictaron.
+  OPT_FG:
+    nombre: OFG
+    trivial: true
+    coordinado: false
+    puede_topar: []
+    areas_fg: [EISU, HUMS, SBIE, CSOC, ARTS]
+    excluir_prefijos: [DPT]
+
+# Listas para agregar como "uno de estos" desde la app (los OFG salen de areas_fg).
+# Los ramos de arriba son solo el punto de partida: en la app se agregan y quitan
+# buscando en todo el catalogo, y eso queda en config_sem3.ramos.json.
+listas:
+  # "Optativo de Exploracion de Major" en mallas.ing.uc.cl, leida el 2026-12-29 (28 cursos).
+  exploratorio:
+    nombre: Exploratorio
+    opciones: [AQH0000, IBM1005, ICC1001, ICC2304, ICE2006, ICE2623, ICH1005, ICH1104, ICH2304, ICM1001,
+               ICM2313, ICS1113, ICS113H, ICT2904, IDI1015, IEE2103, IEE2123, IFI1001, IIC1005, IIQ1001,
+               IIQ2663, IIQ2930, IMM1003, IMM2003, IMT1001, ING1024, IRB1010, IRB2001]
+
+# Tu banner y tus ventanas de inscripcion NO van aqui: se ponen en la app (Ajustes)
+# y quedan en datos_personales.json, que git ignora.
+
+invisibles:
+  - {tipo: AYU}                  # ninguna ayudantia
+  - {sigla: MAT1630, tipo: LAB}  # a confirmar, igual que MAT1620
+  - {sigla: MAT1640, tipo: LAB}  # a confirmar, igual que MAT1620
+
+restricciones:
+  no_antes_de_modulo: null
+  dias_libres_deseados: [V]
+  campus_permitidos: [San Joaquín]
+
+# Toma de ramos por banners (prioridad 1..16, el 1 inscribe primero). Con datos de un semestre terminado se reconstruye cuantos cupos habia
+# al llegar cada banner (ver solver.py, "modelo de banners").
+banners:
+  total: 16
+  mio: null          # lo completa datos_personales.json; sin banner se usan los cupos de ahora
+  # Seccion que termino llena: su demanda real se estima en total x 1.25.
+  sobredemanda: 1.25
+  perfiles:
+    # La mayor parte de Ingenieria esta entre los banners 8 y 16.
+    ingenieria: {prefijos: [MAT, FIS, IIC, IEE, IIQ, ICM, ICS, ICE, ING, QIM, EYP], rango: [8, 16], fraccion: 0.85}
+  # Ramos que no calzan con ningun perfil (FG, etc.): demanda pareja en los 16.
+
+# Robustez = probabilidad de que todas las secciones tengan cupo en tu banner
+# (con `banners`, `paso` y `tasa` no se usan).
+robustez: {paso: 3, tasa: 0.15}
+
+pesos:
+  ventanas: -3
+  catedras_pegadas: 2
+  dia_libre: 5
+  riesgo_cupos: -2
+  facilidad: 3
+  modulo_1: -3
+  almuerzo_entremedio: -2
+  trivial_extremos: 2
+  robustez: 10
+  asistencia: 2
+  carga: -0.5
+  dificultad: 1.5
+  opinion: 3
+  respaldo: 1
+  profes_preferidos: 2
+  profes_evitar: -2
+
+profes_preferidos: []
+profes_evitar: []

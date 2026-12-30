@@ -1,0 +1,138 @@
+[
+  {
+    "nrc": "26116",
+    "sigla": "CCL2413",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Habilidades Académicas",
+    "profesores": [
+      "González Camilo",
+      "Amores Victoria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26141",
+    "sigla": "CCL2413",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Habilidades Académicas",
+    "profesores": [
+      "González Camilo",
+      "Amores Victoria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 64,
+    "vacantes_disp": 64,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26142",
+    "sigla": "CCL2413",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Habilidades Académicas",
+    "profesores": [
+      "González Camilo",
+      "Amores Victoria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 64,
+    "vacantes_disp": 64,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "26143",
+    "sigla": "CCL2413",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Habilidades Académicas",
+    "profesores": [
+      "González Camilo",
+      "Amores Victoria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 65,
+    "vacantes_disp": 65,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

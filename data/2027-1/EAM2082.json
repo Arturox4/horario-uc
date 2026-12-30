@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "33059",
+    "sigla": "EAM2082",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Competencias Críticas para Acelerar la Carrera",
+    "profesores": [
+      "Guerra Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 2,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "35297",
+    "sigla": "EAM2082",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Competencias Críticas para Acelerar la Carrera",
+    "profesores": [
+      "Guerra Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 2,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

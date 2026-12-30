@@ -1,0 +1,149 @@
+[
+  {
+    "nrc": "28916",
+    "sigla": "ESM03FL",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razonamiento Lógico y Pensamiento Crítico",
+    "profesores": [
+      "Álvarez Benjamín",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28917",
+    "sigla": "ESM03FL",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razonamiento Lógico y Pensamiento Crítico",
+    "profesores": [
+      "Chibey Tamara",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "28918",
+    "sigla": "ESM03FL",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razonamiento Lógico y Pensamiento Crítico",
+    "profesores": [
+      "Ventura Dino",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "28919",
+    "sigla": "ESM03FL",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razonamiento Lógico y Pensamiento Crítico",
+    "profesores": [
+      "Aldea Rodolfo",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28920",
+    "sigla": "ESM03FL",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razonamiento Lógico y Pensamiento Crítico",
+    "profesores": [
+      "Álvarez Benjamín",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28921",
+    "sigla": "ESM03FL",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razonamiento Lógico y Pensamiento Crítico",
+    "profesores": [
+      "Chibey Tamara",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28922",
+    "sigla": "ESM03FL",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razonamiento Lógico y Pensamiento Crítico",
+    "profesores": [
+      "Ventura Dino",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

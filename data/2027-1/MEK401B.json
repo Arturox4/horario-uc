@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "29934",
+    "sigla": "MEK401B",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestión en Organizaciones de Salud",
+    "profesores": [
+      "Larenas Marion",
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

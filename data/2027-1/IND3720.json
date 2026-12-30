@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "14673",
+    "sigla": "IND3720",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Innovación y Gestión de la Tecnología",
+    "profesores": [
+      "Cruz Alfonso"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

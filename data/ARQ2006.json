@@ -1,0 +1,102 @@
+[
+  {
+    "nrc": "33033",
+    "sigla": "ARQ2006",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Del Edificio al Espacio Público: Comprendiendo el Patrimonio Urbano y Arquitectónico en Chile",
+    "profesores": [
+      "Rojas Montserrat"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "COM_103"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "COM_103"
+      }
+    ]
+  },
+  {
+    "nrc": "33369",
+    "sigla": "ARQ2006",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Del Edificio al Espacio Público: Comprendiendo el Patrimonio Urbano y Arquitectónico en Chile",
+    "profesores": [
+      "Saavedra Christian",
+      "González Dafne"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 91,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "D202"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "D202"
+      }
+    ]
+  },
+  {
+    "nrc": "33787",
+    "sigla": "ARQ2006",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Del Edificio al Espacio Público: Comprendiendo el Patrimonio Urbano y Arquitectónico en Chile",
+    "profesores": [
+      "Silva Carlos"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD-51"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AUD-51"
+      }
+    ]
+  }
+]

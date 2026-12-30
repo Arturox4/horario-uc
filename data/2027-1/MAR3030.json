@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34205",
+    "sigla": "MAR3030",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Anestesia Regional Iib",
+    "profesores": [
+      "De la Cuadra Juan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 35,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

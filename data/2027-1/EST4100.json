@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "10420",
+    "sigla": "EST4100",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 17,
+    "vacantes_disp": 17,
+    "bloques": []
+  }
+]

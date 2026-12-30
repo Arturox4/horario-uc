@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33846",
+    "sigla": "EAM1350",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Liderazgo y Cambio Organizacional",
+    "profesores": [
+      "Portales Carlos"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

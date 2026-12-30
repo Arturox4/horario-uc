@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12679",
+    "sigla": "MII1000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Medicina Intensiva Infantil Ia",
+    "profesores": [
+      "Del Pozo Paulina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 35,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

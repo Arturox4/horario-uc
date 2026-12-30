@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34955",
+    "sigla": "EST5150",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Espacio, Paisaje y Arquitectura en América",
+    "profesores": [
+      "Harris Ronald"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 14,
+    "vacantes_disp": 14,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

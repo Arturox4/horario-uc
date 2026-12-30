@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "15498",
+    "sigla": "EDU0449",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Investigación y Enseñanza Basada en Evidencia en Educación Temprana I",
+    "profesores": [
+      "Porflitt Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 43,
+    "vacantes_disp": 43,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32952",
+    "sigla": "EAM1550",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía para los Negocios",
+    "profesores": [
+      "Blackburn Stephen"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  },
+  {
+    "nrc": "32953",
+    "sigla": "EAM1550",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía para los Negocios",
+    "profesores": [
+      "Blackburn Stephen"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "21752",
+    "sigla": "SOL3097",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Practica en Investigación Sociológica I",
+    "profesores": [
+      "Salinas Viviana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

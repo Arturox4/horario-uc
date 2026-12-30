@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "35067",
+    "sigla": "SUS2121",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Al Mal Tiempo Buena Cara: el Clima en Cine y Literatura",
+    "profesores": [
+      "Glatz Pedro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 36,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "CS403"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CS403"
+      },
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "J3"
+      }
+    ]
+  }
+]

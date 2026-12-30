@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30640",
+    "sigla": "QPG3260",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Métodos de Separación Analíticos",
+    "profesores": [
+      "Aranda Mario"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 43,
+    "vacantes_disp": 43,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

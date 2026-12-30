@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33017",
+    "sigla": "MBC3008",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Dimensión Ética de la Salud Pública",
+    "profesores": [
+      "Bedregal Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

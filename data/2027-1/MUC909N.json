@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28573",
+    "sigla": "MUC909N",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Piano 9",
+    "profesores": [
+      "Rosas Constanza"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

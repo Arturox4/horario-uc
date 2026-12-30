@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35024",
+    "sigla": "COM8006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Fernandez Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

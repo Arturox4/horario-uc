@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31724",
+    "sigla": "VIL636",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Huerta para la Vida: la Huerta Agroecológica Como Fuente Se Salud y Recreación",
+    "profesores": [
+      "Rios Claudia"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 34,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

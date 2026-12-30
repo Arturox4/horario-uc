@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "17081",
+    "sigla": "IMT2111",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra Lineal Numérica",
+    "profesores": [
+      "Fuentes Federico"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 42,
+    "vacantes_disp": 42,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

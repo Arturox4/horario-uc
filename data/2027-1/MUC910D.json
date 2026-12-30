@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32502",
+    "sigla": "MUC910D",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Contrabajo 10",
+    "profesores": [
+      "Reyes Jose"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32085",
+    "sigla": "DNO102P",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional de Servicio",
+    "profesores": [
+      "Silva Zinnia"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": []
+  }
+]

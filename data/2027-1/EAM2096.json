@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33460",
+    "sigla": "EAM2096",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Visualización Efectiva de Datos",
+    "profesores": [
+      "Mandiola Maria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

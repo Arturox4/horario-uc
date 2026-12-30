@@ -1,0 +1,43 @@
+[
+  {
+    "nrc": "28937",
+    "sigla": "ESM08MA",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Huerta Ivan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  },
+  {
+    "nrc": "28938",
+    "sigla": "ESM08MA",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo II",
+    "profesores": [
+      "Cortés Benjamín",
+      "Huerta Ivan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

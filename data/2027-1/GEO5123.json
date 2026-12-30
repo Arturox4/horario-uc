@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "17204",
+    "sigla": "GEO5123",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Etica e Investigación Geográfica",
+    "profesores": [
+      "Paulsen Abraham",
+      "Arenas Federico"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 11,
+    "vacantes_disp": 11,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

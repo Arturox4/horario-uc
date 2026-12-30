@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "24086",
+    "sigla": "SOL3089",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Pasantía",
+    "profesores": [
+      "Salinas Viviana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  }
+]

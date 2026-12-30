@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33085",
+    "sigla": "GEO3212",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Poder y Territorio",
+    "profesores": [
+      "Paulsen Abraham"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 64,
+    "vacantes_disp": 64,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

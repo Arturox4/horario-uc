@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "25699",
+    "sigla": "AQT010T",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Proyecto de Título I",
+    "profesores": [
+      "Martinez Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

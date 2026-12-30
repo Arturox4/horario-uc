@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31743",
+    "sigla": "MUC903E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Flauta Traversa 3",
+    "profesores": [
+      "Lavado Guillermo"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35357",
+    "sigla": "EAE5411",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Autoría Artículo Científico",
+    "profesores": [
+      "Vicondoa Alejandro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": []
+  }
+]

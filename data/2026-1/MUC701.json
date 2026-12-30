@@ -1,0 +1,332 @@
+[
+  {
+    "nrc": "11625",
+    "sigla": "MUC701",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Jahnke Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "ALT"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "ALT"
+      }
+    ]
+  },
+  {
+    "nrc": "11606",
+    "sigla": "MUC701",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Rodriguez Danilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "TAL",
+        "sala": "AL1"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "TAL",
+        "sala": "AL1"
+      }
+    ]
+  },
+  {
+    "nrc": "11600",
+    "sigla": "MUC701",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Paredes Annia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      }
+    ]
+  },
+  {
+    "nrc": "11643",
+    "sigla": "MUC701",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Rodriguez Danilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "ALT"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "ALT"
+      }
+    ]
+  },
+  {
+    "nrc": "11585",
+    "sigla": "MUC701",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Paredes Annia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      }
+    ]
+  },
+  {
+    "nrc": "11612",
+    "sigla": "MUC701",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Jahnke Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "AL1"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "AL1"
+      }
+    ]
+  },
+  {
+    "nrc": "16015",
+    "sigla": "MUC701",
+    "seccion": "7",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Jahnke Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "ALT"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "ALT"
+      }
+    ]
+  },
+  {
+    "nrc": "23730",
+    "sigla": "MUC701",
+    "seccion": "8",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Rodriguez Danilo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "CAPILLA"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "CAPILLA"
+      }
+    ]
+  },
+  {
+    "nrc": "28720",
+    "sigla": "MUC701",
+    "seccion": "9",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Paredes Annia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 13,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      }
+    ]
+  },
+  {
+    "nrc": "29275",
+    "sigla": "MUC701",
+    "seccion": "10",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coro",
+    "profesores": [
+      "Paredes Annia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 47,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      },
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "CELIAPEREZ"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33459",
+    "sigla": "EAM2126",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Gobierno Corporativo",
+    "profesores": [
+      "Jimenez Arturo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "29458",
+    "sigla": "MDS3070",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Actividad de Graduación III",
+    "profesores": [
+      "García Alejandro",
+      "Cucumides Tamara"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 800,
+    "vacantes_disp": 800,
+    "bloques": []
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "27723",
+    "sigla": "NUT1002",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Nutrición y Alimentación: Desde el Lactante al Adolescente",
+    "profesores": [
+      "Arguello Graciela",
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 76,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "CS302"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CS302"
+      }
+    ]
+  }
+]

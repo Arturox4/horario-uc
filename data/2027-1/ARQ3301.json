@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "28230",
+    "sigla": "ARQ3301",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Proyecto de Paisaje",
+    "profesores": [
+      "Gaete Macarena",
+      "Gomez Tomas"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 23,
+    "vacantes_disp": 23,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

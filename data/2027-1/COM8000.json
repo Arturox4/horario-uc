@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "10090",
+    "sigla": "COM8000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Metodología Avanzada para las Comunicaciones I",
+    "profesores": [
+      "Saldaña Magdalena"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 9,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

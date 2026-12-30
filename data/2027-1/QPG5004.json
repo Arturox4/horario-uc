@@ -1,0 +1,182 @@
+[
+  {
+    "nrc": "27769",
+    "sigla": "QPG5004",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Fuentealba Denis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27776",
+    "sigla": "QPG5004",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Salas Cristian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27778",
+    "sigla": "QPG5004",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Zacconi Flavia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27779",
+    "sigla": "QPG5004",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Aranda Mario"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27780",
+    "sigla": "QPG5004",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Giordano Ady"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "27782",
+    "sigla": "QPG5004",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Leiva Angel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34916",
+    "sigla": "QPG5004",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Isaacs Mauricio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34917",
+    "sigla": "QPG5004",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Pavez Paulina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34918",
+    "sigla": "QPG5004",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación 2",
+    "profesores": [
+      "Angel Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 45,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

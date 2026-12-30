@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32990",
+    "sigla": "EAM2042",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestión Corporativa de Riesgo y Crisis",
+    "profesores": [
+      "Delano Juan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 58,
+    "vacantes_disp": 58,
+    "bloques": []
+  }
+]

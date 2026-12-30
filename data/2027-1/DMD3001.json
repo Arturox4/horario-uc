@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "11268",
+    "sigla": "DMD3001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Seminario de Graduación I (Investigación)",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 30,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "28829",
+    "sigla": "EDU4060",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Medina Lorena"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31830",
+    "sigla": "EDU4060",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento I",
+    "profesores": [
+      "Santelices Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

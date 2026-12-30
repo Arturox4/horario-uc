@@ -1,0 +1,134 @@
+[
+  {
+    "nrc": "35212",
+    "sigla": "IIC104G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Inteligencia Artificial: Ciencia y Sociedad",
+    "profesores": [
+      "Dunstan Jocelyn"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE003"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE003"
+      }
+    ]
+  },
+  {
+    "nrc": "35213",
+    "sigla": "IIC104G",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Inteligencia Artificial: Ciencia y Sociedad",
+    "profesores": [
+      "Toro Rodrigo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE201"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE201"
+      }
+    ]
+  },
+  {
+    "nrc": "35214",
+    "sigla": "IIC104G",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Inteligencia Artificial: Ciencia y Sociedad",
+    "profesores": [
+      "Hinostroza Cristian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE202"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE202"
+      }
+    ]
+  },
+  {
+    "nrc": "35215",
+    "sigla": "IIC104G",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Inteligencia Artificial: Ciencia y Sociedad",
+    "profesores": [
+      "Villanueva Ignacio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 126,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "K203"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "K203"
+      }
+    ]
+  }
+]

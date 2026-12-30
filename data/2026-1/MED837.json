@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "25092",
+    "sigla": "MED837",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Primeros Auxilios Básicos en Lugares Remotos",
+    "profesores": [
+      "Irarrazaval Sebastian",
+      "Ibanez Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 37,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

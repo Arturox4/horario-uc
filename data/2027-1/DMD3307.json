@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "34825",
+    "sigla": "DMD3307",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Litigación Estratégica y Conflicto de Familia",
+    "profesores": [
+      "Román Heydi",
+      "Salinas Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

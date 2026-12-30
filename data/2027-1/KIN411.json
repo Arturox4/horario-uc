@@ -1,0 +1,46 @@
+[
+  {
+    "nrc": "31249",
+    "sigla": "KIN411",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Rehabilitación Basada en la Comunidad",
+    "profesores": [
+      "Sepulveda Catalina",
+      "Espinoza Cesar",
+      "Munoz Carolina",
+      "Palma Francisca",
+      "Por Fijar",
+      "Villalón Javiera"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 110,
+    "vacantes_disp": 110,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

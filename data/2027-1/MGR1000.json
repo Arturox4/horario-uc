@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12590",
+    "sigla": "MGR1000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Geriatria Ia",
+    "profesores": [
+      "Born Marianne"
+    ],
+    "campus": "Casa Central",
+    "creditos": 35,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

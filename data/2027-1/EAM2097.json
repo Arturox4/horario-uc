@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33037",
+    "sigla": "EAM2097",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Compensación, Incentivos y Beneficios",
+    "profesores": [
+      "Ugalde Maria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

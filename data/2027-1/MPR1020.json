@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "10785",
+    "sigla": "MPR1020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Cirugia Plastica y Reconstructiva Iia",
+    "profesores": [
+      "Marre Diego"
+    ],
+    "campus": "Casa Central",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

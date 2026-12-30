@@ -1,0 +1,58 @@
+[
+  {
+    "nrc": "26353",
+    "sigla": "TSC3007",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "La Persona del Trabajador Social Clínico",
+    "profesores": [
+      "Alamo Nicolle",
+      "Fortunatti Josefina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 11,
+    "vacantes_disp": 11,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "28324",
+    "sigla": "TSC3007",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "La Persona del Trabajador Social Clínico",
+    "profesores": [
+      "Garrido Valentina",
+      "Caro Sara"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 11,
+    "vacantes_disp": 11,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

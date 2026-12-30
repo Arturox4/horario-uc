@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "30100",
+    "sigla": "MED855",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencia y Tecnologia",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategias Innovadoras en Salud (Innovasalud)",
+    "profesores": [
+      "Riquelme Erick",
+      "Angulo Jenniffer",
+      "Saez Claudia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

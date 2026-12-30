@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28873",
+    "sigla": "EAP3003",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Proyecto de Graduación II",
+    "profesores": [
+      "Poblete Fernando"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

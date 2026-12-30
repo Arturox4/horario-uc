@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33892",
+    "sigla": "VRI0018",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Liderazgo",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 0,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

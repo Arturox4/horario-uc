@@ -1,0 +1,70 @@
+[
+  {
+    "nrc": "27897",
+    "sigla": "DNO1033",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación para el Diseño",
+    "profesores": [
+      "Mora Gerardo",
+      "Lira Sofía"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 68,
+    "vacantes_disp": 68,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33640",
+    "sigla": "DNO1033",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Investigación para el Diseño",
+    "profesores": [
+      "Perez Catalina",
+      "Vallejos Gabriela"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 67,
+    "vacantes_disp": 67,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "22184",
+    "sigla": "BIO4116",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biología Celular y Molecular",
+    "profesores": [
+      "Eisner Veronica",
+      "Oliva Carlos"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

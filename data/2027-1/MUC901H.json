@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28625",
+    "sigla": "MUC901H",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fagot 1",
+    "profesores": [
+      "Miranda Monzerrat"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

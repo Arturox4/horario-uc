@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "28831",
+    "sigla": "EDU4227",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Medina Lorena"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31832",
+    "sigla": "EDU4227",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Santelices Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

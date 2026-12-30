@@ -1,0 +1,39 @@
+[
+  {
+    "nrc": "28614",
+    "sigla": "NUT101A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Introducción a la Nutrición",
+    "profesores": [
+      "Espinosa Alejandra",
+      "Arguello Graciela",
+      "Macía Dannya",
+      "Salgado Daniela",
+      "Valle Consuelo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 124,
+    "vacantes_disp": 124,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "nrc": "20792",
+    "sigla": "COM8015",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "Urrutia Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "29015",
+    "sigla": "COM8015",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "Fernandez Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31546",
+    "sigla": "COM8015",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "López Ignacio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32029",
+    "sigla": "COM8015",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "Valenzuela Sebastian",
+      "Porath William"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "24989",
+    "sigla": "DER200H",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Entrega de Monografía",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

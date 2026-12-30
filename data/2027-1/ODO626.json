@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30639",
+    "sigla": "ODO626",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Internado Avanzado Investigación en Odontología",
+    "profesores": [
+      "Smith Patricio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

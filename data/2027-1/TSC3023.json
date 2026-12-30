@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34722",
+    "sigla": "TSC3023",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Terapia Breve Centrada en Soluciones en Trabajo Social Clínico",
+    "profesores": [
+      "Gonzalez Karla"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

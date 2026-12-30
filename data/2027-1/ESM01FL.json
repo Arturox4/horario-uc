@@ -1,0 +1,189 @@
+[
+  {
+    "nrc": "27393",
+    "sigla": "ESM01FL",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Gimenez Constanza",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27394",
+    "sigla": "ESM01FL",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Morales Paulina",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27395",
+    "sigla": "ESM01FL",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "27396",
+    "sigla": "ESM01FL",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Nuñez Rodrigo",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27397",
+    "sigla": "ESM01FL",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Aldea Rodolfo",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27398",
+    "sigla": "ESM01FL",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Gimenez Constanza",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "27399",
+    "sigla": "ESM01FL",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Morales Paulina",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27400",
+    "sigla": "ESM01FL",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "34103",
+    "sigla": "ESM01FL",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Filosofía y Ética",
+    "profesores": [
+      "Nuñez Rodrigo",
+      "Guzmán Betzabeth"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  }
+]

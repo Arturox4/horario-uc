@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "33859",
+    "sigla": "EAM1400",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Dirección de Operaciones",
+    "profesores": [
+      "Traverso Pedro"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  },
+  {
+    "nrc": "35100",
+    "sigla": "EAM1400",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Dirección de Operaciones",
+    "profesores": [
+      "Goycoolea Marcos"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "34169",
+    "sigla": "ENE3120",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Enfermería para Cuidados Especialistas del Adulto Con Problemas Renales I",
+    "profesores": [
+      "Osorio Bernardita",
+      "Barrios Silvia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

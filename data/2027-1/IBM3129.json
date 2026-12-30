@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "30962",
+    "sigla": "IBM3129",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Internship Abroad",
+    "profesores": [
+      "Garrido Daniel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34489",
+    "sigla": "IBM3129",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Internship Abroad",
+    "profesores": [
+      "Ravasio Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34491",
+    "sigla": "IBM3129",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Internship Abroad",
+    "profesores": [
+      "Ramirez Cesar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

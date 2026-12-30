@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "25686",
+    "sigla": "MUC959",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia del Canto Coral",
+    "profesores": [
+      "Rodriguez Danilo",
+      "Inostroza Sebastián"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "N16-A"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "N16-A"
+      }
+    ]
+  }
+]

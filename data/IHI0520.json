@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28131",
+    "sigla": "IHI0520",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Vestimenta y Construcciones de Género",
+    "profesores": [
+      "Montalva Eugenia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 47,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP403"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP403"
+      }
+    ]
+  }
+]

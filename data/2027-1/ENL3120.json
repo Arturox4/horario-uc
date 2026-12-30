@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "34171",
+    "sigla": "ENL3120",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Enfermería en Cuidados Críticos en el Recién Nacido de Alto Riesgo I",
+    "profesores": [
+      "Soto Paula",
+      "Martinez Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "15607",
+    "sigla": "ING4962",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": "Cursos orientados a la Investi",
+    "nombre": "Tesis de Doctorado II",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

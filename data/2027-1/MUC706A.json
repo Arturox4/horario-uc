@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "17387",
+    "sigla": "MUC706A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Historia de la Música: del Romanticismo a la Música Docta del Siglo XX",
+    "profesores": [
+      "Carvallo Antonio"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 81,
+    "vacantes_disp": 81,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

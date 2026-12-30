@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "20279",
+    "sigla": "MDO4505",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Metodología de la Investigación Clínica",
+    "profesores": [
+      "Cerda Jaime",
+      "Neumann Gonzalo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 22,
+    "vacantes_disp": 22,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

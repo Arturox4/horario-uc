@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "29024",
+    "sigla": "AGL253",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Apicultura Sustentable",
+    "profesores": [
+      "Nunez Gabriel",
+      "Gomez Miguel",
+      "Montenegro Gloria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AG1"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AG1"
+      }
+    ]
+  }
+]

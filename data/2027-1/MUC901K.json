@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34262",
+    "sigla": "MUC901K",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trombón 1",
+    "profesores": [
+      "Montalvan Hector"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

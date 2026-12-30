@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "17460",
+    "sigla": "CCO3834",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Actividad Integradora de Graduación",
+    "profesores": [
+      "Meza Leonardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33193",
+    "sigla": "MUC3031",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Composición Musical I",
+    "profesores": [
+      "Farias Miguel"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": []
+  }
+]

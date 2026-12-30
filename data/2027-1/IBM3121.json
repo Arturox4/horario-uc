@@ -1,0 +1,242 @@
+[
+  {
+    "nrc": "30958",
+    "sigla": "IBM3121",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Ravasio Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "23722",
+    "sigla": "IBM3121",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Prieto Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "32711",
+    "sigla": "IBM3121",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Ramirez Cesar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "25833",
+    "sigla": "IBM3121",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Federici Fernan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32715",
+    "sigla": "IBM3121",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Moreno Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "25835",
+    "sigla": "IBM3121",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Rebolledo Rolando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32716",
+    "sigla": "IBM3121",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Rojas Eric"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "32717",
+    "sigla": "IBM3121",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Aguayo Sebastian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "33050",
+    "sigla": "IBM3121",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Peralta Oscar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34474",
+    "sigla": "IBM3121",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Botnar Rene"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34476",
+    "sigla": "IBM3121",
+    "seccion": "11",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Irarrazaval Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "34477",
+    "sigla": "IBM3121",
+    "seccion": "12",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Approval of Thesis Project",
+    "profesores": [
+      "Wenzel Tobias"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "nrc": "21988",
+    "sigla": "GEO5120",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis III",
+    "profesores": [
+      "Nunez Andres"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "21989",
+    "sigla": "GEO5120",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis III",
+    "profesores": [
+      "Paulsen Abraham"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "21990",
+    "sigla": "GEO5120",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis III",
+    "profesores": [
+      "Del Rio Camilo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

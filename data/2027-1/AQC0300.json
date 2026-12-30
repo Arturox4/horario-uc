@@ -1,0 +1,43 @@
+[
+  {
+    "nrc": "11211",
+    "sigla": "AQC0300",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Instalaciones, Sistemas y Proyecto Arquitectónico",
+    "profesores": [
+      "Escobar Gonzalo",
+      "Bustamante Waldo",
+      "Lama Mauricio"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 90,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "31073",
+    "sigla": "DDE3130",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Investigación Jurídica",
+    "profesores": [
+      "Wegmann Adolfo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

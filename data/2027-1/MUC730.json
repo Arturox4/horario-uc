@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34062",
+    "sigla": "MUC730",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Contrapunto Instrumental 2",
+    "profesores": [
+      "Guede Fernando"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 14,
+    "vacantes_disp": 14,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

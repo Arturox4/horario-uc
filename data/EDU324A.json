@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31284",
+    "sigla": "EDU324A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cuerpo y Ecología. Aportes Hacia Una Vida No Antropocéntrica",
+    "profesores": [
+      "De la Fuente Ximena"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 45,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "T1220"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "T1220"
+      }
+    ]
+  }
+]

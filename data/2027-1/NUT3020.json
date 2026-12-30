@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35484",
+    "sigla": "NUT3020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Fisiología, Bioquímica y Metabolismo del Ejercicio",
+    "profesores": [
+      "Rios Mauricio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

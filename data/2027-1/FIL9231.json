@@ -1,0 +1,82 @@
+[
+  {
+    "nrc": "27230",
+    "sigla": "FIL9231",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "Mudd Alexandra"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "27231",
+    "sigla": "FIL9231",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "Vicuna Emilio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "27232",
+    "sigla": "FIL9231",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "Munoz Enrique"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "27233",
+    "sigla": "FIL9231",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento II",
+    "profesores": [
+      "De la Maza Luis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  }
+]

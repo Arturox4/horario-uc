@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30301",
+    "sigla": "FAR4019",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Autoría Artículo Científico o Patente",
+    "profesores": [
+      "Grass Milena"
+    ],
+    "campus": "Oriente",
+    "creditos": 0,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": []
+  }
+]

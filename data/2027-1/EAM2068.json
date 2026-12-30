@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33000",
+    "sigla": "EAM2068",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Toma de Decisiones",
+    "profesores": [
+      "Hernandez Claudia"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": []
+  }
+]

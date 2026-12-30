@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "25331",
+    "sigla": "VIL631",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Seres Humanos y Otros Animales: Una Aproximación Sociocultural",
+    "profesores": [
+      "Benavides Sebastian"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 61,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

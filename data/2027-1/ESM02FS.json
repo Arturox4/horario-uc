@@ -1,0 +1,176 @@
+[
+  {
+    "nrc": "27370",
+    "sigla": "ESM02FS",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Garcia Griselda",
+      "Diaz Donovan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27371",
+    "sigla": "ESM02FS",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Garcia Griselda",
+      "Diaz Donovan",
+      "Wallentowitz Sascha"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27372",
+    "sigla": "ESM02FS",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Garcia Griselda",
+      "Diaz Donovan",
+      "Soto Rodrigo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27373",
+    "sigla": "ESM02FS",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Garcia Griselda",
+      "Diaz Donovan",
+      "Mejia Jose"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27374",
+    "sigla": "ESM02FS",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Garcia Griselda",
+      "Clark Jaime",
+      "Diaz Donovan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27375",
+    "sigla": "ESM02FS",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Garcia Griselda",
+      "Diaz Donovan",
+      "Varas Alejandro"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27376",
+    "sigla": "ESM02FS",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Garcia Griselda",
+      "Diaz Donovan",
+      "Teca Diego"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27377",
+    "sigla": "ESM02FS",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Física I",
+    "profesores": [
+      "Diaz Donovan",
+      "Garcia Griselda"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

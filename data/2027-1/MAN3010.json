@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "29082",
+    "sigla": "MAN3010",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Estrategias de Negocio en la Era Digital",
+    "profesores": [
+      "Palacios Luis",
+      "Abumohor Rodrigo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 1000,
+    "vacantes_disp": 1000,
+    "bloques": []
+  }
+]

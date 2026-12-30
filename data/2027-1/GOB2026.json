@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "35495",
+    "sigla": "GOB2026",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Pensamiento Matematico",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Clones Estadísticos: Pensamiento Crítico Desde la Ciencia Datos y Políticas Públicas",
+    "profesores": [
+      "Eyzaguirre Raimundo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 83,
+    "vacantes_disp": 83,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "AYU",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

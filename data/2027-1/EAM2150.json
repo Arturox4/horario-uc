@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35499",
+    "sigla": "EAM2150",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ejecución de la Estrategia",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": []
+  }
+]

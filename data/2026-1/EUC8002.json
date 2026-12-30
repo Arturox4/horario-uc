@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31102",
+    "sigla": "EUC8002",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Persuasion in Action: Navigating the 17 Sdgs Through Effective Communication",
+    "profesores": [
+      "Encina Benjamin"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 16,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C500"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C500"
+      }
+    ]
+  }
+]

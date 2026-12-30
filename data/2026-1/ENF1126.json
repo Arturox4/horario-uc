@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31559",
+    "sigla": "ENF1126",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Salud Intercultural",
+    "profesores": [
+      "Campos Solange"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

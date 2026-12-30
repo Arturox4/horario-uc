@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "27848",
+    "sigla": "DER110E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razón y Fe, Unidad en la Verdad",
+    "profesores": [
+      "Bruna Leonardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AP302"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AP302"
+      }
+    ]
+  },
+  {
+    "nrc": "35150",
+    "sigla": "DER110E",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Razón y Fe, Unidad en la Verdad",
+    "profesores": [
+      "Bruna Leonardo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A_301"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "A_301"
+      }
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "nrc": "23306",
+    "sigla": "FIL9300",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Arriagada Gabriela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "23308",
+    "sigla": "FIL9300",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "23587",
+    "sigla": "FIL9300",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Page Olof"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "23588",
+    "sigla": "FIL9300",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Silva Trinidad"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "33917",
+    "sigla": "FIL9300",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Proyecto de Tesis",
+    "profesores": [
+      "Arancibia Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

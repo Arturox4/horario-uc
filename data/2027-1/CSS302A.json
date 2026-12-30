@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "26465",
+    "sigla": "CSS302A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Neurociencias Aplicadas a Ciencias de la Salud",
+    "profesores": [
+      "Aceituno Cristopher",
+      "Castro Florencia",
+      "Pinilla Carlos"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 95,
+    "vacantes_disp": 95,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

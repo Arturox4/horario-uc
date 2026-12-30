@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "24235",
+    "sigla": "COM6041",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Estrategias Comunicacionales 2.0: el Uso de Redes en Organizaciones",
+    "profesores": [
+      "Halpern Daniel",
+      "Calabrese Elisa"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

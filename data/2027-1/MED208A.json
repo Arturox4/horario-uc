@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "15074",
+    "sigla": "MED208A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Inmunología y Genética",
+    "profesores": [
+      "Valdes Felipe",
+      "Peralta Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 127,
+    "vacantes_disp": 127,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "33758",
+    "sigla": "BIO215C",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Metodología para la Investigación Biológica",
+    "profesores": [
+      "Serrano Carolina",
+      "Carmona Martin",
+      "Medel Vicente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 125,
+    "vacantes_disp": 125,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

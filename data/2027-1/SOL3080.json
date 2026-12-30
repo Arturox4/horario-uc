@@ -1,0 +1,90 @@
+[
+  {
+    "nrc": "32747",
+    "sigla": "SOL3080",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Seminario de Tesis",
+    "profesores": [
+      "Yopo Martina",
+      "Cabib Ignacio",
+      "Salinas Viviana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "32748",
+    "sigla": "SOL3080",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Seminario de Tesis",
+    "profesores": [
+      "Espinosa Alejandro",
+      "Cabello Tania",
+      "Webb Andrew"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 11,
+    "vacantes_disp": 11,
+    "bloques": []
+  },
+  {
+    "nrc": "32749",
+    "sigla": "SOL3080",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Seminario de Tesis",
+    "profesores": [
+      "Maldonado Luis",
+      "Bucca Mauricio",
+      "Somma Nicolas"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 11,
+    "vacantes_disp": 11,
+    "bloques": []
+  },
+  {
+    "nrc": "32750",
+    "sigla": "SOL3080",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Seminario de Tesis",
+    "profesores": [
+      "Giacoman Claudia",
+      "Atria Jorge",
+      "Torres Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

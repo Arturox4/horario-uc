@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "23556",
+    "sigla": "EAE3954",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Grado: Economía Financiera",
+    "profesores": [
+      "Fuentes Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

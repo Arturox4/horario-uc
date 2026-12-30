@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "24852",
+    "sigla": "ARO113M",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Tiempo, Movimiento y Representación",
+    "profesores": [
+      "Müller Claudia"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 9,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

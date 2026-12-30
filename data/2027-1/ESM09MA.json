@@ -1,0 +1,44 @@
+[
+  {
+    "nrc": "30568",
+    "sigla": "ESM09MA",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística II",
+    "profesores": [
+      "González Hernán",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 46,
+    "vacantes_disp": 46,
+    "bloques": []
+  },
+  {
+    "nrc": "30616",
+    "sigla": "ESM09MA",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estadística II",
+    "profesores": [
+      "Díaz Andrés",
+      "Aravena Ricardo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

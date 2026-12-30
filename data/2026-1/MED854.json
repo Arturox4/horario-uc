@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "30221",
+    "sigla": "MED854",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Desafio Social y Cultural del Cancer",
+    "profesores": [
+      "Munoz Pablo",
+      "Goic Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "MOSCATTI"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "MOSCATTI"
+      }
+    ]
+  }
+]

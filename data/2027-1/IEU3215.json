@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "29631",
+    "sigla": "IEU3215",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Legislación y Normativa Ambiental: Teoría y Práctica para la Aplicación en Gestión Ambiental",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

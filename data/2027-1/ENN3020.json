@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31701",
+    "sigla": "ENN3020",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fundamentos de Enfermería para Cuidados Críticos Especializados en la Infancia",
+    "profesores": [
+      "Navarro Edith"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

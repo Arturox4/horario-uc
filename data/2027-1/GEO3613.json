@@ -1,0 +1,48 @@
+[
+  {
+    "nrc": "35337",
+    "sigla": "GEO3613",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Santiago Water Crisis: Climate Change, Governance and Climate Justice",
+    "profesores": [
+      "Sagredo Esteban",
+      "Villaseñor Tania"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 14,
+    "vacantes_disp": 14,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28470",
+    "sigla": "GEO623",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Patrimonio, Territorio y Turismo: Una Relación de Contrastes",
+    "profesores": [
+      "Alvarez Lily"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 67,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "D305"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "D305"
+      }
+    ]
+  }
+]

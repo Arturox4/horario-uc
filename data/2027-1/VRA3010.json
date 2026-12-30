@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "14646",
+    "sigla": "VRA3010",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "English Test (Sufficiency Alte 3)",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 9999,
+    "vacantes_disp": 9999,
+    "bloques": []
+  }
+]

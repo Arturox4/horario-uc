@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33915",
+    "sigla": "EAM2133",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "M&A: Un Enfoque Estratégico y Práctico",
+    "profesores": [
+      "Rodriguez Andres"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

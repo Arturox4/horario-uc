@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "22580",
+    "sigla": "SOL204S",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Titulacion II",
+    "profesores": [
+      "Ayala Pamela"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": []
+  }
+]

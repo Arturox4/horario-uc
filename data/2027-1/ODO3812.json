@@ -1,0 +1,47 @@
+[
+  {
+    "nrc": "34279",
+    "sigla": "ODO3812",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminarios Clínicos",
+    "profesores": [
+      "Maldonado German"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

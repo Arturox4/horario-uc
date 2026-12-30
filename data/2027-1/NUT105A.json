@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "28616",
+    "sigla": "NUT105A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Alimentos",
+    "profesores": [
+      "Fredes Carolina",
+      "Chandia Fernanda",
+      "Echeverria Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 124,
+    "vacantes_disp": 124,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "35223",
+    "sigla": "IIC103G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Herramientas y Agentes de Inteligencia Artificial",
+    "profesores": [
+      "Quiroz Nicolás"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 50,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "BC22"
+      },
+      {
+        "dia": "M",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "BC22"
+      }
+    ]
+  }
+]

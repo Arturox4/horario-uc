@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "11209",
+    "sigla": "IMI4000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Actividad de Graduación",
+    "profesores": [
+      "Pertuze Julio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 30,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

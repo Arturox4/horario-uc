@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "34832",
+    "sigla": "DMD3648",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Nuevas Tecnologías y Derecho del Trabajo en la Sociedad Algorítmica",
+    "profesores": [
+      "Gandarillas María",
+      "Ruay Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

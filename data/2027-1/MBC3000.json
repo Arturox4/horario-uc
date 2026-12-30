@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "31283",
+    "sigla": "MBC3000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Ética Fundamental",
+    "profesores": [
+      "Glos Aleksandra",
+      "Carrasco Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

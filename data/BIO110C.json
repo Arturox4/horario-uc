@@ -1,0 +1,47 @@
+[
+  {
+    "nrc": "11263",
+    "sigla": "BIO110C",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Biologia de Organismos y Comunidades",
+    "profesores": [
+      "Rezende Enrico"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 173,
+    "vacantes_disp": 34,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "CS-102"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "CS-102"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "CS-102"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "CS-102"
+      }
+    ]
+  }
+]

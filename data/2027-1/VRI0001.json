@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27590",
+    "sigla": "VRI0001",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller Transferencia Tecnológica y Propiedad Intelectual",
+    "profesores": [
+      "Ossa Alvaro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 0,
+    "vacantes_disp": 0,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30356",
+    "sigla": "LET0325",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Shakespeare",
+    "profesores": [
+      "Parker Richard"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 44,
+    "vacantes_disp": 44,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

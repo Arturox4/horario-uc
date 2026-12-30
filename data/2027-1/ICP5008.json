@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "15364",
+    "sigla": "ICP5008",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Fundamentos Metodológicos del Análisis Político Aplicado a la Práctica Profesional",
+    "profesores": [
+      "Araya Soledad"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 14,
+    "vacantes_disp": 14,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

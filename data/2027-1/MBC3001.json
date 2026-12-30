@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31286",
+    "sigla": "MBC3001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Problemas Éticos en la Práctica Sanitaria",
+    "profesores": [
+      "Pérez Ivan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

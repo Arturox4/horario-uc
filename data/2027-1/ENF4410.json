@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "27341",
+    "sigla": "ENF4410",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Enfermería de Práctica Avanzada en Cuidados de Personas Con Cáncer II",
+    "profesores": [
+      "Santibáñez Natalie",
+      "Palma Silvia",
+      "Pinto Natalie"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "nrc": "28923",
+    "sigla": "ESM01EC",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía y Administración",
+    "profesores": [
+      "Fosco Constanza",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28924",
+    "sigla": "ESM01EC",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía y Administración",
+    "profesores": [
+      "Loyola Martín",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 34,
+    "vacantes_disp": 34,
+    "bloques": []
+  },
+  {
+    "nrc": "28925",
+    "sigla": "ESM01EC",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía y Administración",
+    "profesores": [
+      "Tapia Jocelyn",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "28926",
+    "sigla": "ESM01EC",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía y Administración",
+    "profesores": [
+      "Vicencio Andres",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28927",
+    "sigla": "ESM01EC",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía y Administración",
+    "profesores": [
+      "Fosco Constanza",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28928",
+    "sigla": "ESM01EC",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía y Administración",
+    "profesores": [
+      "Loyola Martín",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "28929",
+    "sigla": "ESM01EC",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía y Administración",
+    "profesores": [
+      "Soto Raimundo",
+      "Traferri Alejandra"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 7,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

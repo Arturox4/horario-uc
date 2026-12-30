@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33716",
+    "sigla": "EAE5408",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Actividad Anual de Seguimiento L",
+    "profesores": [
+      "Vicondoa Alejandro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

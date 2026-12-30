@@ -1,0 +1,72 @@
+[
+  {
+    "nrc": "11571",
+    "sigla": "AQT0400",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Formación IV",
+    "profesores": [
+      "Lipthay Antonio",
+      "Carrasco Gonzalo",
+      "Larrain Cristian",
+      "Orta Paula",
+      "Poblete Catalina",
+      "Por Fijar",
+      "Rochette Nicole",
+      "Saumann Martín"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 20,
+    "vacantes_total": 92,
+    "vacantes_disp": 92,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

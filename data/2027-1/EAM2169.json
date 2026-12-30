@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35293",
+    "sigla": "EAM2169",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Emprendimiento por Adquisición",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

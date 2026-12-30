@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34301",
+    "sigla": "IEU2049",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Vivienda y Barrio: Un Problema Multidimensional",
+    "profesores": [
+      "Riveros Norma"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 54,
+    "vacantes_disp": 21,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "A-SALA2"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "A-SALA2"
+      }
+    ]
+  }
+]

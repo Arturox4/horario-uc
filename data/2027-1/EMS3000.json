@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30739",
+    "sigla": "EMS3000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto de Graduación",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

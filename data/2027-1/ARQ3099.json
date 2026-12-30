@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "24936",
+    "sigla": "ARQ3099",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "La Oficina Como Proyecto",
+    "profesores": [
+      "De Ferrari Felipe",
+      "Cárcamo Víctor"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "nrc": "34608",
+    "sigla": "ARO113M",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Tiempo, Movimiento y Representación",
+    "profesores": [
+      "Müller Claudia"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 72,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "34610",
+    "sigla": "ARO113M",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Tiempo, Movimiento y Representación",
+    "profesores": [
+      "Mujica Paulina"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 72,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "12203",
+    "sigla": "QIF400",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis de Grado",
+    "profesores": [
+      "Dirección Docente",
+      "Mellado Rosemarie"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

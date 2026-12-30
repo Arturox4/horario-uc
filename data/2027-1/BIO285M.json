@@ -1,0 +1,202 @@
+[
+  {
+    "nrc": "13389",
+    "sigla": "BIO285M",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32848",
+    "sigla": "BIO285M",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32849",
+    "sigla": "BIO285M",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32850",
+    "sigla": "BIO285M",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32851",
+    "sigla": "BIO285M",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32854",
+    "sigla": "BIO285M",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32855",
+    "sigla": "BIO285M",
+    "seccion": "7",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32857",
+    "sigla": "BIO285M",
+    "seccion": "8",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32858",
+    "sigla": "BIO285M",
+    "seccion": "9",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32859",
+    "sigla": "BIO285M",
+    "seccion": "10",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Memoria de Investigacion en Biologia Marina",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

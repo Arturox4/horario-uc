@@ -1,0 +1,64 @@
+[
+  {
+    "nrc": "31247",
+    "sigla": "KIN403A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Kinesiología Musculoesquelética I",
+    "profesores": [
+      "Campos Veronica",
+      "Bannen Germán",
+      "Espinoza Cesar",
+      "Estevez Alexis",
+      "Fuentes Javiera",
+      "Goset Michelle",
+      "Luttges Camila",
+      "Rammsy Francisca",
+      "San Martin Cristobal",
+      "Sepulveda Catalina",
+      "Torres Gustavo",
+      "Vassiliu María"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 110,
+    "vacantes_disp": 110,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

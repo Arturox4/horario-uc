@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35356",
+    "sigla": "VRI0020",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Taller en Coursera II",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": []
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "nrc": "11363",
+    "sigla": "IEU2002",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Sociología de las Grandes Ciudades",
+    "profesores": [
+      "Sabatini Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 91,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "11350",
+    "sigla": "IEU2002",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sociología de las Grandes Ciudades",
+    "profesores": [
+      "Ruiz-Tagle Javier"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "CS304"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CS304"
+      }
+    ]
+  },
+  {
+    "nrc": "21124",
+    "sigla": "IEU2002",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sociología de las Grandes Ciudades",
+    "profesores": [
+      "Link Felipe"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 10,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "S-MULTIUSO"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "S-MULTIUSO"
+      }
+    ]
+  },
+  {
+    "nrc": "32702",
+    "sigla": "IEU2002",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sociología de las Grandes Ciudades",
+    "profesores": [
+      "Carvajal Diego"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "N13-B"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "N13-B"
+      }
+    ]
+  }
+]

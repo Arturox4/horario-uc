@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "33033",
+    "sigla": "EAM2006",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Orquestación Estratégica",
+    "profesores": [
+      "Ruelas-Gossi Alejandro"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 43,
+    "vacantes_disp": 43,
+    "bloques": []
+  },
+  {
+    "nrc": "33034",
+    "sigla": "EAM2006",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Orquestación Estratégica",
+    "profesores": [
+      "Ruelas-Gossi Alejandro"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 43,
+    "vacantes_disp": 43,
+    "bloques": []
+  }
+]

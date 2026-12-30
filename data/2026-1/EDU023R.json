@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "29991",
+    "sigla": "EDU023R",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desventaja Socioeducativa y Creencia Democrática",
+    "profesores": [
+      "Riquelme Sergio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "ED113"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "ED113"
+      }
+    ]
+  }
+]

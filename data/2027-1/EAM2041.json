@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33002",
+    "sigla": "EAM2041",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategia de Canales de Distribución y Omnicanalidad",
+    "profesores": [
+      "Palacios Luis"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

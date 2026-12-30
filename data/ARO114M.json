@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32672",
+    "sigla": "ARO114M",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Animación Desde las Artes Visuales",
+    "profesores": [
+      "Elgueta Eduardo"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 73,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AUD_201"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AUD_201"
+      }
+    ]
+  }
+]

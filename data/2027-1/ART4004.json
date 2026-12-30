@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30068",
+    "sigla": "ART4004",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Problemas del Arte Latinoamericano Contemporáneo",
+    "profesores": [
+      "Vidal Sebastian"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 17,
+    "vacantes_disp": 17,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

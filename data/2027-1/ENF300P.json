@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "26274",
+    "sigla": "ENF300P",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Promoción y Protección de la Salud en la Infancia",
+    "profesores": [
+      "Agurto Herleyn"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 39,
+    "vacantes_disp": 39,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "35042",
+    "sigla": "ENF300P",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Promoción y Protección de la Salud en la Infancia",
+    "profesores": [
+      "Correa Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 43,
+    "vacantes_disp": 43,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

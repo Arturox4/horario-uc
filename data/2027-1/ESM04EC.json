@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "30573",
+    "sigla": "ESM04EC",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Macroeconomía II",
+    "profesores": [
+      "Rauld Exequiel",
+      "Traferri Alejandra"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

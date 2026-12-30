@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "23838",
+    "sigla": "MUC903N",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Piano 3",
+    "profesores": [
+      "Alarcón Enrique"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  },
+  {
+    "nrc": "34244",
+    "sigla": "MUC903N",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Piano 3",
+    "profesores": [
+      "Hong Eun"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

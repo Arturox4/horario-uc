@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "14645",
+    "sigla": "VRA2010",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Placement Test Alte 3",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 6000,
+    "vacantes_disp": 6000,
+    "bloques": []
+  },
+  {
+    "nrc": "24021",
+    "sigla": "VRA2010",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "English Placement Test Alte 3",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 3000,
+    "vacantes_disp": 3000,
+    "bloques": []
+  }
+]

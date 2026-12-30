@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33910",
+    "sigla": "EAM2142",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Emprendimientos Tecnológicos",
+    "profesores": [
+      "Romo Maria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 43,
+    "vacantes_disp": 43,
+    "bloques": []
+  }
+]

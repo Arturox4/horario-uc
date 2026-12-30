@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33054",
+    "sigla": "EAM2074",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Calidad y Efectividad Personal",
+    "profesores": [
+      "Vasquez Veronica"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 2,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

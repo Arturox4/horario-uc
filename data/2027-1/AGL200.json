@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "10424",
+    "sigla": "AGL200",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica de Verano II",
+    "profesores": [
+      "Reveco Samantha"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34183",
+    "sigla": "MDS3130",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Procesamiento de Lenguaje Natural",
+    "profesores": [
+      "Mendoza Marcelo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 800,
+    "vacantes_disp": 800,
+    "bloques": []
+  }
+]

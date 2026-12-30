@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28092",
+    "sigla": "AGL255",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Pensamiento Matematico",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Excel para la Vida Profesional",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

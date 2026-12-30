@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34173",
+    "sigla": "ENH3120",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Enfermería para Cuidados Especialistas en la Persona Mayor I",
+    "profesores": [
+      "Rubio Miriam"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

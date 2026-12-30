@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12158",
+    "sigla": "QIF114A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Profesional II",
+    "profesores": [
+      "Castillo Esteban"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

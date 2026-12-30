@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "28135",
+    "sigla": "ENO4130",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Investigacion Fenomenologica en Salud",
+    "profesores": [
+      "Vega Paula",
+      "Gallastegui Aintzane"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 27,
+    "vacantes_disp": 27,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

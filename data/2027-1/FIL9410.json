@@ -1,0 +1,122 @@
+[
+  {
+    "nrc": "24976",
+    "sigla": "FIL9410",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Orrego Santiago"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "24977",
+    "sigla": "FIL9410",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Potesta Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "24978",
+    "sigla": "FIL9410",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "De la Maza Luis"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "24979",
+    "sigla": "FIL9410",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Mittelmann Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  },
+  {
+    "nrc": "34176",
+    "sigla": "FIL9410",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Vicuna Emilio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "34178",
+    "sigla": "FIL9410",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Tesis II",
+    "profesores": [
+      "Munoz Enrique"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

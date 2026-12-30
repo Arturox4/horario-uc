@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26232",
+    "sigla": "DPT8175",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Selección de Cross Country Hombres",
+    "profesores": [
+      "Diaz Cesar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": []
+  }
+]

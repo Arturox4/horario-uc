@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32674",
+    "sigla": "ARO120T",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Apreciación del Arte: Obras y Artistas",
+    "profesores": [
+      "Diaz Victor"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 72,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "CS301"
+      },
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CS301"
+      }
+    ]
+  }
+]

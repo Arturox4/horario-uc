@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "35305",
+    "sigla": "DPT5457",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fútbol Mujeres II",
+    "profesores": [
+      "Acevedo Sebastian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

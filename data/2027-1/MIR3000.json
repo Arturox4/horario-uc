@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12701",
+    "sigla": "MIR3000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Inmunología y Reumatología Pediátrica Ia",
+    "profesores": [
+      "Concha Sara"
+    ],
+    "campus": "Casa Central",
+    "creditos": 70,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

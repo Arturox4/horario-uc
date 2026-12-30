@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27749",
+    "sigla": "IBM3124",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Doctoral Thesis III",
+    "profesores": [
+      "Rodriguez Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

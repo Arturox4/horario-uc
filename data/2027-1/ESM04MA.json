@@ -1,0 +1,209 @@
+[
+  {
+    "nrc": "27354",
+    "sigla": "ESM04MA",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Carrera Xavier",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27355",
+    "sigla": "ESM04MA",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Vidal Daniel",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27356",
+    "sigla": "ESM04MA",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Figueroa Johanna",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "27357",
+    "sigla": "ESM04MA",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27358",
+    "sigla": "ESM04MA",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Cortés Benjamín",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "27359",
+    "sigla": "ESM04MA",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Cortés Benjamín",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27360",
+    "sigla": "ESM04MA",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Vidal Daniel",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27361",
+    "sigla": "ESM04MA",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": true,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Figueroa Johanna",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27362",
+    "sigla": "ESM04MA",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Rojas Carlos"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "34154",
+    "sigla": "ESM04MA",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Cálculo I",
+    "profesores": [
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  }
+]

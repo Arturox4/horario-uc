@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26177",
+    "sigla": "DPT7005",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Selección de Ajedrez",
+    "profesores": [
+      "Valdes Alvaro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

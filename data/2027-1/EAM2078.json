@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33039",
+    "sigla": "EAM2078",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Cultura, Palanca para la Transformación Organizacional",
+    "profesores": [
+      "Munoz Marco"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

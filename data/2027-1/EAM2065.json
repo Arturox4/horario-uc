@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33905",
+    "sigla": "EAM2065",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Impuestos en Chile",
+    "profesores": [
+      "Hurtado Hugo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

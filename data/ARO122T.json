@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "25953",
+    "sigla": "ARO122T",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "El Mundo de las Artes Visuales",
+    "profesores": [
+      "Alarcon Luis"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 72,
+    "vacantes_disp": 43,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AUD_203"
+      },
+      {
+        "dia": "V",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AUD_203"
+      }
+    ]
+  }
+]

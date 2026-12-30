@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31252",
+    "sigla": "TER001",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Religiones: ¿Qué Son y Cómo Se Estudian?",
+    "profesores": [
+      "Gonzalez Miguel"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "NT202"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "NT202"
+      }
+    ]
+  }
+]

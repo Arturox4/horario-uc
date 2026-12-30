@@ -1,0 +1,200 @@
+[
+  {
+    "nrc": "28787",
+    "sigla": "EDU222B",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Volante Paulo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 66,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "ED113"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "ED113"
+      }
+    ]
+  },
+  {
+    "nrc": "29986",
+    "sigla": "EDU222B",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Gallardo Gonzalo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "T2222"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "T2222"
+      }
+    ]
+  },
+  {
+    "nrc": "29988",
+    "sigla": "EDU222B",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Penela Fernanda"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "C404"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C404"
+      }
+    ]
+  },
+  {
+    "nrc": "30466",
+    "sigla": "EDU222B",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Koppmann Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "T3224"
+      },
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "T3224"
+      }
+    ]
+  },
+  {
+    "nrc": "31657",
+    "sigla": "EDU222B",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Grudechut Ivan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 62,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "C406"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C406"
+      }
+    ]
+  },
+  {
+    "nrc": "31658",
+    "sigla": "EDU222B",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Cerrando Brechas Educativas",
+    "profesores": [
+      "Koppmann Francisca"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 46,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "S72-S73"
+      },
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "S72-S73"
+      }
+    ]
+  }
+]

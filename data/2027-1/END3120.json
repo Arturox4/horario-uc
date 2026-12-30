@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "31697",
+    "sigla": "END3120",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Enfermería para Cuidados Especialistas en Personas Con Problemas Cardiacos I",
+    "profesores": [
+      "González Marcela",
+      "Olivos Alvaro"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

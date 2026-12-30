@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "14075",
+    "sigla": "FIZ2000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tecnicas Experimentales Avanzadas",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 41,
+    "vacantes_disp": 41,
+    "bloques": []
+  }
+]

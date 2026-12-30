@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26517",
+    "sigla": "MUC810B",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal:Preparación para Concurso de Orquesta 1 Cuerdas Bajas (Violoncello, Contrabajo)",
+    "profesores": [
+      "Arenas Carlos"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

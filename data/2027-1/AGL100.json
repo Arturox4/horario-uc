@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "10396",
+    "sigla": "AGL100",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Practica de Verano 1",
+    "profesores": [
+      "Reveco Samantha"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 50,
+    "vacantes_disp": 50,
+    "bloques": []
+  }
+]

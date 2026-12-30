@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "20090",
+    "sigla": "TEO3022",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Coloquio Doctoral V",
+    "profesores": [
+      "Soler Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

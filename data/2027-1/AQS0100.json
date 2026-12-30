@@ -1,0 +1,43 @@
+[
+  {
+    "nrc": "11399",
+    "sigla": "AQS0100",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica de Servicio",
+    "profesores": [
+      "Irarrazaval Isidora",
+      "Bresciani Luis"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 0,
+    "vacantes_total": 108,
+    "vacantes_disp": 108,
+    "bloques": []
+  },
+  {
+    "nrc": "34083",
+    "sigla": "AQS0100",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica de Servicio",
+    "profesores": [
+      "Rochette Nicole"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 0,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

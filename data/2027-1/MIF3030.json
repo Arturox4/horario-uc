@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "29074",
+    "sigla": "MIF3030",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Decisiones de Inversión",
+    "profesores": [
+      "Reyes Tomas",
+      "Tapia Claudio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 800,
+    "vacantes_disp": 800,
+    "bloques": []
+  }
+]

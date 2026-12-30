@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33029",
+    "sigla": "EAM2050",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Modelos de Negocio Circulares",
+    "profesores": [
+      "Pabon Claudia"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 38,
+    "vacantes_disp": 38,
+    "bloques": []
+  }
+]

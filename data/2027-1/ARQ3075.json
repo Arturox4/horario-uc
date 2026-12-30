@@ -1,0 +1,103 @@
+[
+  {
+    "nrc": "30990",
+    "sigla": "ARQ3075",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Workshop Internacional de Arquitectura",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  },
+  {
+    "nrc": "31737",
+    "sigla": "ARQ3075",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Workshop Internacional de Arquitectura",
+    "profesores": [
+      "Cortes Maria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "31836",
+    "sigla": "ARQ3075",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Workshop Internacional de Arquitectura",
+    "profesores": [
+      "Mondragon Hugo"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  },
+  {
+    "nrc": "35302",
+    "sigla": "ARQ3075",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Workshop Internacional de Arquitectura",
+    "profesores": [
+      "Jolly Victoria"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  },
+  {
+    "nrc": "35481",
+    "sigla": "ARQ3075",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Workshop Internacional de Arquitectura",
+    "profesores": [
+      "Ladrón de Guevara Felipe",
+      "Aravena Alejandro"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": []
+  }
+]

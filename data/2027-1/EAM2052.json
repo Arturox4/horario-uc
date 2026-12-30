@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33028",
+    "sigla": "EAM2052",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Inteligencia Artificial",
+    "profesores": [
+      "Cofre Patricio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 63,
+    "vacantes_disp": 63,
+    "bloques": []
+  }
+]

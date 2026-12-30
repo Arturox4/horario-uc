@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "19535",
+    "sigla": "LET4485",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Examen de Candidatura Escrito",
+    "profesores": [
+      "Miranda Paula"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

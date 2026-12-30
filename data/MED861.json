@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "34297",
+    "sigla": "MED861",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Pandemias: Más que Microbios",
+    "profesores": [
+      "Lopez Marcelo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 26,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "M403"
+      }
+    ]
+  }
+]

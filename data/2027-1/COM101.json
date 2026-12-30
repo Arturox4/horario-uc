@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "15322",
+    "sigla": "COM101",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Test de Actualidad I a",
+    "profesores": [
+      "Hornig Francisca"
+    ],
+    "campus": "Casa Central",
+    "creditos": 0,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": []
+  }
+]

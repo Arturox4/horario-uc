@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34259",
+    "sigla": "MUC901L",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Corno 1",
+    "profesores": [
+      "Ibañez Jaime"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

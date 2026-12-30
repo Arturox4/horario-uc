@@ -1,0 +1,86 @@
+[
+  {
+    "nrc": "22557",
+    "sigla": "ECM409M",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Investigación Aplicada a la Enseñanza/Aprendizaje de la Matemática",
+    "profesores": [
+      "Santelices Maria",
+      "Por Fijar"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "27162",
+    "sigla": "ECM409M",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Investigación Aplicada a la Enseñanza/Aprendizaje de la Matemática",
+    "profesores": [
+      "Seyffert Alejandra",
+      "Santibanez Patricio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "30935",
+    "sigla": "ECM409M",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Investigación Aplicada a la Enseñanza/Aprendizaje de la Matemática",
+    "profesores": [
+      "Seyffert Alejandra",
+      "Garcia Natalia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  },
+  {
+    "nrc": "30936",
+    "sigla": "ECM409M",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Investigación Aplicada a la Enseñanza/Aprendizaje de la Matemática",
+    "profesores": [
+      "Calderon Felipe",
+      "Moreno María"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

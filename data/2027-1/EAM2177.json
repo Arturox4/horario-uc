@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35294",
+    "sigla": "EAM2177",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Movilidad del Futuro: Estrategias de Electromovilidad",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

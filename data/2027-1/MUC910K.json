@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32507",
+    "sigla": "MUC910K",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trombón 10",
+    "profesores": [
+      "Montalvan Hector"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34922",
+    "sigla": "EAE3100",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis",
+    "profesores": [
+      "Machado Caio"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 40,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

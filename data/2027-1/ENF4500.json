@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31956",
+    "sigla": "ENF4500",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Enfermería de Práctica Avanzada en Cuidados de Personas Con Cuidados Paliativos I",
+    "profesores": [
+      "Gallastegui Aintzane"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

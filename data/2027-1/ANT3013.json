@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30491",
+    "sigla": "ANT3013",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Escritura Doctoral II",
+    "profesores": [
+      "Murray Marjorie"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 6,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 2,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "TES",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

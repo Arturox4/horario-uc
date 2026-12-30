@@ -1,0 +1,142 @@
+[
+  {
+    "nrc": "19382",
+    "sigla": "LET4493",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Oteiza Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "21058",
+    "sigla": "LET4493",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Núñez Fredy"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "23408",
+    "sigla": "LET4493",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Hao Jing"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "34322",
+    "sigla": "LET4493",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Tebe Carles"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "34324",
+    "sigla": "LET4493",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Quiroz Beatriz"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "34326",
+    "sigla": "LET4493",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Muñoz Diana"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "34327",
+    "sigla": "LET4493",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis Doctoral III",
+    "profesores": [
+      "Gonzalez Carlos"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

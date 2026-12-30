@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "31702",
+    "sigla": "ENN3120",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Especialidad de Enfermería en Cuidados Críticos del Niño y Adolescente I",
+    "profesores": [
+      "Navarro Edith",
+      "Gutiérrez Marina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

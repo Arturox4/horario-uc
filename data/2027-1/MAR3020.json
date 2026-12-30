@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "20661",
+    "sigla": "MAR3020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Anestesia Regional Iia",
+    "profesores": [
+      "De la Cuadra Juan"
+    ],
+    "campus": "Casa Central",
+    "creditos": 35,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

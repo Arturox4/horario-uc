@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "11499",
+    "sigla": "ING1001",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica I",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 1000,
+    "vacantes_disp": 1000,
+    "bloques": []
+  }
+]

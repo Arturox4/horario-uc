@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "26373",
+    "sigla": "MED836",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Fin de Vida y Muerte: Distintas Miradas a Un Mismo Fenómeno",
+    "profesores": [
+      "Rodriguez Alfredo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 40,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "J3"
+      }
+    ]
+  }
+]

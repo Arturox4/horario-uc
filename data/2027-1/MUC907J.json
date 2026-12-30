@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34249",
+    "sigla": "MUC907J",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trompeta 7",
+    "profesores": [
+      "Quintanilla Hermes"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

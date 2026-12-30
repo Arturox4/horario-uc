@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "29304",
+    "sigla": "ICP0154",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Para Entender Latinoamérica Hoy: Visiones Desde la Ciencia Política, la Historia y la Geografía",
+    "profesores": [
+      "Casullo María",
+      "Hermosilla Matías",
+      "Velasquez Flavia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 97,
+    "vacantes_disp": 97,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

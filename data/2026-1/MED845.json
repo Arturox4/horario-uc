@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "28700",
+    "sigla": "MED845",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Alimentación, Bienestar y Salud",
+    "profesores": [
+      "Serrano Valentina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 56,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

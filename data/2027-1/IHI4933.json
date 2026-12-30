@@ -1,0 +1,142 @@
+[
+  {
+    "nrc": "10376",
+    "sigla": "IHI4933",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Tesis III",
+    "profesores": [
+      "Sanfuentes Olaya"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "22832",
+    "sigla": "IHI4933",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Tesis III",
+    "profesores": [
+      "Silva Barbara"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "22833",
+    "sigla": "IHI4933",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Tesis III",
+    "profesores": [
+      "Purcell Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "22834",
+    "sigla": "IHI4933",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Tesis III",
+    "profesores": [
+      "Balmaceda Catalina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "22835",
+    "sigla": "IHI4933",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Tesis III",
+    "profesores": [
+      "Dummer Sylvia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  },
+  {
+    "nrc": "35234",
+    "sigla": "IHI4933",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Tesis III",
+    "profesores": [
+      "De la Maza Francisca"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  },
+  {
+    "nrc": "35237",
+    "sigla": "IHI4933",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Seminario de Tesis III",
+    "profesores": [
+      "Repenning Diego"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 20,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

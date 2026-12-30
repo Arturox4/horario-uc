@@ -1,0 +1,39 @@
+[
+  {
+    "nrc": "29933",
+    "sigla": "KIN311",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Kinesiología Basada en la Evidencia",
+    "profesores": [
+      "Jalil Yorschua",
+      "Astudillo Carolina",
+      "Damiani Luis",
+      "Moenne Cristobal",
+      "Muñoz Bárbara"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

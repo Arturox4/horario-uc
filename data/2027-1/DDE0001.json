@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "34191",
+    "sigla": "DDE0001",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Ética e Integridad en la Investigación",
+    "profesores": [
+      "Widow Felipe"
+    ],
+    "campus": "Casa Central",
+    "creditos": 20,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

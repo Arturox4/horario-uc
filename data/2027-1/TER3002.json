@@ -1,0 +1,37 @@
+[
+  {
+    "nrc": "34147",
+    "sigla": "TER3002",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Religión en América Latina",
+    "profesores": [
+      "Aguirre Federico",
+      "Cardoso Edilmar",
+      "Neckelmann Maureen"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

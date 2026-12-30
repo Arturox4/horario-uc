@@ -1,0 +1,44 @@
+[
+  {
+    "nrc": "16163",
+    "sigla": "ARQ3070",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Especialidad en Arquitectura Marq",
+    "profesores": [
+      "Mardones Patricio",
+      "Maturana Nicolás",
+      "Puga Maria",
+      "Velasco Paula"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 15,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

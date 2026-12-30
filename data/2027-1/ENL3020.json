@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "34170",
+    "sigla": "ENL3020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Fundamentos de Enfermería para Cuidados Críticos en el Recién Nacido de Alto Riesgo",
+    "profesores": [
+      "Soto Paula",
+      "Martinez Claudia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

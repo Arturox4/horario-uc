@@ -1,0 +1,2392 @@
+{
+  "MAT1620": {
+    "resenas": 6,
+    "positivas_pct": 63,
+    "dificultad": "Alta",
+    "horas": 10.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/MAT1620",
+    "fecha": "2026-11-18"
+  },
+  "BIO110C": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 6.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/BIO110C",
+    "fecha": "2026-11-18"
+  },
+  "BIO141C": {
+    "resenas": 5,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 8.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 5,
+    "url": "https://buscaramos.osuc.dev/BIO141C",
+    "fecha": "2026-11-18"
+  },
+  "BIO143M": {
+    "resenas": 6,
+    "positivas_pct": 67,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/BIO143M",
+    "fecha": "2026-11-18"
+  },
+  "FIS1514": {
+    "resenas": 7,
+    "positivas_pct": 88,
+    "dificultad": "Media",
+    "horas": 8.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 7,
+    "url": "https://buscaramos.osuc.dev/FIS1514",
+    "fecha": "2026-11-18"
+  },
+  "IIC1103": {
+    "resenas": 36,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 6.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 36,
+    "url": "https://buscaramos.osuc.dev/IIC1103",
+    "fecha": "2026-11-18"
+  },
+  "TTF010": {
+    "resenas": 5,
+    "positivas_pct": 20,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 5,
+    "url": "https://buscaramos.osuc.dev/TTF010",
+    "fecha": "2026-11-18"
+  },
+  "TTF012": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 2.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF012",
+    "fecha": "2026-11-18"
+  },
+  "TTF013": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF013",
+    "fecha": "2026-11-18"
+  },
+  "TTF019": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF019",
+    "fecha": "2026-11-18"
+  },
+  "TTF026": {
+    "resenas": 4,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/TTF026",
+    "fecha": "2026-11-18"
+  },
+  "TTF036": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF036",
+    "fecha": "2026-11-18"
+  },
+  "TTF047": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF047",
+    "fecha": "2026-11-18"
+  },
+  "TTF068": {
+    "resenas": 7,
+    "positivas_pct": 89,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 7,
+    "url": "https://buscaramos.osuc.dev/TTF068",
+    "fecha": "2026-11-18"
+  },
+  "TTF073": {
+    "resenas": 6,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/TTF073",
+    "fecha": "2026-11-18"
+  },
+  "TTF079": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF079",
+    "fecha": "2026-11-18"
+  },
+  "TTF081": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF081",
+    "fecha": "2026-11-18"
+  },
+  "TTF083": {
+    "resenas": 8,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 8,
+    "url": "https://buscaramos.osuc.dev/TTF083",
+    "fecha": "2026-11-18"
+  },
+  "TTF087": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF087",
+    "fecha": "2026-11-18"
+  },
+  "TTF091": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/TTF091",
+    "fecha": "2026-11-18"
+  },
+  "TTF100": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF100",
+    "fecha": "2026-11-18"
+  },
+  "TTF109": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF109",
+    "fecha": "2026-11-18"
+  },
+  "TTF111": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF111",
+    "fecha": "2026-11-18"
+  },
+  "TTF115": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF115",
+    "fecha": "2026-11-18"
+  },
+  "TTF116": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF116",
+    "fecha": "2026-11-18"
+  },
+  "TTF118": {
+    "resenas": 11,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 11,
+    "url": "https://buscaramos.osuc.dev/TTF118",
+    "fecha": "2026-11-18"
+  },
+  "TTF202": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF202",
+    "fecha": "2026-11-18"
+  },
+  "TTF205": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/TTF205",
+    "fecha": "2026-11-18"
+  },
+  "TTF206": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF206",
+    "fecha": "2026-11-18"
+  },
+  "TTF207": {
+    "resenas": 6,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/TTF207",
+    "fecha": "2026-11-18"
+  },
+  "TTF208": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF208",
+    "fecha": "2026-11-18"
+  },
+  "TTF210": {
+    "resenas": 6,
+    "positivas_pct": 89,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/TTF210",
+    "fecha": "2026-11-18"
+  },
+  "TTF211": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/TTF211",
+    "fecha": "2026-11-18"
+  },
+  "TTF213": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF213",
+    "fecha": "2026-11-18"
+  },
+  "TTF215": {
+    "resenas": 3,
+    "positivas_pct": 75,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/TTF215",
+    "fecha": "2026-11-18"
+  },
+  "TTF216": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF216",
+    "fecha": "2026-11-18"
+  },
+  "TTF217": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Alta",
+    "horas": 8.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF217",
+    "fecha": "2026-11-18"
+  },
+  "TTF218": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF218",
+    "fecha": "2026-11-18"
+  },
+  "TTF219": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF219",
+    "fecha": "2026-11-18"
+  },
+  "TTF220": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 8.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF220",
+    "fecha": "2026-11-18"
+  },
+  "TTF222": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/TTF222",
+    "fecha": "2026-11-18"
+  },
+  "TTF225": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TTF225",
+    "fecha": "2026-11-18"
+  },
+  "TTF226": {
+    "resenas": 6,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/TTF226",
+    "fecha": "2026-11-18"
+  },
+  "TTF232": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TTF232",
+    "fecha": "2026-11-18"
+  },
+  "TTF233": {
+    "resenas": 5,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 5,
+    "url": "https://buscaramos.osuc.dev/TTF233",
+    "fecha": "2026-11-18"
+  },
+  "MAT1630": {
+    "resenas": 5,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 7.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 5,
+    "url": "https://buscaramos.osuc.dev/MAT1630",
+    "fecha": "2026-11-18"
+  },
+  "FIS1523": {
+    "resenas": 4,
+    "positivas_pct": 80,
+    "dificultad": "Media",
+    "horas": 8.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/FIS1523",
+    "fecha": "2026-12-29"
+  },
+  "IIQ1003": {
+    "resenas": 7,
+    "positivas_pct": 90,
+    "dificultad": "Media",
+    "horas": 9.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 7,
+    "url": "https://buscaramos.osuc.dev/IIQ1003",
+    "fecha": "2026-12-29"
+  },
+  "FIS0152": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/FIS0152",
+    "fecha": "2026-11-18"
+  },
+  "MAT1640": {
+    "resenas": 5,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 6.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 5,
+    "url": "https://buscaramos.osuc.dev/MAT1640",
+    "fecha": "2026-11-18"
+  },
+  "IEE1100": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 10.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/IEE1100",
+    "fecha": "2026-11-18"
+  },
+  "IEE2103": {
+    "resenas": 5,
+    "positivas_pct": 100,
+    "dificultad": "Alta",
+    "horas": 14.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 5,
+    "url": "https://buscaramos.osuc.dev/IEE2103",
+    "fecha": "2026-11-18"
+  },
+  "IEE2123": {
+    "resenas": 6,
+    "positivas_pct": 100,
+    "dificultad": "Alta",
+    "horas": 9.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/IEE2123",
+    "fecha": "2026-11-18"
+  },
+  "UC_0001": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/UC_0001",
+    "fecha": "2026-11-18"
+  },
+  "AGL253": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/AGL253",
+    "fecha": "2026-11-18"
+  },
+  "ANT2328": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ANT2328",
+    "fecha": "2026-11-18"
+  },
+  "ARQ2007": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ARQ2007",
+    "fecha": "2026-11-18"
+  },
+  "ARQ2010": {
+    "resenas": 3,
+    "positivas_pct": 50,
+    "dificultad": "Alta",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/ARQ2010",
+    "fecha": "2026-11-18"
+  },
+  "AST104": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/AST104",
+    "fecha": "2026-11-18"
+  },
+  "DER102E": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/DER102E",
+    "fecha": "2026-11-18"
+  },
+  "SUS1000": {
+    "resenas": 7,
+    "positivas_pct": 67,
+    "dificultad": "Media",
+    "horas": 10.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 7,
+    "url": "https://buscaramos.osuc.dev/SUS1000",
+    "fecha": "2026-11-18"
+  },
+  "SUS1500": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS1500",
+    "fecha": "2026-11-18"
+  },
+  "SUS2091": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2091",
+    "fecha": "2026-11-18"
+  },
+  "SUS2151": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2151",
+    "fecha": "2026-11-18"
+  },
+  "SUS2161": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2161",
+    "fecha": "2026-11-18"
+  },
+  "SUS2171": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2171",
+    "fecha": "2026-11-18"
+  },
+  "SUS2191": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2191",
+    "fecha": "2026-11-18"
+  },
+  "DNO081": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/DNO081",
+    "fecha": "2026-11-18"
+  },
+  "DNO082": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/DNO082",
+    "fecha": "2026-11-18"
+  },
+  "EDU124C": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/EDU124C",
+    "fecha": "2026-11-18"
+  },
+  "GOB2020": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/GOB2020",
+    "fecha": "2026-11-18"
+  },
+  "GOB2027": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/GOB2027",
+    "fecha": "2026-11-18"
+  },
+  "MED842": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MED842",
+    "fecha": "2026-11-18"
+  },
+  "IEU2048": {
+    "resenas": 2,
+    "positivas_pct": 50,
+    "dificultad": "Media",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/IEU2048",
+    "fecha": "2026-11-18"
+  },
+  "IEU2050": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IEU2050",
+    "fecha": "2026-11-18"
+  },
+  "IEU2052": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IEU2052",
+    "fecha": "2026-11-18"
+  },
+  "IEU2067": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/IEU2067",
+    "fecha": "2026-11-18"
+  },
+  "IIC103G": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IIC103G",
+    "fecha": "2026-11-18"
+  },
+  "IIC104G": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IIC104G",
+    "fecha": "2026-11-18"
+  },
+  "VIL636": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/VIL636",
+    "fecha": "2026-11-18"
+  },
+  "DER110E": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/DER110E",
+    "fecha": "2026-11-18"
+  },
+  "DER113E": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/DER113E",
+    "fecha": "2026-11-18"
+  },
+  "SUS2032": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/SUS2032",
+    "fecha": "2026-11-18"
+  },
+  "SUS2121": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2121",
+    "fecha": "2026-11-18"
+  },
+  "EDU023R": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/EDU023R",
+    "fecha": "2026-11-18"
+  },
+  "EDU324A": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/EDU324A",
+    "fecha": "2026-11-18"
+  },
+  "GOB2021": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/GOB2021",
+    "fecha": "2026-11-18"
+  },
+  "IEU2051": {
+    "resenas": 4,
+    "positivas_pct": 40,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/IEU2051",
+    "fecha": "2026-11-18"
+  },
+  "ESO015": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ESO015",
+    "fecha": "2026-11-18"
+  },
+  "EST210A": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 6.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/EST210A",
+    "fecha": "2026-11-18"
+  },
+  "FIL2002": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/FIL2002",
+    "fecha": "2026-11-18"
+  },
+  "FIL2003": {
+    "resenas": 2,
+    "positivas_pct": 50,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/FIL2003",
+    "fecha": "2026-11-18"
+  },
+  "FIL2006": {
+    "resenas": 7,
+    "positivas_pct": 14,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 7,
+    "url": "https://buscaramos.osuc.dev/FIL2006",
+    "fecha": "2026-11-18"
+  },
+  "FIL2007": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/FIL2007",
+    "fecha": "2026-11-18"
+  },
+  "IHI0211": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0211",
+    "fecha": "2026-11-18"
+  },
+  "IHI0520": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0520",
+    "fecha": "2026-11-18"
+  },
+  "IHI0524": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0524",
+    "fecha": "2026-11-18"
+  },
+  "IHI0528": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 6.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/IHI0528",
+    "fecha": "2026-11-18"
+  },
+  "IHI0534": {
+    "resenas": 4,
+    "positivas_pct": 60,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/IHI0534",
+    "fecha": "2026-11-18"
+  },
+  "IHI0537": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 6.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/IHI0537",
+    "fecha": "2026-11-18"
+  },
+  "IHI0538": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0538",
+    "fecha": "2026-11-18"
+  },
+  "IHI2323": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/IHI2323",
+    "fecha": "2026-11-18"
+  },
+  "LET002G": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 1.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/LET002G",
+    "fecha": "2026-11-18"
+  },
+  "LET003G": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/LET003G",
+    "fecha": "2026-11-18"
+  },
+  "MUC959": {
+    "resenas": 3,
+    "positivas_pct": 67,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/MUC959",
+    "fecha": "2026-11-18"
+  },
+  "TER001": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/TER001",
+    "fecha": "2026-11-18"
+  },
+  "TER003": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TER003",
+    "fecha": "2026-11-18"
+  },
+  "VIL633": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/VIL633",
+    "fecha": "2026-11-18"
+  },
+  "VIL634": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/VIL634",
+    "fecha": "2026-11-18"
+  },
+  "CDP001": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/CDP001",
+    "fecha": "2026-11-18"
+  },
+  "CAR3000": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/CAR3000",
+    "fecha": "2026-11-18"
+  },
+  "EAG110A": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/EAG110A",
+    "fecha": "2026-11-18"
+  },
+  "FON104": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/FON104",
+    "fecha": "2026-11-18"
+  },
+  "FON105": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/FON105",
+    "fecha": "2026-11-18"
+  },
+  "NUT1002": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/NUT1002",
+    "fecha": "2026-11-18"
+  },
+  "ENF1100": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/ENF1100",
+    "fecha": "2026-11-18"
+  },
+  "MED836": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/MED836",
+    "fecha": "2026-11-18"
+  },
+  "MED861": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MED861",
+    "fecha": "2026-11-18"
+  },
+  "ODO702": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ODO702",
+    "fecha": "2026-11-18"
+  },
+  "IIC100G": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/IIC100G",
+    "fecha": "2026-11-18"
+  },
+  "ICP0154": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Alta",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ICP0154",
+    "fecha": "2026-11-18"
+  },
+  "ICP0158": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ICP0158",
+    "fecha": "2026-11-18"
+  },
+  "ICP0351": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 8.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ICP0351",
+    "fecha": "2026-11-18"
+  },
+  "COM903": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/COM903",
+    "fecha": "2026-11-18"
+  },
+  "DER103E": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/DER103E",
+    "fecha": "2026-11-18"
+  },
+  "DNO048": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 6.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/DNO048",
+    "fecha": "2026-11-18"
+  },
+  "GOB2022": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/GOB2022",
+    "fecha": "2026-11-18"
+  },
+  "MED863": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MED863",
+    "fecha": "2026-11-18"
+  },
+  "IEU2002": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/IEU2002",
+    "fecha": "2026-11-18"
+  },
+  "ARO105T": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Media",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ARO105T",
+    "fecha": "2026-11-18"
+  },
+  "ARO125T": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ARO125T",
+    "fecha": "2026-11-18"
+  },
+  "ESO013": {
+    "resenas": 4,
+    "positivas_pct": 40,
+    "dificultad": "Alta",
+    "horas": 5.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/ESO013",
+    "fecha": "2026-11-18"
+  },
+  "ACT1315": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ACT1315",
+    "fecha": "2026-11-18"
+  },
+  "RCE1000": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/RCE1000",
+    "fecha": "2026-11-18"
+  },
+  "SUS2181": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2181",
+    "fecha": "2026-11-18"
+  },
+  "GOB2025": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/GOB2025",
+    "fecha": "2026-11-18"
+  },
+  "GEO624": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/GEO624",
+    "fecha": "2026-11-18"
+  },
+  "VET161G": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/VET161G",
+    "fecha": "2026-11-18"
+  },
+  "DER104E": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/DER104E",
+    "fecha": "2026-11-18"
+  },
+  "MED862": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/MED862",
+    "fecha": "2026-11-18"
+  },
+  "ESO008": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ESO008",
+    "fecha": "2026-11-18"
+  },
+  "FIL2005": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/FIL2005",
+    "fecha": "2026-11-18"
+  },
+  "IHI0516": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0516",
+    "fecha": "2026-11-18"
+  },
+  "IHI0519": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/IHI0519",
+    "fecha": "2026-11-18"
+  },
+  "IHI0523": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0523",
+    "fecha": "2026-11-18"
+  },
+  "IHI0539": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0539",
+    "fecha": "2026-11-18"
+  },
+  "LET004G": {
+    "resenas": 2,
+    "positivas_pct": 50,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/LET004G",
+    "fecha": "2026-11-18"
+  },
+  "LET202G": {
+    "resenas": 4,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 6.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/LET202G",
+    "fecha": "2026-11-18"
+  },
+  "TER009": {
+    "resenas": 2,
+    "positivas_pct": 50,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/TER009",
+    "fecha": "2026-11-18"
+  },
+  "CAR0005": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/CAR0005",
+    "fecha": "2026-11-18"
+  },
+  "FON103": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/FON103",
+    "fecha": "2026-11-18"
+  },
+  "KIN105": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/KIN105",
+    "fecha": "2026-11-18"
+  },
+  "ENF1126": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ENF1126",
+    "fecha": "2026-11-18"
+  },
+  "ENO2022": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ENO2022",
+    "fecha": "2026-11-18"
+  },
+  "MED837": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/MED837",
+    "fecha": "2026-11-18"
+  },
+  "MED843": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MED843",
+    "fecha": "2026-11-18"
+  },
+  "MED845": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MED845",
+    "fecha": "2026-11-18"
+  },
+  "MED853": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MED853",
+    "fecha": "2026-11-18"
+  },
+  "PSG002": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/PSG002",
+    "fecha": "2026-11-18"
+  },
+  "VIL632": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/VIL632",
+    "fecha": "2026-11-18"
+  },
+  "ICP0720": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ICP0720",
+    "fecha": "2026-11-18"
+  },
+  "COM902": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/COM902",
+    "fecha": "2026-11-18"
+  },
+  "COM911": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/COM911",
+    "fecha": "2026-11-18"
+  },
+  "DER107E": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/DER107E",
+    "fecha": "2026-11-18"
+  },
+  "DER109E": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/DER109E",
+    "fecha": "2026-11-18"
+  },
+  "EAG165E": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/EAG165E",
+    "fecha": "2026-11-18"
+  },
+  "ICS1113": {
+    "resenas": 11,
+    "positivas_pct": 94,
+    "dificultad": "Alta",
+    "horas": 12.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 11,
+    "url": "https://buscaramos.osuc.dev/ICS1113",
+    "fecha": "2026-12-29"
+  },
+  "ICS1513": {
+    "resenas": 4,
+    "positivas_pct": 75,
+    "dificultad": "Media",
+    "horas": 8.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/ICS1513",
+    "fecha": "2026-12-29"
+  },
+  "IRB1010": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 6.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/IRB1010",
+    "fecha": "2026-12-29"
+  },
+  "IDI1015": {
+    "resenas": 4,
+    "positivas_pct": 86,
+    "dificultad": "Media",
+    "horas": 12.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/IDI1015",
+    "fecha": "2026-12-29"
+  },
+  "EAE105A": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 10.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/EAE105A",
+    "fecha": "2026-12-29"
+  },
+  "IEU2047": {
+    "resenas": 3,
+    "positivas_pct": 75,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/IEU2047",
+    "fecha": "2026-12-29"
+  },
+  "IEU2080": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/IEU2080",
+    "fecha": "2026-12-29"
+  },
+  "VET1601": {
+    "resenas": 4,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/VET1601",
+    "fecha": "2026-12-29"
+  },
+  "DER105E": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/DER105E",
+    "fecha": "2026-12-29"
+  },
+  "DER106E": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/DER106E",
+    "fecha": "2026-12-29"
+  },
+  "DER115E": {
+    "resenas": 3,
+    "positivas_pct": 67,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/DER115E",
+    "fecha": "2026-12-29"
+  },
+  "ESO014": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 4.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ESO014",
+    "fecha": "2026-12-29"
+  },
+  "ESO016": {
+    "resenas": 2,
+    "positivas_pct": 50,
+    "dificultad": "Media",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/ESO016",
+    "fecha": "2026-12-29"
+  },
+  "IHI0518": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/IHI0518",
+    "fecha": "2026-12-29"
+  },
+  "TER006": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TER006",
+    "fecha": "2026-12-29"
+  },
+  "KIN106": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/KIN106",
+    "fecha": "2026-12-29"
+  },
+  "NUT1003": {
+    "resenas": 2,
+    "positivas_pct": 67,
+    "dificultad": "Media",
+    "horas": 4.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/NUT1003",
+    "fecha": "2026-12-29"
+  },
+  "ICP0156": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Media",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ICP0156",
+    "fecha": "2026-12-29"
+  },
+  "ICP0352": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ICP0352",
+    "fecha": "2026-12-29"
+  },
+  "ICP0354": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ICP0354",
+    "fecha": "2026-12-29"
+  },
+  "COM910": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/COM910",
+    "fecha": "2026-12-29"
+  },
+  "SUS2021": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2021",
+    "fecha": "2026-12-29"
+  },
+  "SUS2041": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2041",
+    "fecha": "2026-12-29"
+  },
+  "SUS2101": {
+    "resenas": 4,
+    "positivas_pct": 80,
+    "dificultad": "Media",
+    "horas": 7.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/SUS2101",
+    "fecha": "2026-12-29"
+  },
+  "DNO053": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/DNO053",
+    "fecha": "2026-12-29"
+  },
+  "EAG160E": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/EAG160E",
+    "fecha": "2026-12-29"
+  },
+  "EAG170A": {
+    "resenas": 4,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/EAG170A",
+    "fecha": "2026-12-29"
+  },
+  "EAG190A": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/EAG190A",
+    "fecha": "2026-12-29"
+  },
+  "EDU222B": {
+    "resenas": 9,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 9,
+    "url": "https://buscaramos.osuc.dev/EDU222B",
+    "fecha": "2026-12-29"
+  },
+  "ENO2028": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ENO2028",
+    "fecha": "2026-12-29"
+  },
+  "GOB1500": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/GOB1500",
+    "fecha": "2026-12-29"
+  },
+  "GOB2016": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/GOB2016",
+    "fecha": "2026-12-29"
+  },
+  "GOB2019": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/GOB2019",
+    "fecha": "2026-12-29"
+  },
+  "GOB2024": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/GOB2024",
+    "fecha": "2026-12-29"
+  },
+  "MED838": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MED838",
+    "fecha": "2026-12-29"
+  },
+  "ODO703": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ODO703",
+    "fecha": "2026-12-29"
+  },
+  "IEU2043": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/IEU2043",
+    "fecha": "2026-12-29"
+  },
+  "FIL2008": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/FIL2008",
+    "fecha": "2026-12-29"
+  },
+  "ETI1004": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Alta",
+    "horas": 4.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ETI1004",
+    "fecha": "2026-12-29"
+  },
+  "PSG001": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/PSG001",
+    "fecha": "2026-12-29"
+  },
+  "EUC8002": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/EUC8002",
+    "fecha": "2026-12-29"
+  },
+  "SOL317": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SOL317",
+    "fecha": "2026-12-29"
+  },
+  "TER004": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TER004",
+    "fecha": "2026-12-29"
+  },
+  "TSL589": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/TSL589",
+    "fecha": "2026-12-29"
+  },
+  "TSL590": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TSL590",
+    "fecha": "2026-12-29"
+  },
+  "TSL596": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/TSL596",
+    "fecha": "2026-12-29"
+  },
+  "VIL631": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/VIL631",
+    "fecha": "2026-12-29"
+  },
+  "ARQ2006": {
+    "resenas": 4,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/ARQ2006",
+    "fecha": "2026-12-29"
+  },
+  "ARO107I": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/ARO107I",
+    "fecha": "2026-12-29"
+  },
+  "ARO113M": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/ARO113M",
+    "fecha": "2026-12-29"
+  },
+  "ARO115M": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/ARO115M",
+    "fecha": "2026-12-29"
+  },
+  "ARO123T": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ARO123T",
+    "fecha": "2026-12-29"
+  },
+  "SUS2011": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/SUS2011",
+    "fecha": "2026-12-29"
+  },
+  "MUC1000": {
+    "resenas": 4,
+    "positivas_pct": 86,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/MUC1000",
+    "fecha": "2026-12-29"
+  },
+  "MUC701": {
+    "resenas": 26,
+    "positivas_pct": 91,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 26,
+    "url": "https://buscaramos.osuc.dev/MUC701",
+    "fecha": "2026-12-29"
+  },
+  "MUC859": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/MUC859",
+    "fecha": "2026-12-29"
+  },
+  "MUC872": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 5.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/MUC872",
+    "fecha": "2026-12-29"
+  },
+  "MUC957": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Opcional",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/MUC957",
+    "fecha": "2026-12-29"
+  },
+  "MUC958": {
+    "resenas": 4,
+    "positivas_pct": 67,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 4,
+    "url": "https://buscaramos.osuc.dev/MUC958",
+    "fecha": "2026-12-29"
+  },
+  "MUC960": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/MUC960",
+    "fecha": "2026-12-29"
+  },
+  "MUC961": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/MUC961",
+    "fecha": "2026-12-29"
+  },
+  "ACT1307": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/ACT1307",
+    "fecha": "2026-12-29"
+  },
+  "ACT1308": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 8.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ACT1308",
+    "fecha": "2026-12-29"
+  },
+  "ACT1309": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ACT1309",
+    "fecha": "2026-12-29"
+  },
+  "ACT1311": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Media",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ACT1311",
+    "fecha": "2026-12-29"
+  },
+  "ACT1312": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/ACT1312",
+    "fecha": "2026-12-29"
+  },
+  "ACT1313": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/ACT1313",
+    "fecha": "2026-12-29"
+  },
+  "ACT1314": {
+    "resenas": 6,
+    "positivas_pct": 63,
+    "dificultad": "Baja",
+    "horas": 3.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 6,
+    "url": "https://buscaramos.osuc.dev/ACT1314",
+    "fecha": "2026-12-29"
+  },
+  "ACT1318": {
+    "resenas": 3,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 3,
+    "url": "https://buscaramos.osuc.dev/ACT1318",
+    "fecha": "2026-12-29"
+  },
+  "ACT1319": {
+    "resenas": 2,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 2,
+    "url": "https://buscaramos.osuc.dev/ACT1319",
+    "fecha": "2026-12-29"
+  },
+  "ACT1321": {
+    "resenas": 1,
+    "positivas_pct": 100,
+    "dificultad": "Baja",
+    "horas": 4.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/ACT1321",
+    "fecha": "2026-12-29"
+  },
+  "TER005": {
+    "resenas": 1,
+    "positivas_pct": 0,
+    "dificultad": "Media",
+    "horas": 2.0,
+    "asistencia": "Obligatoria",
+    "votos_asistencia": 1,
+    "url": "https://buscaramos.osuc.dev/TER005",
+    "fecha": "2026-12-29"
+  },
+  "VIL635": {
+    "resenas": 0,
+    "positivas_pct": null,
+    "dificultad": null,
+    "horas": null,
+    "asistencia": null,
+    "votos_asistencia": 0,
+    "url": "https://buscaramos.osuc.dev/VIL635",
+    "fecha": "2026-12-29"
+  }
+}

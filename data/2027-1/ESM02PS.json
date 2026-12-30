@@ -1,0 +1,149 @@
+[
+  {
+    "nrc": "27430",
+    "sigla": "ESM02PS",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicología",
+    "profesores": [
+      "Contreras Fernando",
+      "Jimenez Gloria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27431",
+    "sigla": "ESM02PS",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicología",
+    "profesores": [
+      "Rodriguez Eugenio",
+      "Jimenez Gloria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27432",
+    "sigla": "ESM02PS",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicología",
+    "profesores": [
+      "Pezoa Jose",
+      "Jimenez Gloria",
+      "Luengo Bernadette"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27433",
+    "sigla": "ESM02PS",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicología",
+    "profesores": [
+      "Rodriguez Laura",
+      "Jimenez Gloria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27434",
+    "sigla": "ESM02PS",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicología",
+    "profesores": [
+      "Pérez-Cotapos María",
+      "Jimenez Gloria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27435",
+    "sigla": "ESM02PS",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicología",
+    "profesores": [
+      "Aguirre Antonia",
+      "Jimenez Gloria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27436",
+    "sigla": "ESM02PS",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Psicología",
+    "profesores": [
+      "Jimenez Gloria"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31698",
+    "sigla": "ENJ3020",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Fundamentos del Cuidado Especialista de Enfermería del Niño y Adolescente Con Problemas Oncológicos",
+    "profesores": [
+      "Vega Paula"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

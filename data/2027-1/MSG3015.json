@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "29534",
+    "sigla": "MSG3015",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Tecnologías de la Información en Salud, Oportunidades y Desafíos para la Salud Pública",
+    "profesores": [
+      "Soto Mauricio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 800,
+    "vacantes_disp": 800,
+    "bloques": []
+  }
+]

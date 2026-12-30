@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32965",
+    "sigla": "EAM1600",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Gestión Financiera para los Negocios",
+    "profesores": [
+      "Filippi Romina"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  },
+  {
+    "nrc": "35098",
+    "sigla": "EAM1600",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Gestión Financiera para los Negocios",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 40,
+    "vacantes_disp": 40,
+    "bloques": []
+  }
+]

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horario UC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="barra">
+  <h1>Horario UC</h1>
+  <nav class="pestanas" role="tablist" aria-label="Vistas">
+    <button role="tab" id="tab-plan" aria-controls="vista-plan" aria-selected="true">Plan</button>
+    <button role="tab" id="tab-ajustes" aria-controls="vista-ajustes" aria-selected="false">Ajustes</button>
+  </nav>
+  <div class="vivo" id="vivo" aria-live="polite"></div>
+  <div class="ventana" id="ventana"></div>
+</header>
+
+<main id="vista-plan" role="tabpanel" aria-labelledby="tab-plan">
+  <div class="herramientas">
+    <label class="selector">
+      <span class="sr">Plan</span>
+      <select id="planes"></select>
+    </label>
+    <span class="seguro" id="seguro"></span>
+    <span class="acciones">
+      <button class="btn fuerte" id="b-copiar">Copiar NRC</button>
+      <button class="btn" id="b-bc">Abrir en buscacursos</button>
+    </span>
+  </div>
+  <section class="ramos" id="ramos" aria-label="Tus ramos"></section>
+  <p class="recorte" id="recorte" hidden></p>
+  <div class="alerta" id="alerta" role="alert" hidden></div>
+  <div class="cuerpo">
+    <section class="hoja" aria-label="Semana del plan">
+      <div class="grilla" id="grilla"></div>
+      <p class="leyenda" id="leyenda"></p>
+      <details class="porque">
+        <summary>Por qué este puntaje</summary>
+        <div id="barras" class="barras"></div>
+      </details>
+    </section>
+    <aside class="riel" id="riel" aria-label="Orden para inscribir"></aside>
+  </div>
+</main>
+
+<main id="vista-ajustes" role="tabpanel" aria-labelledby="tab-ajustes" hidden>
+  <div class="ajustes" id="ajustes"></div>
+</main>
+
+<dialog id="dialogo" class="dialogo" aria-labelledby="dlg-titulo">
+  <div class="dlg-cab"><h2 id="dlg-titulo"></h2><button class="btn" id="dlg-cerrar">Listo</button></div>
+  <p class="dlg-ayuda" id="dlg-ayuda"></p>
+  <input type="search" id="dlg-buscar" autocomplete="off" spellcheck="false">
+  <div class="dlg-lista" id="dlg-lista"></div>
+</dialog>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

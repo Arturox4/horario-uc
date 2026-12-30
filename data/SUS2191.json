@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32624",
+    "sigla": "SUS2191",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repensando la Naturaleza: Nuevas Miradas Desde las Humanidades Ambientales",
+    "profesores": [
+      "Ureta Sebastian"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 36,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "AP601"
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AP601"
+      }
+    ]
+  }
+]

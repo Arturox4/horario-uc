@@ -1,0 +1,149 @@
+[
+  {
+    "nrc": "27401",
+    "sigla": "ESM02IN",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Monsalve Mauricio",
+      "García Guillermo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 37,
+    "vacantes_disp": 37,
+    "bloques": []
+  },
+  {
+    "nrc": "27402",
+    "sigla": "ESM02IN",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "López Rodrigo",
+      "García Guillermo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27403",
+    "sigla": "ESM02IN",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Cota Andreina",
+      "García Guillermo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27404",
+    "sigla": "ESM02IN",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Spencer Hugo",
+      "García Guillermo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27405",
+    "sigla": "ESM02IN",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Monsalve Mauricio",
+      "García Guillermo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "27406",
+    "sigla": "ESM02IN",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "López Rodrigo",
+      "García Guillermo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27407",
+    "sigla": "ESM02IN",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Introducción a la Programación",
+    "profesores": [
+      "Schild Maria",
+      "García Guillermo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 7,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  }
+]

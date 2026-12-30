@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12150",
+    "sigla": "DNO3004",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Proyecto Final de Graduación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 30,
+    "vacantes_total": 8,
+    "vacantes_disp": 8,
+    "bloques": []
+  }
+]

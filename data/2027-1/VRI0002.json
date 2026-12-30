@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35354",
+    "sigla": "VRI0002",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Taller Ética e Integridad en Investigación",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": []
+  }
+]

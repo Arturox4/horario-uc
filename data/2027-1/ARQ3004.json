@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34498",
+    "sigla": "ARQ3004",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Laboratorio de Arquitectura",
+    "profesores": [
+      "De Ferrari Felipe"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

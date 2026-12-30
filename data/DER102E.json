@@ -1,0 +1,138 @@
+[
+  {
+    "nrc": "26650",
+    "sigla": "DER102E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sustentabilidad Corporativa y Relación Con las Comunidades",
+    "profesores": [
+      "Cerda Juan",
+      "Santini Alfonso"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AUD-51"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AUD-51"
+      }
+    ]
+  },
+  {
+    "nrc": "33464",
+    "sigla": "DER102E",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sustentabilidad Corporativa y Relación Con las Comunidades",
+    "profesores": [
+      "Katz Eduardo",
+      "Infante Felipe"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "C508"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "C508"
+      }
+    ]
+  },
+  {
+    "nrc": "35180",
+    "sigla": "DER102E",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sustentabilidad Corporativa y Relación Con las Comunidades",
+    "profesores": [
+      "Alvarez Felipe",
+      "Jaque Margarita"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "SALA-10"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "SALA-10"
+      }
+    ]
+  },
+  {
+    "nrc": "35187",
+    "sigla": "DER102E",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sustentabilidad Corporativa y Relación Con las Comunidades",
+    "profesores": [
+      "Franken Stefan",
+      "Larrain Francisca"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "JGUZMAN"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "JGUZMAN"
+      }
+    ]
+  }
+]

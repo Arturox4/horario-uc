@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34355",
+    "sigla": "MUC905W",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arpa 5",
+    "profesores": [
+      "Chiossi Maria"
+    ],
+    "campus": "Oriente",
+    "creditos": 15,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

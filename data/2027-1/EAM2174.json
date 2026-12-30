@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35478",
+    "sigla": "EAM2174",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Liderando Desde el Deporte",
+    "profesores": [
+      "Por Fijar"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "31288",
+    "sigla": "MBC3003",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Antropología Médica",
+    "profesores": [
+      "Lermanda Victoria",
+      "Olivares Patricia"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 20,
+    "vacantes_disp": 20,
+    "bloques": []
+  }
+]

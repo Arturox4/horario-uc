@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "34455",
+    "sigla": "FON105",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Educación Vocal para la Comunicación Efectiva y Prevención de la Disfonía Ocupacional",
+    "profesores": [
+      "Nunez Alicia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "CS402"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "CS402"
+      }
+    ]
+  }
+]

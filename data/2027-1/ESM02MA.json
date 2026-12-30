@@ -1,0 +1,210 @@
+[
+  {
+    "nrc": "27345",
+    "sigla": "ESM02MA",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Vidal Daniel",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27346",
+    "sigla": "ESM02MA",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Figueroa Johanna",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27347",
+    "sigla": "ESM02MA",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "27348",
+    "sigla": "ESM02MA",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Cortés Benjamín",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27349",
+    "sigla": "ESM02MA",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Carrera Xavier",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27350",
+    "sigla": "ESM02MA",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Vidal Daniel",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27351",
+    "sigla": "ESM02MA",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Figueroa Johanna",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27352",
+    "sigla": "ESM02MA",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27353",
+    "sigla": "ESM02MA",
+    "seccion": "9",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Barrios Francisco",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  },
+  {
+    "nrc": "34104",
+    "sigla": "ESM02MA",
+    "seccion": "10",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra I",
+    "profesores": [
+      "Cortés Benjamín",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 12,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  }
+]

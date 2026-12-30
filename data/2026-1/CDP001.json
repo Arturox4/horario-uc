@@ -1,0 +1,68 @@
+[
+  {
+    "nrc": "31536",
+    "sigla": "CDP001",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Mi Proyecto Profesional: Autoconocimiento y Toma de Decisiones",
+    "profesores": [
+      "Romero Sofía"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 42,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AP301"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "AP301"
+      }
+    ]
+  },
+  {
+    "nrc": "31538",
+    "sigla": "CDP001",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Mi Proyecto Profesional: Autoconocimiento y Toma de Decisiones",
+    "profesores": [
+      "Castillo Karime"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "R206"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "R206"
+      }
+    ]
+  }
+]

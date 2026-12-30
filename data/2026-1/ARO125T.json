@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33393",
+    "sigla": "ARO125T",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Sincrónico",
+    "categoria": null,
+    "nombre": "Introducción al Arte Chileno",
+    "profesores": [
+      "Diaz Victor"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 84,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

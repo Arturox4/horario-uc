@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "13340",
+    "sigla": "BIO258E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Practica Extramural",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 30,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33023",
+    "sigla": "EAM2037",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "(In)Eficiencia del Mercado Financiero",
+    "profesores": [
+      "Larrain Francisco"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 43,
+    "vacantes_disp": 43,
+    "bloques": []
+  }
+]

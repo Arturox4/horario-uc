@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33953",
+    "sigla": "DER109E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ciencias Sociales",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Todo Lo que Usted Siempre Quiso Saber para Actuar Conforme a la Ley y Nunca Se Atrevió a Preguntar",
+    "profesores": [
+      "Leturia Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 63,
+    "vacantes_disp": 3,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "C404"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "C404"
+      }
+    ]
+  }
+]

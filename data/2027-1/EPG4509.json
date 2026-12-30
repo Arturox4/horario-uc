@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "35512",
+    "sigla": "EPG4509",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Métodos Bayesianos",
+    "profesores": [
+      "Van Der Molen Johan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 5,
+    "vacantes_total": 250,
+    "vacantes_disp": 250,
+    "bloques": []
+  }
+]

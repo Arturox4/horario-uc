@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "33661",
+    "sigla": "DMD3833",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Mercado Legal y Job Hunting Skills: Herramientas para Impulsar Tu Perfil Profesional",
+    "profesores": [
+      "Garcia-Huidobro Paula"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

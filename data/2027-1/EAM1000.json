@@ -1,0 +1,82 @@
+[
+  {
+    "nrc": "32813",
+    "sigla": "EAM1000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategia Corporativa",
+    "profesores": [
+      "Tarzijan Jorge"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  },
+  {
+    "nrc": "32821",
+    "sigla": "EAM1000",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategia Corporativa",
+    "profesores": [
+      "Poblete Joaquin"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  },
+  {
+    "nrc": "32824",
+    "sigla": "EAM1000",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategia Corporativa",
+    "profesores": [
+      "Kovacevic Antonio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  },
+  {
+    "nrc": "32817",
+    "sigla": "EAM1000",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategia Corporativa",
+    "profesores": [
+      "Tarzijan Jorge"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

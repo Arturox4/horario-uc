@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "32848",
+    "sigla": "ENF1100",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Salud y Bienestar",
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Sueño: ¿Cómo Mantener y Mejorar Esta Necesidad Vital?",
+    "profesores": [
+      "Masalan Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 100,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

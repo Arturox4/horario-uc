@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26394",
+    "sigla": "ENH3010",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Cuidados Avanzados de Enfermería del Adulto Mayor",
+    "profesores": [
+      "Rubio Miriam"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

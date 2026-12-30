@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "35466",
+    "sigla": "ENE3220",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Sincrónico",
+    "categoria": null,
+    "nombre": "Enfermería para Cuidados Especialistas del Adulto Con Problemas Renales II",
+    "profesores": [
+      "Osorio Bernardita",
+      "Barrios Silvia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

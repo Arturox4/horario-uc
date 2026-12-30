@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "33022",
+    "sigla": "EAM2023",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Innovación en Modelos de Negocios",
+    "profesores": [
+      "Tarzijan Jorge"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 48,
+    "vacantes_disp": 48,
+    "bloques": []
+  },
+  {
+    "nrc": "33060",
+    "sigla": "EAM2023",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Innovación en Modelos de Negocios",
+    "profesores": [
+      "Tarzijan Jorge"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 80,
+    "vacantes_disp": 80,
+    "bloques": []
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "nrc": "24183",
+    "sigla": "ING2005",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Empleabilidad",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": []
+  },
+  {
+    "nrc": "24833",
+    "sigla": "ING2005",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Empleabilidad",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": []
+  },
+  {
+    "nrc": "24834",
+    "sigla": "ING2005",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Empleabilidad",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": []
+  },
+  {
+    "nrc": "24835",
+    "sigla": "ING2005",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Empleabilidad",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": []
+  },
+  {
+    "nrc": "24836",
+    "sigla": "ING2005",
+    "seccion": "5",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Empleabilidad",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": []
+  },
+  {
+    "nrc": "24837",
+    "sigla": "ING2005",
+    "seccion": "6",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Empleabilidad",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": []
+  },
+  {
+    "nrc": "30535",
+    "sigla": "ING2005",
+    "seccion": "7",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Taller de Empleabilidad",
+    "profesores": [
+      "Suarez Francisco"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 75,
+    "vacantes_disp": 75,
+    "bloques": []
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "nrc": "28588",
+    "sigla": "MUC911A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 11",
+    "profesores": [
+      "Tieu Tiffany"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "30186",
+    "sigla": "MUC911A",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 11",
+    "profesores": [
+      "Silva Oriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "30185",
+    "sigla": "MUC911A",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 11",
+    "profesores": [
+      "Ansaldi Frida"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "32570",
+    "sigla": "MUC911A",
+    "seccion": "4",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Violín 11",
+    "profesores": [
+      "Beltran Gonzalo"
+    ],
+    "campus": "Oriente",
+    "creditos": 25,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

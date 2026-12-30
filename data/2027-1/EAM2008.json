@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "32996",
+    "sigla": "EAM2008",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Evaluación de Proyectos de Inversión y Valoración de Empresas",
+    "profesores": [
+      "Galvez Julio"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 8,
+    "vacantes_total": 55,
+    "vacantes_disp": 55,
+    "bloques": []
+  }
+]

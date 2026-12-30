@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "34457",
+    "sigla": "DNO3258",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Estrategias y Metodologías Intensivas en Diseño para el Desarrollo del Territorio",
+    "profesores": [
+      "Alvarez Pedro",
+      "Mollenhauer Katherine"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 5,
+    "vacantes_total": 28,
+    "vacantes_disp": 28,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

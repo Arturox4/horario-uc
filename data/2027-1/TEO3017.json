@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "20838",
+    "sigla": "TEO3017",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trabajo Doctoral VI",
+    "profesores": [
+      "Berríos Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 50,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "10033",
+    "sigla": "ACT114",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Teatro Chileno",
+    "profesores": [
+      "Martinez Maria"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 56,
+    "vacantes_disp": 56,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

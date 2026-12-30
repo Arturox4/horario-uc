@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31056",
+    "sigla": "MED862",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Sociedad y Salud en Chile: Entre la Política y la Ciencia.",
+    "profesores": [
+      "Lopez Marcelo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "SEM13"
+      },
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "SEM13"
+      }
+    ]
+  }
+]

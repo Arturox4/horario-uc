@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "11330",
+    "sigla": "PSI2518",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica en Psicología Laboral",
+    "profesores": [
+      "Cox Juan"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

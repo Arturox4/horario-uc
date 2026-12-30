@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "33040",
+    "sigla": "EAM2113",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestionando el Negocio Desde el Cliente",
+    "profesores": [
+      "Barros Claudia"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  },
+  {
+    "nrc": "33448",
+    "sigla": "EAM2113",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Gestionando el Negocio Desde el Cliente",
+    "profesores": [
+      "Barros Claudia"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

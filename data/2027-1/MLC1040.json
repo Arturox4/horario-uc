@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "23799",
+    "sigla": "MLC1040",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Laboratorio Clinico Iiia",
+    "profesores": [
+      "Solari Sandra"
+    ],
+    "campus": "Casa Central",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "nrc": "25168",
+    "sigla": "OCU101A",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Creativo y Destrezas Terapéuticas",
+    "profesores": [
+      "Vega Valentina",
+      "Aguilera Nancy",
+      "Burgos Trinidad",
+      "Paillalef Paola",
+      "Rodriguez Laura"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 41,
+    "vacantes_disp": 41,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30309",
+    "sigla": "OCU101A",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Creativo y Destrezas Terapéuticas",
+    "profesores": [
+      "Vega Valentina",
+      "Aguilera Nancy",
+      "Burgos Trinidad",
+      "Paillalef Paola",
+      "Rodriguez Laura"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "30311",
+    "sigla": "OCU101A",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Creativo y Destrezas Terapéuticas",
+    "profesores": [
+      "Vega Valentina",
+      "Aguilera Nancy",
+      "Burgos Trinidad",
+      "Paillalef Paola",
+      "Rodriguez Laura"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  },
+  {
+    "nrc": "33138",
+    "sigla": "OCU101A",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Desarrollo Creativo y Destrezas Terapéuticas",
+    "profesores": [
+      "Vega Valentina",
+      "Aguilera Nancy",
+      "Burgos Trinidad",
+      "Paillalef Paola",
+      "Rodriguez Laura"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 2,
+        "tipo": "TAL",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28492",
+    "sigla": "MUC905N",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Piano 5",
+    "profesores": [
+      "Alarcón Enrique"
+    ],
+    "campus": "Oriente",
+    "creditos": 20,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

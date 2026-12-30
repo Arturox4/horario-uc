@@ -1,0 +1,233 @@
+[
+  {
+    "nrc": "35190",
+    "sigla": "UC_0001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Bernedo Gilberto"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "M021"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "M021"
+      }
+    ]
+  },
+  {
+    "nrc": "35191",
+    "sigla": "UC_0001",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Imbarack Patricia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      }
+    ]
+  },
+  {
+    "nrc": "35192",
+    "sigla": "UC_0001",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Katz Eduardo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 5,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE203"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "AE203"
+      }
+    ]
+  },
+  {
+    "nrc": "35193",
+    "sigla": "UC_0001",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Miranda Diego"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A-SALA1"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "A-SALA1"
+      }
+    ]
+  },
+  {
+    "nrc": "35210",
+    "sigla": "UC_0001",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Gimenez Constanza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 120,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "AE101"
+      }
+    ]
+  },
+  {
+    "nrc": "35211",
+    "sigla": "UC_0001",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Valderrama Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 90,
+    "vacantes_disp": 6,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "D104"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "D104"
+      }
+    ]
+  },
+  {
+    "nrc": "35313",
+    "sigla": "UC_0001",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Valderrama Pablo"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 15,
+    "vacantes_disp": 0,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "R201"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "R201"
+      }
+    ]
+  }
+]

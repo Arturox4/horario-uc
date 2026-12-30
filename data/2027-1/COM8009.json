@@ -1,0 +1,83 @@
+[
+  {
+    "nrc": "10113",
+    "sigla": "COM8009",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis IV",
+    "profesores": [
+      "Urrutia Carolina"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31476",
+    "sigla": "COM8009",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis IV",
+    "profesores": [
+      "Fernandez Francisco"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31481",
+    "sigla": "COM8009",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis IV",
+    "profesores": [
+      "López Ignacio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  },
+  {
+    "nrc": "31487",
+    "sigla": "COM8009",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis IV",
+    "profesores": [
+      "Valenzuela Sebastian",
+      "Porath William"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "20665",
+    "sigla": "MDA3020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Medicina del Adolescente Ib",
+    "profesores": [
+      "Correa Maria"
+    ],
+    "campus": "Casa Central",
+    "creditos": 70,
+    "vacantes_total": 4,
+    "vacantes_disp": 4,
+    "bloques": []
+  }
+]

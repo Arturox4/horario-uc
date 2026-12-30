@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "22190",
+    "sigla": "BIO4321",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "La Lucha por la Existencia a Través del Tiempo y el Espacio",
+    "profesores": [
+      "Navarrete Sergio",
+      "Latorre Claudio"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

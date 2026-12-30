@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "33585",
+    "sigla": "DMD3553",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Derecho Constitucional Económico: Nuevos Debates, Litigación y Jurisprudencia",
+    "profesores": [
+      "Garcia Jose",
+      "Peredo Marcela"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 12,
+    "vacantes_disp": 12,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

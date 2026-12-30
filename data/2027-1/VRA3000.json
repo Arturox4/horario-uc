@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "14928",
+    "sigla": "VRA3000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Convenio Postgrado Puc-U Chile",
+    "profesores": [
+      "(Sin Profesores)"
+    ],
+    "campus": "Casa Central",
+    "creditos": 1,
+    "vacantes_total": 100,
+    "vacantes_disp": 100,
+    "bloques": []
+  }
+]

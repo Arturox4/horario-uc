@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "23247",
+    "sigla": "DER901L",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Ética Profesional (Derecho Público)",
+    "profesores": [
+      "Poblete Victor"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 53,
+    "vacantes_disp": 53,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

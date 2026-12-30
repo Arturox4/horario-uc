@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27589",
+    "sigla": "EAA4000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Fundamentos de Contabilidad y Finanzas",
+    "profesores": [
+      "Maturana Gustavo"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": []
+  }
+]

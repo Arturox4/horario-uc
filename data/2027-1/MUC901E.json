@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30201",
+    "sigla": "MUC901E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Flauta Traversa 1",
+    "profesores": [
+      "Fischer Adriana"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 2,
+    "vacantes_disp": 2,
+    "bloques": []
+  }
+]

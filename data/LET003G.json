@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "33259",
+    "sigla": "LET003G",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Preguntas Fundamentales Acerca del Lenguaje Humano",
+    "profesores": [
+      "Illanes Isidora"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "S3"
+      },
+      {
+        "dia": "W",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "S3"
+      }
+    ]
+  }
+]

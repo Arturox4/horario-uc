@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "26521",
+    "sigla": "MUC885E",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Repertorio Orquestal: Preparación para Concurso de Orquesta 3 Percusión",
+    "profesores": [
+      "Salazar Gerardo"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 3,
+    "vacantes_disp": 3,
+    "bloques": []
+  }
+]

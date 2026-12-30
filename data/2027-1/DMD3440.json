@@ -1,0 +1,30 @@
+[
+  {
+    "nrc": "33580",
+    "sigla": "DMD3440",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fiscalizaciones en Materias Tributarias: Preparación y Ejecución",
+    "profesores": [
+      "Ocampo Luis",
+      "Diaz Ricardo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 5,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

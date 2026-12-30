@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "28403",
+    "sigla": "DMD3154",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Responsabilidad Legal de la Empresa",
+    "profesores": [
+      "Marcazzolo Ximena",
+      "Isler Erika"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 25,
+    "vacantes_disp": 25,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

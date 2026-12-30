@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "31100",
+    "sigla": "MAE1010",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Arritmologia y Electrofision Cardiaca Ib",
+    "profesores": [
+      "Vergara Ismael"
+    ],
+    "campus": "Casa Central",
+    "creditos": 35,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  }
+]

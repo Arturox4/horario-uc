@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "24721",
+    "sigla": "MUC941",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Práctica Orquestal 1",
+    "profesores": [
+      "Montalvan Hector",
+      "López Celso"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

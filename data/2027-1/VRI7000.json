@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "27630",
+    "sigla": "VRI7000",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": true,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Exit English Test",
+    "profesores": [
+      "Dirección Docente"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 0,
+    "vacantes_total": 250,
+    "vacantes_disp": 250,
+    "bloques": []
+  }
+]

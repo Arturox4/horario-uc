@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "31676",
+    "sigla": "IHI0537",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Revoluciones y Dictaduras en América Latina, Siglos XIX y XX",
+    "profesores": [
+      "Larroucau Andrea"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 61,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "C506"
+      },
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "C506"
+      }
+    ]
+  }
+]

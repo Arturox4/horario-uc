@@ -1,0 +1,119 @@
+[
+  {
+    "nrc": "33992",
+    "sigla": "UC_0001",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Imbarack Patricia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 7,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "S3"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "S3"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "33993",
+    "sigla": "UC_0001",
+    "seccion": "2",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Bernedo Gilberto"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 8,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "PLIRA"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "PLIRA"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": null
+      }
+    ]
+  },
+  {
+    "nrc": "33994",
+    "sigla": "UC_0001",
+    "seccion": "3",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Interárea",
+    "formato": "Presencial y Online Asincrónic",
+    "categoria": null,
+    "nombre": "Voces. Diálogo Ciudadano y Bien Común",
+    "profesores": [
+      "Miranda Diego"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 60,
+    "vacantes_disp": 48,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "SALA-10"
+      },
+      {
+        "dia": "J",
+        "modulo": 5,
+        "tipo": "CLAS",
+        "sala": "SALA-10"
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "AYU",
+        "sala": null
+      }
+    ]
+  }
+]

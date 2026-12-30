@@ -1,0 +1,42 @@
+[
+  {
+    "nrc": "32954",
+    "sigla": "EAM1200",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía para la Gestión",
+    "profesores": [
+      "Fleitas Sebastian"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  },
+  {
+    "nrc": "32961",
+    "sigla": "EAM1200",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Economía para la Gestión",
+    "profesores": [
+      "Silva Francisca"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 4,
+    "vacantes_total": 60,
+    "vacantes_disp": 60,
+    "bloques": []
+  }
+]

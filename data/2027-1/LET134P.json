@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "26310",
+    "sigla": "LET134P",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Español Lengua Extranjera y Cultura: Avanzado - C1",
+    "profesores": [
+      "Sarralde Constanza"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 15,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "W",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

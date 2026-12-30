@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34731",
+    "sigla": "MED817A",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": true,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Unidad de Investigación Intensiva I (Verano)",
+    "profesores": [
+      "Andia Marcelo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

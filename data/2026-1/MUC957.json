@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "24185",
+    "sigla": "MUC957",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Mujer, Música e Historia",
+    "profesores": [
+      "Silva Doris",
+      "Subiabre Malucha"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 80,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "AP202"
+      },
+      {
+        "dia": "L",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "AP202"
+      }
+    ]
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "nrc": "27363",
+    "sigla": "ESM06MA",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "Cortés Benjamín",
+      "Figueroa Johanna"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27364",
+    "sigla": "ESM06MA",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "Figueroa Johanna"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27365",
+    "sigla": "ESM06MA",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "Flores Beatriz",
+      "Figueroa Johanna"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 32,
+    "vacantes_disp": 32,
+    "bloques": []
+  },
+  {
+    "nrc": "27366",
+    "sigla": "ESM06MA",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "Vidal Daniel",
+      "Figueroa Johanna"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27367",
+    "sigla": "ESM06MA",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "González Hernán",
+      "Figueroa Johanna"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 31,
+    "vacantes_disp": 31,
+    "bloques": []
+  },
+  {
+    "nrc": "27368",
+    "sigla": "ESM06MA",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "Martinez  Nataly",
+      "Figueroa Johanna"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "27369",
+    "sigla": "ESM06MA",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "Reinoso Vanesa",
+      "Figueroa Johanna"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 33,
+    "vacantes_disp": 33,
+    "bloques": []
+  },
+  {
+    "nrc": "34206",
+    "sigla": "ESM06MA",
+    "seccion": "8",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Álgebra II",
+    "profesores": [
+      "Cortés Benjamín",
+      "Flores Beatriz"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 9,
+    "vacantes_total": 36,
+    "vacantes_disp": 36,
+    "bloques": []
+  }
+]

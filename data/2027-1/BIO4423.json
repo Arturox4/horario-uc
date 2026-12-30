@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "22186",
+    "sigla": "BIO4423",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Genética Molecular y Microbiología",
+    "profesores": [
+      "Angulo Jenniffer",
+      "De la Iglesia Rodrigo"
+    ],
+    "campus": "Casa Central",
+    "creditos": 40,
+    "vacantes_total": 45,
+    "vacantes_disp": 45,
+    "bloques": []
+  }
+]

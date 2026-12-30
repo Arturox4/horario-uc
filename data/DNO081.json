@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "27680",
+    "sigla": "DNO081",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Ecolog Integra y Sustentabilid",
+    "formato": "Presencial",
+    "categoria": "Aprendizaje Servicio",
+    "nombre": "Diseño para la Justicia Social y Medioambiental",
+    "profesores": [
+      "Bernasconi Renato"
+    ],
+    "campus": "Lo Contador",
+    "creditos": 10,
+    "vacantes_total": 44,
+    "vacantes_disp": 1,
+    "bloques": [
+      {
+        "dia": "W",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "M_PALMER"
+      },
+      {
+        "dia": "W",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "M_PALMER"
+      }
+    ]
+  }
+]

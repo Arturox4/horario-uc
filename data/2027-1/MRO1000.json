@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "10886",
+    "sigla": "MRO1000",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Radio-Oncologia Ia",
+    "profesores": [
+      "Merino Tomás"
+    ],
+    "campus": "Casa Central",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30418",
+    "sigla": "PSI5005",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Entrenamiento, Capacitación y Desarrollo de Personas",
+    "profesores": [
+      "Cox Juan"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 30,
+    "vacantes_disp": 30,
+    "bloques": []
+  }
+]

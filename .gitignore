@@ -1,0 +1,14 @@
+cache/
+__pycache__/
+*.pyc
+horarios.html
+paginas/
+.venv/
+horarios_sem3.html
+.DS_Store
+
+# Cosas de cada persona: no se suben
+datos_personales.json
+*.ramos.json
+*.pesos.json
+PROGRESO.md

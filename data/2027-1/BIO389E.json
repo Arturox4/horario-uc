@@ -1,0 +1,41 @@
+[
+  {
+    "nrc": "13479",
+    "sigla": "BIO389E",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Inmunología Celular y Molecular",
+    "profesores": [
+      "Kalergis Alexis"
+    ],
+    "campus": "Casa Central",
+    "creditos": 10,
+    "vacantes_total": 68,
+    "vacantes_disp": 68,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 1,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 2,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "V",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

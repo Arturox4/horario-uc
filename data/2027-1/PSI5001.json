@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "28351",
+    "sigla": "PSI5001",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Comportamiento Humano en las Organizaciones",
+    "profesores": [
+      "Molina Agustin"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

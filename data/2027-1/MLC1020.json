@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "20664",
+    "sigla": "MLC1020",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial y Online Combinado",
+    "categoria": null,
+    "nombre": "Laboratorio Clinico Iia",
+    "profesores": [
+      "Solari Sandra"
+    ],
+    "campus": "Casa Central",
+    "creditos": 25,
+    "vacantes_total": 10,
+    "vacantes_disp": 10,
+    "bloques": []
+  }
+]

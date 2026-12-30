@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "12138",
+    "sigla": "MUC777",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Música de Cámara 3",
+    "profesores": [
+      "Tagle Alejandro"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 26,
+    "vacantes_disp": 26,
+    "bloques": []
+  }
+]

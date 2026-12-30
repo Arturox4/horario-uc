@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30074",
+    "sigla": "VIL633",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Humanidades",
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Patrimonio Cultural y Memoria Histórica",
+    "profesores": [
+      "Cariman Mariela"
+    ],
+    "campus": "Villarrica",
+    "creditos": 10,
+    "vacantes_total": 62,
+    "vacantes_disp": 4,
+    "bloques": [
+      {
+        "dia": "M",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "J",
+        "modulo": 6,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

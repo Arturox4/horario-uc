@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "30705",
+    "sigla": "DME4011",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Trade, Economy & Current Legal Global Issues",
+    "profesores": [
+      "Eyzaguirre Fernando"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 18,
+    "vacantes_disp": 18,
+    "bloques": []
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "34261",
+    "sigla": "MUC901I",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Saxofón 1",
+    "profesores": [
+      "Rivas Alejandro"
+    ],
+    "campus": "Oriente",
+    "creditos": 10,
+    "vacantes_total": 1,
+    "vacantes_disp": 1,
+    "bloques": []
+  }
+]

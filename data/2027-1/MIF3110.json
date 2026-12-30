@@ -1,0 +1,23 @@
+[
+  {
+    "nrc": "30984",
+    "sigla": "MIF3110",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "Actividad Final de Graduación I",
+    "profesores": [
+      "Reyes Tomas",
+      "Buchuk David"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 10,
+    "vacantes_total": 800,
+    "vacantes_disp": 800,
+    "bloques": []
+  }
+]

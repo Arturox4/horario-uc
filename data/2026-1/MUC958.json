@@ -1,0 +1,36 @@
+[
+  {
+    "nrc": "24526",
+    "sigla": "MUC958",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": "Artes",
+    "formato": "Online Combinado",
+    "categoria": null,
+    "nombre": "La Música en Nuestro Tiempo",
+    "profesores": [
+      "Carvallo Antonio",
+      "Aranda Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 10,
+    "vacantes_total": 83,
+    "vacantes_disp": 2,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": null
+      },
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": null
+      }
+    ]
+  }
+]

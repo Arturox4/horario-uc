@@ -1,0 +1,142 @@
+[
+  {
+    "nrc": "26853",
+    "sigla": "IHI3013",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Rojas Jorge"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  },
+  {
+    "nrc": "26873",
+    "sigla": "IHI3013",
+    "seccion": "2",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Gaune Rafael"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  },
+  {
+    "nrc": "26877",
+    "sigla": "IHI3013",
+    "seccion": "3",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Balmaceda Catalina"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  },
+  {
+    "nrc": "26878",
+    "sigla": "IHI3013",
+    "seccion": "4",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Whipple Pablo"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 15,
+    "vacantes_disp": 15,
+    "bloques": []
+  },
+  {
+    "nrc": "35243",
+    "sigla": "IHI3013",
+    "seccion": "5",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Dummer Sylvia"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  },
+  {
+    "nrc": "35244",
+    "sigla": "IHI3013",
+    "seccion": "6",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Undurraga Maria"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  },
+  {
+    "nrc": "35245",
+    "sigla": "IHI3013",
+    "seccion": "7",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Tesis I",
+    "profesores": [
+      "Purcell Fernando"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 30,
+    "vacantes_total": 5,
+    "vacantes_disp": 5,
+    "bloques": []
+  }
+]

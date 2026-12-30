@@ -1,0 +1,75 @@
+# Preferencias de ejemplo para la simulacion 2026-2.
+#
+# Topes: siguen las reglas de la Escuela de Ingenieria (solver.py,
+# bloque_controlado): CLAS/LAB/TAL no pueden toparse; AYU y TER si (salvo
+# AYU de cursos MAT, que la Escuela SI controla); el LAB de IIC1103 no se
+# controla. `puede_topar` es un permiso EXTRA a mano por ramo.
+ramos:
+  # LAB de MAT1620: no se toma en cuenta, se permite que tope.
+  MAT1620: {coordinado: true, puede_topar: [LAB]}
+  # Optativo biologico de Ingenieria: sirve cualquier sigla de la lista y el
+  # solver elige la mejor seccion entre todas. Cada sigla hay que bajarla
+  # antes con: python scraper.py <SIGLA>
+  # BIO135C (Fisiologia) esta en la lista pero pide BIO141C (o MEB103F /
+  # BIO152C) como prerrequisito, asi que no sirve como primer optativo.
+  # Requisitos: BIO110C y BIO141C sin prerrequisitos; BIO143M pide MAT1000 o MAT1610.
+  OPT_BIO: {opciones: [BIO110C, BIO141C, BIO143M], coordinado: false, puede_topar: []}
+  FIS1514: {coordinado: true, puede_topar: []}
+  IIC1103: {coordinado: true, puede_topar: []}
+  # Teologico: cualquier curso TTF (todos tienen Area FG "Formacion Teologica"
+  # en buscacursos 2026-2). `trivial: true` = suma puntaje si queda en un
+  # extremo del dia (primer o ultimo bloque).
+  OPT_TEO:
+    trivial: true
+    coordinado: false
+    puede_topar: []
+    opciones: [TTF010, TTF012, TTF013, TTF019, TTF026, TTF036, TTF047, TTF068,
+               TTF073, TTF079, TTF081, TTF083, TTF087, TTF091, TTF100, TTF109,
+               TTF111, TTF115, TTF116, TTF118, TTF202, TTF205, TTF206, TTF207,
+               TTF208, TTF210, TTF211, TTF213, TTF215, TTF216, TTF217, TTF218,
+               TTF219, TTF220, TTF222, TTF225, TTF226, TTF232, TTF233]
+
+# Bloques que NO cuentan para el puntaje (ventanas, modulo 1, almuerzo, dias
+# libres, extremos...). Se dibujan atenuados en la pagina. Ojo: no cambian los
+# topes (para eso esta `puede_topar` y las reglas de la Escuela).
+invisibles:
+  - {tipo: AYU}                  # ninguna ayudantia
+  - {sigla: MAT1620, tipo: LAB}  # lab de Calculo II
+  - {sigla: IIC1103, tipo: LAB}  # lab de Programacion
+
+restricciones:
+  # Antes era duro (no_antes_de_modulo: 2); ahora el modulo 1 solo resta
+  # puntaje (peso modulo_1). Se puede volver a activar poniendo 2.
+  no_antes_de_modulo: null
+  dias_libres_deseados: [V]
+  # Secciones en otro campus se descartan, salvo que sean online.
+  campus_permitidos: [San Joaquín]
+
+# Robustez: probabilidad de que TODAS las secciones de la opcion sigan con
+# cupo al `paso` indicado, con el mismo modelo del simulador.
+robustez: {paso: 3, tasa: 0.15}
+
+pesos:
+  ventanas: -3
+  catedras_pegadas: 2
+  dia_libre: 5
+  riesgo_cupos: -2
+  facilidad: 3
+  modulo_1: -3              # por cada dia con clase visible a las 08:20
+  almuerzo_entremedio: -2   # por cada dia con clases antes Y despues del almuerzo
+  trivial_extremos: 2       # por cada extremo de dia ocupado por un ramo trivial
+  robustez: 10              # x probabilidad (0 a 1) de que la opcion siga viable
+  # Reseñas de BuscaRamos (data/buscaramos.json, ver buscaramos.py). Por ramo,
+  # encogidas segun cuantas reseñas hay (1 reseña casi no pesa).
+  asistencia: 2             # +1 asistencia opcional, -1 obligatoria
+  carga: -0.5               # por cada hora/semana sobre la mediana de los ramos
+  dificultad: 1.5           # +1 baja, 0 media, -1 alta
+  opinion: 3                # fraccion de reseñas positivas sobre la mediana
+  # No estaban en el ejemplo del encargo; los agregue para poder puntuar
+  # el respaldo de ramos coordinados y las listas de profesores. Ajustar.
+  respaldo: 1
+  profes_preferidos: 2
+  profes_evitar: -2
+
+profes_preferidos: []
+profes_evitar: []

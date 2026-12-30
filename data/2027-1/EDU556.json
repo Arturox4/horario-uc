@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "30056",
+    "sigla": "EDU556",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Dimensión Ética de la Profesión Docente",
+    "profesores": [
+      "Meza Marisa"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 52,
+    "vacantes_disp": 52,
+    "bloques": [
+      {
+        "dia": "J",
+        "modulo": 3,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "J",
+        "modulo": 4,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

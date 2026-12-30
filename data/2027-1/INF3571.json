@@ -1,0 +1,35 @@
+[
+  {
+    "nrc": "26422",
+    "sigla": "INF3571",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Híbrido",
+    "categoria": null,
+    "nombre": "Aspectos Legales de Ciberseguridad y Protección de Datos",
+    "profesores": [
+      "Pumarino Andres"
+    ],
+    "campus": "San Joaquín",
+    "creditos": 5,
+    "vacantes_total": 70,
+    "vacantes_disp": 70,
+    "bloques": [
+      {
+        "dia": "L",
+        "modulo": 8,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      },
+      {
+        "dia": "L",
+        "modulo": 9,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]

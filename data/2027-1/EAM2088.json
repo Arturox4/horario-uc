@@ -1,0 +1,22 @@
+[
+  {
+    "nrc": "33052",
+    "sigla": "EAM2088",
+    "seccion": "1",
+    "permite_retiro": true,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Online Asincrónico",
+    "categoria": null,
+    "nombre": "Gestión de la Participación de Stakeholders",
+    "profesores": [
+      "Wuth Paula"
+    ],
+    "campus": "Campus Externo",
+    "creditos": 1,
+    "vacantes_total": 35,
+    "vacantes_disp": 35,
+    "bloques": []
+  }
+]

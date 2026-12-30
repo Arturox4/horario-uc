@@ -1,0 +1,29 @@
+[
+  {
+    "nrc": "23365",
+    "sigla": "MUC877",
+    "seccion": "1",
+    "permite_retiro": false,
+    "ingles": false,
+    "aprob_especial": false,
+    "area_fg": null,
+    "formato": "Presencial",
+    "categoria": null,
+    "nombre": "Fonética Francesa",
+    "profesores": [
+      "Godoy Claudia"
+    ],
+    "campus": "Oriente",
+    "creditos": 5,
+    "vacantes_total": 14,
+    "vacantes_disp": 14,
+    "bloques": [
+      {
+        "dia": "V",
+        "modulo": 7,
+        "tipo": "CLAS",
+        "sala": "(Por Asignar)"
+      }
+    ]
+  }
+]
